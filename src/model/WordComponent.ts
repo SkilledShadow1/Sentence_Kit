@@ -1,4 +1,4 @@
-import { Component } from "react";
+import { Component } from "./Component";
 
 export class WordComponent extends Component {
   

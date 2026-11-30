@@ -1,8 +1,14 @@
 
-abstract class Component {
+
+// Represents a category of flashcards.
+// Has a name and a list of tags, can get a random flashcard that fits that amount of flags.
+export abstract class Component {
   
   public name : string
   public readonly tags : any[]
+
+  // Used for editing. Should be generated when this component is created!
+  public readonly UID: number
 
 
 
