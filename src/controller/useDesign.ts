@@ -133,13 +133,17 @@ export interface SentenceKitController {
   // I'm not sure how this ^ would actually work yet, this is all only to interact directly with the model.
 
   actions : ModelActions;
+
+  // note to self: maybe split ModelActions as an interface into ModelActions and RepoActions for readability (even though they still both go through the model!)
+  //
 }
+
 
 export const SentenceKitContext = createContext<SentenceKitController | null>(null);
 
 /**
- * I'm going to be honest, this was mostly copy-pasted from GUIBuilder but to my understanding,
- * this accesses the controller from the view (?) and yells at you if you don't have one.
+ * I'm going to be honest, this was mostly copy-pasted from GUIBuilder.
+ * To my understanding, this accesses the controller from the view (?) and yells at you if you don't have one.
  */
 export function useSentenceKitContext(): SentenceKitController {
   const controller = useContext(SentenceKitContext)
@@ -149,7 +153,9 @@ export function useSentenceKitContext(): SentenceKitController {
   return controller;
 }
 
-
+/**
+  
+ */
 export function useDesign(): SentenceKitController {
   const actions: ModelActions = {
     login: handleLogin,

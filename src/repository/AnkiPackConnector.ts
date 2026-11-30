@@ -11,7 +11,7 @@ export abstract class AnkiPackConnector {
   }
 
   // Is the API file even reachable?
-  isAnkiAPIAvailable: boolean
+  public isAnkiAPIAvailable: boolean
 
   // Return all available tags, plus count if possible.
   public getAllTags(): [count : number, tag : any][] {

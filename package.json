@@ -11,8 +11,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "ankipack": "^0.3.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "sql.js": "^1.17.0"
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
