@@ -88,7 +88,7 @@ export interface ModelActions {
    * @out true - success.
    * @out string - delete failed, error message.
    */
-  deleteCustomCard(cardUID: number): true | string;
+  deleteCustomCard(cardUID: string): true | string;
 
   /**
    * Create a custom tag.
@@ -105,7 +105,7 @@ export interface ModelActions {
   /**
    * Assign a tag to a card.
    */
-  assignTagToCard(cardUID: number, a : any): void;
+  assignTagToCard(cardUID: string, a : any): void;
 
 
   /**
@@ -213,7 +213,7 @@ export function useDesign(): SentenceKitController {
   }
 
 
-  function handleDeleteCustomCard(cardUID: number): string | true {
+  function handleDeleteCustomCard(cardUID: string): string | true {
     throw new Error("Function not implemented.");
   }
 
@@ -228,7 +228,7 @@ export function useDesign(): SentenceKitController {
   }
 
 
-  function handleAssignTagToCard(cardUID: number, a: any): void {
+  function handleAssignTagToCard(cardUID: string, a: any): void {
     throw new Error("Function not implemented.");
   }
 
