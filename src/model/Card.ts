@@ -1,4 +1,7 @@
 //Values used to create an in-house card, independent of any Anki package format.
+
+import type { Note } from "ankipack";
+
 //Tags are optional; new cards always receive an ID automatically.
 export interface CardInput {
   //Word or concept in the target language
@@ -70,6 +73,14 @@ export class Card {
     });
     card._id = record.id;
     return card;
+  }
+
+  public static fromAKPGCard(notecard: Note) : Card {
+    return new Card({
+      term : notecard.fields[0], 
+      definition: notecard.fields[1], 
+      tags: validateTags(notecard.tags)
+    })
   }
 
   /** Create a plain serializable copy of this card for persistence. */
