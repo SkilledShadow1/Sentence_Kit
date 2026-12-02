@@ -1,6 +1,6 @@
 //Values used to create an in-house card, independent of any Anki package format.
 
-import type { Note } from "ankipack";
+import type { CollectionNote } from "ankipack";
 
 //Tags are optional; new cards always receive an ID automatically.
 export interface CardInput {
@@ -75,12 +75,12 @@ export class Card {
     return card;
   }
 
-  public static fromAKPGCard(notecard: Note) : Card {
+  public static fromAKPGCard(notecard: CollectionNote): Card {
     return new Card({
-      term : notecard.fields[0], 
-      definition: notecard.fields[1], 
-      tags: validateTags(notecard.tags)
-    })
+      term: notecard.fields[0] || "Placeholder",
+      definition: notecard.fields[1] || "Placeholder",
+      tags: notecard.tags,
+    });
   }
 
   /** Create a plain serializable copy of this card for persistence. */

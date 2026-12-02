@@ -1,18 +1,65 @@
-
-
 // This connects to the repository (AnkiPack) to allow for an easy way to the system to grab cards.
+import { Collection } from "ankipack";
+import { readFile } from "node:fs/promises";
 import initSqlJs from "sql.js";
-import type { Deck } from "ankipack";
+import { AnkiDeck } from "../model/AnkiDeck.ts";
 
-// As of right now, AnkiPack specific objects are being marked as 'any', although this will certainly be replaced by a better system.
-export class AKPGData {
+const JAPANESE_APKG_PATH: string = "src/repository/Japanese.apkg";
 
-  private deck : Deck
+export class AnkiFile {
+  private readonly collection: Collection;
+  private readonly decks: AnkiDeck[];
 
-  public constructor(path: string) {
-    const SQL = await initSqlJs();
-    
+  constructor(collection: Collection) {
+    this.collection = collection;
+    this.decks = AnkiFile.getUsableDecks(collection);
   }
 
+  public static async readAnkiFile(path: string): Promise<AnkiFile> {
+    const SQL = await initSqlJs();
+    const file = await readFile(path);
+    const collection = Collection.open(file, SQL);
 
+    return new AnkiFile(collection);
+  }
+
+  // Returns only the decks that are not directories
+  private static getUsableDecks(collection: Collection): AnkiDeck[] {
+    const rows = collection.data.decks;
+    const names = rows.map((d) => d.name.replaceAll("\x1f", "::"));
+
+    return rows
+      .filter(
+        (_, i) =>
+          !names.some((other) => other.startsWith(names[i] + "::")) &&
+          names[i] !== "Default",
+      )
+      .map((row) => new AnkiDeck(collection, row));
+  }
+
+  public getDeckByName(deckName: string): AnkiDeck | undefined {
+    return this.decks.find(
+      (deck) => deck.getName().toLowerCase() === deckName.toLowerCase(),
+    );
+  }
+
+  public getDecks(): AnkiDeck[] {
+    return this.decks;
+  }
+
+  public getDeckNames(): string[] {
+    return this.decks.map((deck) => deck.getName());
+  }
+
+  public getCollection(): Collection {
+    return this.collection;
+  }
 }
+
+AnkiFile.readAnkiFile(JAPANESE_APKG_PATH).then((ankiFile) => {
+  const deckName: string = "Japanese::Media::MysteryDungeon::MiningDeck";
+  const deck: AnkiDeck | undefined = ankiFile.getDeckByName(deckName);
+  if (deck === undefined) return;
+
+  console.log(ankiFile.getDecks().at(0)?.getCards().at(5));
+});
