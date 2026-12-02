@@ -34,7 +34,13 @@ export class AnkiFile {
           !names.some((other) => other.startsWith(names[i] + "::")) &&
           names[i] !== "Default",
       )
-      .map((row) => new AnkiDeck(collection, row));
+      .map((row) => {
+        if (row.name.startsWith("Japanese")) {
+          return new AnkiDeck(collection, row, "Japanese");
+        } else {
+          return new AnkiDeck(collection, row);
+        }
+      });
   }
 
   public getDeckByName(deckName: string): AnkiDeck | undefined {
@@ -57,9 +63,11 @@ export class AnkiFile {
 }
 
 AnkiFile.readAnkiFile(JAPANESE_APKG_PATH).then((ankiFile) => {
-  const deckName: string = "Japanese::Media::MysteryDungeon::MiningDeck";
+  const deckName: string = "Japanese::General";
   const deck: AnkiDeck | undefined = ankiFile.getDeckByName(deckName);
   if (deck === undefined) return;
 
-  console.log(ankiFile.getDecks().at(0)?.getCards().at(5));
+  for (const card of ankiFile.getDecks().at(0)?.getCards() || []) {
+    console.log(card);
+  }
 });
