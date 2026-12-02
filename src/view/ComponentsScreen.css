@@ -1,0 +1,189 @@
+/* individual component */
+.component {
+    position: relative;
+    border: 2px solid #333;
+    border-radius: 4px;
+    padding: 16px;
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    background-color: #95c6ec;
+    color: black;
+}
+
+/* W/G indicator */
+.component-type {
+    position: absolute;
+    top: -12px;
+    left: -8px;
+    background-color: #dfdfdf;
+    border-radius: 50%;
+    padding: 3px 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* top section */
+.component-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+/* component name */
+.component-name {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* component vertical quantity selector */
+.component-quantity {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+
+.component-quantity button {
+    width: 28px;
+    height: 26px;
+    background-color: #dfdfdf;
+    border: none;
+    border-radius: 6px;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.component-quantity span {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* component tags section */
+.component-tags {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 12px;
+}
+
+.component-tags strong {
+    font-size: 14px;
+    text-align: left;
+}
+
+/* white box containing tags */
+.component-tags-list {
+    background-color: white;
+    border: 1px solid #333;
+    border-radius: 3px;
+    min-height: 55px;
+    padding: 5px 10px;
+    color: black;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.component-tags-list ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 12px;
+    text-align: left;
+}
+
+.component-tags-list li {
+    margin-bottom: 3px;
+}
+
+/* components screen */
+.components-screen {
+    min-height: 100vh;
+    padding: 24px 32px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    color: black;
+}
+
+.components-screen-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.components-screen-header h1 {
+    font-size: 32px;
+    margin: 0;
+    color: black;
+}
+
+.components-screen-header button {
+    padding: 12px 20px;
+    background: white;
+    border: 2px solid #333;
+    cursor: pointer;
+    color: black;
+}
+
+.components-screen-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-content: start;
+}
+
+/* add component (+) button */
+.add-component-button {
+    min-height: 160px;
+    background: white;
+    border: 2px solid #333;
+    font-size: 48px;
+    cursor: pointer;
+    color: black;
+}
+
+/* generate button */
+.components-screen-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: auto;
+    padding: 40px 0;
+}
+
+.components-screen-footer button {
+    padding: 12px 60px;
+    font-size: 20px;
+    background: white;
+    border: 2px solid #333;
+    cursor: pointer;
+    color: black;
+}
+
+/* tutorial (?) button */
+.tutorial-button {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 48px;
+    height: 48px;
+    border: 2px solid #333;
+    border-radius: 50%;
+    background-color: white;
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+    cursor: pointer;
+    z-index: 100;
+}

@@ -1,5 +1,5 @@
 import { SentenceKitContext, useDesign } from "../controller/useDesign";
-import { Tutorial } from "./TutorialPopup";
+import ComponentsScreen from "./ComponentsScreen";
 
 export default function App() {
   // The contoller.
@@ -12,15 +12,15 @@ export default function App() {
   // The sentencekitcontext provider bit gives the view access to the controller.
 
   // Maybe create a different file for the 'main view' window to keep a consistent style and to keep this file small.
+  
+  // update: changed this temporarily just to test the components screen layout
   return (
     <SentenceKitContext.Provider value={controller}>
-      <div className="app">
-        I'm always visible!
-        <div className="primarycontent">
-          I'm the main focus! I can be swapped out.
-          <Tutorial/>
-        </div>
-      </div>
+      <ComponentsScreen
+        onLogout={() => alert("Logout button clicked!")}
+        onGenerate={() => alert("Generate button clicked!")}
+        onTutorial={() => alert("Tutorial button clicked!")}
+      />
     </SentenceKitContext.Provider>
-  )
+  );
 }
