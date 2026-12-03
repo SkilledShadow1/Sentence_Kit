@@ -21,6 +21,7 @@
  */
 
 import { createContext, useContext } from "react";
+import { AnkiFile } from "../repository/AnkiPackConnector";
 
 /**
  * Operations the view is allowed to perform on the model (through this, the controller)
@@ -51,11 +52,9 @@ export interface ModelActions {
   createAccount(email: string, password: string, confirmpassword: string) : true | string;
 
   /**
-   * Add Anki API file.
-   * @out true - API uploaded successfully.
-   * @out string - Upload failed, failure message.
+   * Add Anki API path.
    */
-  addAnkiAPIFiles(APIFile: any): true | string;
+  addAnkiAPIFilepath(APIFile: string): void;
 
 
   /**
@@ -120,6 +119,7 @@ export interface ModelActions {
 }
 
 
+
 /**
  * Everything the view needs. Holds state information and ways to change it.
  * 
@@ -133,6 +133,17 @@ export interface SentenceKitController {
   // I'm not sure how this ^ would actually work yet, this is all only to interact directly with the model.
 
   actions : ModelActions;
+
+  // More generic screen states. Add other popups here.
+  CurrentScreenState : "Login" | "Components" | "Practice"
+  TutorialActive : boolean
+  
+
+  // Current Repository state.
+  CurrentAnkiFile : AnkiFile;
+  CurrentAnkiFileExists : boolean;
+
+  
 
   // note to self: maybe split ModelActions as an interface into ModelActions and RepoActions for readability (even though they still both go through the model!)
   //
@@ -161,7 +172,7 @@ export function useDesign(): SentenceKitController {
     login: handleLogin,
     logout: handleLogout,
     createAccount: handleCreateAccount,
-    addAnkiAPIFiles: handleAddAnkiAPIFiles,
+    addAnkiAPIFilepath: handleAddAnkiAPIFilepath,
     createComponent: handleCreateComponent,
     editComponent: handleEditComponent,
     deleteComponent: handleDeleteComponent,
@@ -188,8 +199,10 @@ export function useDesign(): SentenceKitController {
   }
 
 
-  function handleAddAnkiAPIFiles(APIFile: any): string | true {
-    throw new Error("Function not implemented.");
+  function handleAddAnkiAPIFilepath(APIFilepath: string): void {
+    // Try to set the current API filepath. If an error occurs, throw it!
+    AnkiFile.readAnkiFile(APIFilepath).then((value) => {this.CurrentAnkiFile = value})
+    
   }
 
 
