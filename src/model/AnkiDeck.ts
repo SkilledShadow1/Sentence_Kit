@@ -53,4 +53,8 @@ export class AnkiDeck {
   public getLanguage(): AnkiDeckLanguage {
     return this.language;
   }
+
+  public deckSearch(tags : string[]) : Card[] {
+    return this.cards.filter((card) => tags.every((t) => card.tags.includes(t)));
+  }
 }

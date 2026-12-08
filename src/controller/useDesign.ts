@@ -23,6 +23,8 @@
 import { createContext, useContext } from "react";
 import { AnkiFile } from "../repository/AnkiPackConnector";
 
+declare const ScreenState: "Login" | "Components" | "Practice"
+
 /**
  * Operations the view is allowed to perform on the model (through this, the controller)
  * These methods SHOULD NOT touch the repository, login/logout/etc should go to the model first.
@@ -116,6 +118,16 @@ export interface ModelActions {
    * Reset the user's password. Called once the user has recieved an email reset token from their email.
    */
   resetPassword(email: string, username: string, forgotpasstoken: any): void;
+
+
+  /**
+   * Switch main screens.
+   */
+  switchState(newstate: typeof ScreenState): void;
+}
+
+export interface SentenceKitContext {
+  
 }
 
 
@@ -135,7 +147,9 @@ export interface SentenceKitController {
   actions : ModelActions;
 
   // More generic screen states. Add other popups here.
-  CurrentScreenState : "Login" | "Components" | "Practice"
+  // Edit the ScreenState type declaration above.
+  CurrentScreenState : typeof ScreenState
+  // Tutorial screens should match the CurrentScreenState as well.
   TutorialActive : boolean
   
 
@@ -182,7 +196,18 @@ export function useDesign(): SentenceKitController {
     deleteCustomTag: handleDeleteCustomTag,
     assignTagToCard: handleAssignTagToCard,
     forgotPasswordRequest: handleForgotPasswordRequest,
-    resetPassword: handleResetPassword
+    resetPassword: handleResetPassword,
+    switchState: handleSwitchState
+  }
+
+  var CurrentScreenState: typeof ScreenState = "Login"
+  var TutorialActive: boolean = false
+  var CurrentAnkiFile: AnkiFile = null as any // note fix this bullshit laters LMAO
+  var CurrentAnkiFileExists: boolean = false
+
+  function handleSwitchState(a: typeof ScreenState) {
+    CurrentScreenState = a
+    TutorialActive = false
   }
 
   function handleLogout() : boolean {
@@ -201,7 +226,7 @@ export function useDesign(): SentenceKitController {
 
   function handleAddAnkiAPIFilepath(APIFile: File): void {
     // Try to load the selected Anki file. If an error occurs, throw it!
-    AnkiFile.readAnkiFile(APIFile).then((value) => {this.CurrentAnkiFile = value})
+    AnkiFile.readAnkiFile(APIFile).then((value) => {CurrentAnkiFile = value})
     
   }
 
@@ -254,7 +279,13 @@ export function useDesign(): SentenceKitController {
   }
 
   // Final return statement, creating the controller. Add all other state info relevant to the model here.
-  return { actions }
+  return {
+  actions,
+  CurrentScreenState,
+  TutorialActive,
+  CurrentAnkiFile,
+  CurrentAnkiFileExists
+}
   
 }
 
