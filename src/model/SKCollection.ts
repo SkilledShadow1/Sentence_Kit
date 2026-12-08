@@ -1,5 +1,9 @@
 import { Card } from "./Card.ts";
 
+export type AddCardResult =
+  | { status: "added"; card: Card }
+  | { status: "duplicate"; card: Card };
+
 //A user's persistent collection of Cards, whether they came from importing Anki
 //data or from custom cards
 export class SKCollection {
@@ -12,19 +16,24 @@ export class SKCollection {
     return SKCollection.singleton;
   }
 
-  //adds inputted cards, but not before checking if they are shallow copies of existing cards
-  public addCards(cards: Card[]): void {
-    for (const card of cards) {
-      const duplicate = this.cards.some(
-        (existing) =>
-          existing.term === card.term &&
-          existing.definition === card.definition &&
-          existing.tags.length === card.tags.length &&
-          existing.tags.every((tag) => card.tags.includes(tag)),
-      );
+  public addCard(card: Card): AddCardResult {
+    const duplicate = this.cards.some(
+      (existing) =>
+        existing.term === card.term &&
+        existing.definition === card.definition &&
+        existing.tags.length === card.tags.length &&
+        existing.tags.every((tag) => card.tags.includes(tag)),
+    );
 
-      if (!duplicate) this.cards.push(card);
-    }
+    if (duplicate) return { status: "duplicate", card };
+
+    this.cards.push(card);
+    return { status: "added", card };
+  }
+
+  // Adds each card and returns a result for each input card.
+  public addCards(cards: Card[]): AddCardResult[] {
+    return cards.map((card) => this.addCard(card));
   }
 
   public getCards(): Card[] {

@@ -19,7 +19,7 @@
  */
 
 import { createContext, useContext } from "react";
-import type { Card } from "../model/Card";
+import { Card } from "../model/Card";
 import { Component } from "../model/Component";
 import { SKCollection } from "../model/SKCollection";
 import { AnkiFileReader } from "../repository/AnkiPackConnector";
@@ -90,7 +90,7 @@ export interface ModelActions {
    * Create a custom card.
    * @note Give this only the details required for sentencekit to properly use this, in the card format specified by AnkiPack.
    */
-  createCustomCard(idontknow: any): void;
+  createCustomCard(term: string, definition: string, tags: string[]): void;
 
   /**
    * Delete a custom card.
@@ -314,8 +314,13 @@ export function useDesign(): SentenceKitController {
     CurrentComponents.delete(compUID);
   }
 
-  function handleCreateCustomCard(idontknow: any): void {
-    throw new Error("Function not implemented.");
+  function handleCreateCustomCard(
+    term: string, 
+    definition: string, 
+    tags: string[]
+  ): void {
+    const newCard = new Card({term, definition, tags, isCustom: true});
+    CurrentAnkiFile.addCard(newCard);
   }
 
   function handleDeleteCustomCard(cardUID: string): string | true {
