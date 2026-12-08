@@ -16,9 +16,12 @@
     position: absolute;
     top: -12px;
     left: -8px;
+    width: 24px;
+    height: 24px;
     background-color: #dfdfdf;
     border-radius: 50%;
-    padding: 3px 6px;
+    justify-content: center;
+    align-items: center;
     font-size: 12px;
     font-weight: bold;
 }
@@ -186,4 +189,175 @@
     color: black;
     cursor: pointer;
     z-index: 100;
+}
+
+/* build components popup background overlay */
+.edit-component-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 200;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* build components popup */
+.edit-component-popup {
+    position: relative;
+    width: 100%;
+    max-width: 550px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background-color: white;
+    border: 2px solid #333;
+    border-radius: 5px;
+    padding: 25px;
+    box-sizing: border-box;
+    color: black;
+}
+
+/* build components header */
+.edit-component-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.edit-component-header h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
+/* close X button */
+.edit-component-close {
+    width: 38px;
+    height: 38px;
+    background-color: #dfdfdf;
+    border: 1px solid #333;
+    border-radius: 4px;
+    font-size: 18px;
+    cursor: pointer;
+    color: black;
+}
+
+/* input sections */
+.edit-component-field {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.edit-component-field label {
+    font-size: 14px;
+    color: #555;
+    text-align: left;
+    align-self: flex-start;
+}
+
+/* name input and tags */
+.edit-component-field input,
+.edit-component-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 3px;
+    background-color: white;
+    color: black;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.edit-component-field textarea {
+    resize: vertical;
+}
+
+/* word/grammar switch */
+.component-type-switch {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    color: #777;
+}
+
+/* highlight the currently selected type */
+.component-type-switch span.active {
+    color: black;
+    font-weight: bold;
+}
+
+/* ios-style switch */
+.ios-switch {
+    appearance: none;
+    -webkit-appearance: none;
+    position: relative;
+    width: 50px;
+    height: 30px;
+    padding: 0;
+    border: none;
+    border-radius: 20px;
+    background-color: #94bae3;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.2s ease;
+}
+
+/* switch background */
+.ios-switch.on {
+    background-color: #94bae3;
+}
+
+/* white circle inside the switch */
+.ios-switch::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease;
+}
+
+/* slide the circle to the right */
+.ios-switch.on::before {
+    transform: translateX(20px);
+}
+
+/* highlight the selected type */
+.component-type-options button.selected {
+    background-color: #95c6ec;
+    font-weight: bold;
+    border: 2px solid #333;
+}
+
+/* done button */
+.edit-component-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 25px;
+}
+
+.edit-component-footer button {
+    padding: 10px 35px;
+    background-color: #dfdfdf;
+    border: 1px solid #333;
+    border-radius: 4px;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.edit-component-footer button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
 }

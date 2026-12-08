@@ -1,5 +1,8 @@
 import { useState } from "react";
 import { Component } from "./Component";
+import EditComponentsScreen, {
+    type NewComponentData
+} from "./EditComponentScreen";
 import "./ComponentsScreen.css";
 
 interface ComponentsScreenProps {
@@ -8,40 +11,47 @@ interface ComponentsScreenProps {
     onTutorial: () => void;
 }
 
-interface ComponentData {
+interface ComponentData extends NewComponentData {
     id: number;
-    name: string;
-    tags: string[];
-    type: "word" | "grammar";
 }
-
-/* sample components made just to test the layout, will remove these later */
-const exampleComponents: ComponentData[] = [
-    { id: 1, name: "Tense", tags: ["Tense - Easy"], type: "grammar" },
-    { id: 2, name: "Pronoun", tags: ["Pronoun - Personal", "Pronoun"], type: "word" },
-    { id: 3, name: "Verb", tags: ["Verb - Difficult"], type: "word" },
-    { id: 4, name: "Noun", tags: ["Noun"], type: "word" },
-    { id: 5, name: "Adjective", tags: ["Adjective"], type: "word" },
-];
 
 export default function ComponentsScreen({
     onLogout,
     onGenerate,
     onTutorial
 }: ComponentsScreenProps) {
-    const [quantities, setQuantities] = useState<Record<number, number>>({
-        1: 1,
-        2: 1,
-        3: 2,
-        4: 1,
-        5: 1
-    });
+    const [components, setComponents] = useState<ComponentData[]>([]);
+
+    const [quantities, setQuantities] = useState<Record<number, number>>({});
+
+    const [isPopupOpen, setIsPopupOpen] = useState(false);
 
     const handleQuantityChange = (id: number, newQuantity: number) => {
         setQuantities((previous) => ({
             ...previous,
             [id]: newQuantity
         }));
+    };
+
+    const handleAddComponent = (newComponent: NewComponentData) => {
+        const newId = Date.now();
+
+        const componentWithId: ComponentData = {
+            id: newId,
+            ...newComponent
+        };
+
+        setComponents((previous) => [
+            ...previous,
+            componentWithId
+        ]);
+
+        setQuantities((previous) => ({
+            ...previous,
+            [newId]: 1
+        }));
+
+        setIsPopupOpen(false);
     };
 
     return (
@@ -52,7 +62,7 @@ export default function ComponentsScreen({
             </header>
 
             <main className="components-screen-grid">
-                {exampleComponents.map((component) => (
+                {components.map((component) => (
                     <Component
                         key={component.id}
                         name={component.name}
@@ -65,7 +75,7 @@ export default function ComponentsScreen({
 
                 <button
                     className="add-component-button"
-                    onClick={() => alert("Add component clicked!")}
+                    onClick={() => setIsPopupOpen(true)}
                     aria-label="Add component"
                 >
                     +
@@ -83,6 +93,13 @@ export default function ComponentsScreen({
             >
                 ?
             </button>
+
+            {isPopupOpen && (
+                <EditComponentsScreen
+                    onClose={() => setIsPopupOpen(false)}
+                    onDone={handleAddComponent}
+                />
+            )}
         </div>
     );
 }
