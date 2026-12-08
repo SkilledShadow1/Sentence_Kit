@@ -1,0 +1,3432 @@
+Card Tag Usage:
+[
+  "noun (287)",
+  "verb (126)",
+  "expression (63)",
+  "grammar (44)",
+  "adjective (35)",
+  "adverb (14)",
+  "geography (6)",
+  "sentence (4)",
+  "phrase (4)",
+  "counter (3)",
+  "suffix (3)",
+  "onomatopoeia (2)",
+  "game (2)",
+  "prefecture (2)",
+  "city (2)",
+  "honorific (1)",
+  "irregular (1)"
+]
+
+Card JSON Data
+[
+  {
+    "_id": "48141899-4b75-4883-bf00-c03bd32c100f",
+    "term": "To enter",
+    "definition": "入る",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "e0097770-3bfc-462c-976c-0be143a4d065",
+    "term": "to memorize by picking something up",
+    "definition": "覚える",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "c057cb9a-6cb1-4537-80e3-daa536280e16",
+    "term": "casual form of あげる",
+    "definition": "-やる",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "32c8da0d-374c-4792-b153-8bae90266e33",
+    "term": "to get started on",
+    "definition": "手をつける",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "44e04e76-b666-43da-a326-583a3ef35db3",
+    "term": "likewise",
+    "definition": "こちらこそ",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "e7aa5162-9fa6-4f19-b1c5-63e1550b34b1",
+    "term": "cardboard",
+    "definition": "ダンボール",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "ff19343d-7d3d-4746-9657-c859b6d99e73",
+    "term": "telephone pole",
+    "definition": "電柱",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "e2519b66-addb-44a4-b462-ba44188279e0",
+    "term": "daughter",
+    "definition": "娘",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "85572ed8-b534-470f-8d55-818084b197ec",
+    "term": "something/someone like that",
+    "definition": "それらしい",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "d4e43f8b-9e3d-47b2-87fa-f444fff4a5ba",
+    "term": "Guy, person",
+    "definition": "奴",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "64a90314-2ce2-4063-a33d-f9497af024f0",
+    "term": "Area, vicinity",
+    "definition": "辺",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "23efeffd-9c03-4e34-9177-3f4eba94f809",
+    "term": "(spoken) line",
+    "definition": "台詞",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "f6c048dd-768c-415b-9e2b-24e52615c868",
+    "term": "素直(な) すなお(な)",
+    "definition": "obedient, honest, upfront",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "90d72681-c6e4-4a49-a0aa-e86b7c488f04",
+    "term": "気持ち",
+    "definition": "feeling, mood, state of mind",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "fd9cd923-7261-4354-b5e1-f3595b4e63f6",
+    "term": "答える",
+    "definition": "to answer",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "42d8bd4e-82e6-44ec-8ae9-8fa5a38e183a",
+    "term": "用意",
+    "definition": "preparation, arrangements",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "9260b265-9f0d-4ee4-bc22-d02cf3f50eae",
+    "term": "真っ暗",
+    "definition": "pitch black",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "7fb02d04-7cc4-4f28-8198-b8274d671a3b",
+    "term": "閉じ込める",
+    "definition": "to lock up, imprison",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "772349cc-be73-4125-a2ee-7cdf5a4aea92",
+    "term": "うれしい",
+    "definition": "happy from something sudden",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "0c0a2f72-ee4b-4230-8325-cfe0b9d95e92",
+    "term": "どうやら",
+    "definition": "possibly, apparently, seemingly",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "c427cd83-81c1-440d-8da0-17bc52365153",
+    "term": "おだやか (な)",
+    "definition": "calm, quiet, peaceful",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "419cd43d-f63e-41fd-9b4e-e3c66bcfa0e3",
+    "term": "気持ちいい",
+    "definition": "feeling good",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "fdc9ee5c-f3ff-4cb8-a20d-2df746e813f2",
+    "term": "たしかに",
+    "definition": "certainly, that’s true (agreement)",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "5b5ae537-a3aa-45ee-922a-58eef3a78533",
+    "term": "このまま",
+    "definition": "at this rate",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "e614f308-766c-4517-bd09-cce2769f003d",
+    "term": "持ち物",
+    "definition": "one’s belongings (bag menu)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "18938ea9-757b-4a1f-aa3d-fed93a1bd58c",
+    "term": "道具",
+    "definition": "item, tool",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "64097378-2fa8-4b2f-8bd3-f0fbdd317e74",
+    "term": "わざ",
+    "definition": "move (an attack, skill)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "4836bca5-ddba-4fbf-b6c9-0e0388eaee8b",
+    "term": "冒険",
+    "definition": "adventure",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "8fa8c322-931f-4ef5-9e9a-687c7c87051f",
+    "term": "再開する",
+    "definition": "to resume",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "91f5c97b-d8ec-4c4c-b79e-35fe2969e7ef",
+    "term": "足元",
+    "definition": "underfoot, at one’s feet",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "fb930821-6948-4373-8adf-52b7d4bbe2dc",
+    "term": "状態 じょうたい",
+    "definition": "status condition",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "6191e407-df5b-4b87-9f96-d15251a8fe99",
+    "term": "(が) 倒れる",
+    "definition": "to fall, to be defeated",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "70929e95-bc83-4a75-93af-a62b3035b536",
+    "term": "先に進みますか?",
+    "definition": "Do you want to proceed?",
+    "tags": ["sentence"]
+  },
+  {
+    "_id": "ae92265f-ec3d-431a-b74b-6cc455271b6f",
+    "term": "歌手",
+    "definition": "singer",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "b2033ef1-c537-42ca-b8a9-93383fbd9666",
+    "term": "地割れ　じわれ",
+    "definition": "cracks or fissures in the ground",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "b4876046-e691-427d-81fe-8514661fb71d",
+    "term": "照れる",
+    "definition": "to be shy; to be bashful",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "e6eaef50-72f1-4856-a9e6-dae59cdf5d46",
+    "term": "キラキラ",
+    "definition": "sparkling",
+    "tags": ["onomatopoeia"]
+  },
+  {
+    "_id": "c40fa4c9-3b12-42d1-aa82-58b332337066",
+    "term": "ほんの少し",
+    "definition": "just a little",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "7dd1b5cd-d3ba-413b-a135-a4c0c2895902",
+    "term": "プチふっかつタネ",
+    "definition": "small reviver seed",
+    "tags": ["game", "noun"]
+  },
+  {
+    "_id": "72b61e42-be3c-48ea-b9fc-5f1f5574fc49",
+    "term": "モモンのみ",
+    "definition": "pecha berry",
+    "tags": ["game", "noun"]
+  },
+  {
+    "_id": "3911bf28-3a26-4eaf-b573-c9efcde152fc",
+    "term": "見直し",
+    "definition": "review; reconsideration",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "6739eaec-b78d-447c-a3a9-9a05584b8ccc",
+    "term": "ちゃった",
+    "definition": "casual form of てしまった<div>- unintentional action / regret</div><div>- completion of action</div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "17c96589-19bb-4dfd-86bb-9c6ed1b49038",
+    "term": "喜ぶ　よろこぶ",
+    "definition": "to be delighted (reaction to good news or event)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "dd0e1d41-6a71-4749-8c35-ad3e4f42112f",
+    "term": "急に",
+    "definition": "suddenly, swiftly",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "7130423f-3239-4a13-b997-95f5941fda8e",
+    "term": "起きる",
+    "definition": "to occur (for unfortunate events)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "ef2e8f96-d9f0-4cca-a1d3-fad7eb67f291",
+    "term": "おならする",
+    "definition": "to fart",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "2a40a61a-dca5-474c-8af4-a1958e5badef",
+    "term": "お尻",
+    "definition": "butt",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "0d8b5a1f-7507-4b5c-861d-e3f3fba2f71e",
+    "term": "似合う",
+    "definition": "to suit one well",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "7ec4ac56-d300-4d8b-a7b9-2f70f1b8b603",
+    "term": "身が引きしまる",
+    "definition": "to snap to attention",
+    "tags": ["expression", "verb"]
+  },
+  {
+    "_id": "89f728d0-e247-4722-8333-59ba33b87553",
+    "term": "生活",
+    "definition": "livelihood, (one’s) living",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "219f3073-bc22-45e7-b444-c0f653c5f636",
+    "term": "しまった",
+    "definition": "darn it",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "70fe52a3-6094-46af-b258-04f0003aee33",
+    "term": "わくわく",
+    "definition": "being excited, thrilled",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "c8c3e7ce-b9c4-4e59-9f44-35212eb925a3",
+    "term": "明け方",
+    "definition": "dawn",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "e5467b55-1b92-433d-b4f4-40178e300f61",
+    "term": "つい",
+    "definition": "unintentionally, subconsciously",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "23e26904-8808-4102-8b3f-b1cf663e508e",
+    "term": "開始",
+    "definition": "start, commencement",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "01f104b4-c002-48fa-93b2-c91305b2f2a9",
+    "term": "と言っても",
+    "definition": "although, one might say (x)",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "63da45b3-1201-4958-bfed-451302d631c1",
+    "term": "必ず",
+    "definition": "without exception, always",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "0386a25b-5e3f-4f7c-93a4-00689173eb3a",
+    "term": "証",
+    "definition": "proof, testament (to something)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "2926ba7f-eec4-42bf-9084-16c65ecc9067",
+    "term": "役立つ　やすだつ",
+    "definition": "to be useful (verb)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "1b078690-09f4-4c5d-a7ab-1483597d3c78",
+    "term": "(~た) ばかり",
+    "definition": "just (verbed)",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "2ec1c0fa-cd50-4299-84fa-484422e6c7ef",
+    "term": "おや (exclamation)",
+    "definition": "oh my!",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "77286d87-000f-4f9a-8ee7-dffa4cc9ee81",
+    "term": "軌跡　きせき",
+    "definition": "trail (of a person or thing)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "2591807d-c25c-4265-b814-4d0857c62845",
+    "term": "黎明　れいめい",
+    "definition": "daybreak; beginning of a new era",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "8638bda6-a461-4df6-a756-91b49e4b8292",
+    "term": "奇跡　きせき",
+    "definition": "miracle",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "ca449af5-e540-4e61-b06b-462264423754",
+    "term": "お兄さん",
+    "definition": "big brother (more formal)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "eaeefe63-0464-48aa-8a83-713019f07b13",
+    "term": "兄",
+    "definition": "big brother (casual)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "5f0e0147-9985-4b35-bc58-f7972a8c9213",
+    "term": "蚊",
+    "definition": "mosquito",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "4154e8b9-eeba-4e03-b406-e39e3d916908",
+    "term": "頭が痛い",
+    "definition": "my head hurts / I have a headache",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "776b423d-cb3e-48c5-a415-0dc19183f3f3",
+    "term": "ばっちり",
+    "definition": "spot on, perfectly",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "eec7c3f5-c49e-4365-9ffd-a36a5019d5a1",
+    "term": "それとも",
+    "definition": "or maybe (xyz)",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "17338c4a-029d-47dc-ac35-22b67640d492",
+    "term": "授業料",
+    "definition": "tuition",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "31837fdb-f094-4549-a6a0-63c129906bab",
+    "term": "道をまっすぐいって",
+    "definition": "Go straight down (this) road",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "17375762-c95e-48ce-a9b5-3f95ab1b7ef3",
+    "term": "会議",
+    "definition": "formal meeting; conference&nbsp;",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "fbb50817-d11f-41d0-81f0-1cbcbb3c2a6f",
+    "term": "社会",
+    "definition": "society",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "81505282-fd66-4901-ba17-1afe63288c83",
+    "term": "動詞",
+    "definition": "verb",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "8825ae0b-f6cc-4c60-825a-1f5fdc616b81",
+    "term": "行動",
+    "definition": "action",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "0d0b2d8b-1c05-4539-bf3d-94d92041d714",
+    "term": "(N の) / (V) たびに",
+    "definition": "every time (x),",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "08b4be41-756f-4bb1-bce0-ba9d0b7569e2",
+    "term": "減る",
+    "definition": "to decrease",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "340ba8a0-813a-4742-b3db-0f750becc030",
+    "term": "回復する",
+    "definition": "to restore, recover",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "710f4545-230c-4cbc-accd-046e4151fa52",
+    "term": "満腹　まんぷく",
+    "definition": "VERY DELIGHTFULLY full (after eating)&nbsp;",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "8fa472ec-532b-4f01-aa37-7654110a033c",
+    "term": "ちょい",
+    "definition": "a bit / briefly (contracted ちょうと)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "e64c3d42-f0ec-4ba5-9892-8ecf04e6801b",
+    "term": "(V) ても",
+    "definition": "even if (V),",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "5e2eab71-4cf0-48c3-87ce-95b9fcf105c0",
+    "term": "最大値",
+    "definition": "maximum value",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "e0968256-f0dd-4188-8fa5-a5950000c19c",
+    "term": "増える　ふえる",
+    "definition": "to increase",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "b405f4ab-8124-4fd1-b36a-a1776fc668c8",
+    "term": "交代する",
+    "definition": "to substitute; to swap out&nbsp;",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "598c0f16-5e43-4a8d-b77e-1f30ce576e64",
+    "term": "普通　ふつう",
+    "definition": "normal",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "66010fca-b068-42be-95bb-ee72c5b248ce",
+    "term": "基本　きほん",
+    "definition": "basics, fundamentals",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "b6254e40-87af-42a8-8edb-983946cdeef8",
+    "term": "ふりむく",
+    "definition": "to turn around (to)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "6aea49ab-8673-4b3a-8280-d76545ef8c6d",
+    "term": "都合が悪い",
+    "definition": "to be inconvenient",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "6242008d-c9f5-490e-9175-8fbfab50559c",
+    "term": "都合がいい",
+    "definition": "to be convenient (date, time, etc)",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "a9bef8ff-c31b-4b02-9b7a-ece308e6c450",
+    "term": "雪がつもり",
+    "definition": "snow piles up",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "d56bfc51-193d-43d1-ad67-dc000874916c",
+    "term": "安全",
+    "definition": "safety (physically)",
+    "tags": ["adjective", "noun"]
+  },
+  {
+    "_id": "a312e529-269c-4e7f-8653-f60f4f19477e",
+    "term": "不便",
+    "definition": "inconvenient",
+    "tags": ["adjective", "noun"]
+  },
+  {
+    "_id": "f1c062c3-173f-49ef-a80c-38bb0f8b7051",
+    "term": "歯医者",
+    "definition": "dentist",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "6f875a6c-b986-4764-b568-86ba1343ab48",
+    "term": "通う",
+    "definition": "to attend (school, work, etc); to commute",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "916c9051-3886-4b50-9787-0b08ed5f7e91",
+    "term": "間に合う",
+    "definition": "to make it in time (for に)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "008edd46-9144-4406-ba63-c9f7bea3ad74",
+    "term": "守る",
+    "definition": "to protect",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "72b68002-af99-48a4-afd7-d1df5d57f2d2",
+    "term": "ルールを守る",
+    "definition": "to stick to rules",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "a9ab3d46-7c99-42f2-9a87-390da07a8bd9",
+    "term": "時間を守る",
+    "definition": "to be punctual",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "037abe00-0d36-4512-bf05-ace93c1e2a37",
+    "term": "地球",
+    "definition": "(planet) earth",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "d5b11883-58e6-4a51-ad92-107a67d6f432",
+    "term": "先輩　せんぱい",
+    "definition": "upperclassman, senior member",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "3166eebd-f949-4dbf-a070-d0cb25b022a7",
+    "term": "後輩　こうはい",
+    "definition": "junior member",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "8471cbd6-9aac-465a-821e-133ec4744546",
+    "term": "文句を言う",
+    "definition": "to complain",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "4e06c4fb-bef5-4088-bdf0-24753420c615",
+    "term": "応援する　おうえんする",
+    "definition": "to root for",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "d4b6c158-b3b6-4924-8495-cb85836aa0f9",
+    "term": "空いている",
+    "definition": "to not be crowded",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "9a266c9f-0332-47c1-b206-5d285e79b5d0",
+    "term": "不安",
+    "definition": "anxiety",
+    "tags": ["adjective", "noun"]
+  },
+  {
+    "_id": "202a6ba2-7a1d-4783-885b-9d568297cb72",
+    "term": "悩みがある　なやみがある",
+    "definition": "to have worries",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "11be16ca-076a-4cda-8c3c-144580acc656",
+    "term": "考え",
+    "definition": "idea; thought",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "b52f9d73-ecf1-47b1-ac9d-afb3a1f8021a",
+    "term": "入院する",
+    "definition": "to get hospitalized",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "c1c3dac2-7191-4aa0-ac0b-176fe00f94e2",
+    "term": "交通",
+    "definition": "traffic",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "8d94305b-1811-4d84-aca0-422f6aaeb11a",
+    "term": "通学する",
+    "definition": "to commute to school",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "4a097f24-a4b6-47a6-b7c1-9fcea8523e71",
+    "term": "通勤する",
+    "definition": "to commute to work",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "badee3b5-401f-4247-9222-0d7bb476fb98",
+    "term": "留守番電話",
+    "definition": "voicemail",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "8bff57ba-ac8d-4e2e-ae0f-3131519da5b2",
+    "term": "体重",
+    "definition": "body weight",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "3d43b7a8-92dd-4168-b82d-630a05097376",
+    "term": "重い",
+    "definition": "heavy (weight)",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "c0287c61-d949-43d9-ada7-8be6bbc23ecc",
+    "term": "重ねる",
+    "definition": "to pile up; to layer",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "0d8cf370-258c-4c9f-af0f-9a40ea13ba51",
+    "term": "便",
+    "definition": "flight (airplane)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "a2c26135-3a1a-4aa1-83fb-712ce6ae4dd2",
+    "term": "左利き",
+    "definition": "left-handed",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "89d79356-1c0c-4e94-b029-17eb7ae876ce",
+    "term": "右利き",
+    "definition": "right-handed",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "b0e2b884-770a-4771-9969-72b40215e793",
+    "term": "不可能",
+    "definition": "impossible (objectively)",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "52adf1ac-f3ed-4ab4-bceb-d66cee340170",
+    "term": "不幸",
+    "definition": "unhappy",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "d070e00b-556b-4a6f-98f2-9aef64e50ada",
+    "term": "弱者",
+    "definition": "the vulnerable; the weak",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "2846e446-247d-4a53-862e-8ddfdc06662d",
+    "term": "弱点",
+    "definition": "weak point",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "a69ed015-d10d-48f8-a7f0-3fa9d99d571b",
+    "term": "活用する",
+    "definition": "to make good use (of); to conjugate&nbsp;",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "586cf89e-bf67-4db8-883c-0678bc21243d",
+    "term": "使用する",
+    "definition": "to use or employ something (for its intended purpose)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "07bfb53d-82af-48d7-86f3-65535e1199d3",
+    "term": "生活用品",
+    "definition": "daily necessities",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "2a768abb-a8bf-4716-b8d4-6464ae2574d3",
+    "term": "地図",
+    "definition": "map",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "ec8dda26-a72e-46f9-908b-92e2d30ff1f7",
+    "term": "地理",
+    "definition": "geography",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "260564a9-d037-4423-9c1e-9fbefe3c60fd",
+    "term": "気球",
+    "definition": "hot-air balloon",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "a600057b-8c24-41a0-bda2-e3390d32c9c9",
+    "term": "分野",
+    "definition": "field; area (of research)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "b49ff13f-b99d-45b2-ae61-f90ff2c72839",
+    "term": "長野県",
+    "definition": "Nagano-ken&nbsp;",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "cf4f8c95-932e-4309-a9ac-91641d319d6e",
+    "term": "空港",
+    "definition": "airport",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "52249ee6-1da2-4ec6-a3ab-6532381fd95d",
+    "term": "空気",
+    "definition": "air",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "95c24d23-6186-4056-a16d-cd5cc670f766",
+    "term": "空気を読む",
+    "definition": "to ‘read the air’ (to gauge the situation)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "b2893ec0-05a2-4ec7-a3db-3c7188fb1353",
+    "term": "港",
+    "definition": "harbor; port",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "b0c5f5c8-1743-4aac-8285-643b83c4066a",
+    "term": "合意する",
+    "definition": "to come to consensus&nbsp;",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "052700a3-b2da-455b-9a29-d4433f28b0b0",
+    "term": "こう言う",
+    "definition": "this sort of…",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "f896e529-69f9-4f8e-b026-90ce6c87de3b",
+    "term": "どう言う意味",
+    "definition": "what do you mean?",
+    "tags": ["phrase"]
+  },
+  {
+    "_id": "5df20e31-6614-44e3-8bdd-78f85633fdab",
+    "term": "N を通して",
+    "definition": "via / by means of N",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "bec7d34b-d858-4796-8dc5-71df8c4dc455",
+    "term": "団体",
+    "definition": "organization; group",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "1d61f4f8-dd74-4019-91d0-aa36e0193e5d",
+    "term": "同意する",
+    "definition": "to approve (on a form, etc)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "afc5f1b5-acc6-48c1-9191-db7ce1ad7390",
+    "term": "~以上",
+    "definition": "…and above",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "8ba4adb0-5fb4-42f0-a28e-c1b92f80c624",
+    "term": "~となると, / ~となれば、",
+    "definition": "when it comes to (X),",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "d1ef6324-1867-46fc-961c-a7b7230f753d",
+    "term": "(N) に関して、",
+    "definition": "regarding (N),",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "2082355d-1354-43ac-8cbd-dd973875226e",
+    "term": "照らす",
+    "definition": "to illuminate",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "9539f5ce-54e1-4721-97dc-cec319a29ac2",
+    "term": "天照",
+    "definition": "The sun goddess in shintoism&nbsp;",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "38729441-3a64-4b6b-b045-6adf82cd79da",
+    "term": "照る",
+    "definition": "to shine",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "7ed4dc4f-f775-42bf-9761-dfd50aa5848d",
+    "term": "別に",
+    "definition": "not particularly",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "5b618596-8e7e-4bd3-928b-b7d44bd86aff",
+    "term": "主に",
+    "definition": "mainly",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "5cb6114b-5b96-4454-b774-9f2c1bb7d295",
+    "term": "おじゃましました",
+    "definition": "saying when leaving someone’s home",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "53609966-0f45-4656-93d3-f7e281956df6",
+    "term": "そろそろ　しつれいします",
+    "definition": "saying to signal you will soon be leaving someone’s home",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "d51ef888-c0ee-4ca7-9806-a0f1e6cb1404",
+    "term": "紅茶",
+    "definition": "black tea",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "ec8e0ccd-cc04-4d61-8174-b1ffbfe92da1",
+    "term": "(家に) あがる",
+    "definition": "to go inside someone’s home",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "9567bb47-0130-4331-9d8c-f72638f90011",
+    "term": "いらっしゃい(ませ)",
+    "definition": "welcome in",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "3519fdc7-6af1-49c5-8790-0f8ae99d45ec",
+    "term": "おじゃまします",
+    "definition": "saying when entering someone’s home",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "7cb8462c-d217-4a32-8acd-7792f16da9ee",
+    "term": "(に) チャレンジする",
+    "definition": "to take on a challenge; to try",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "817e2772-c237-414d-93f7-cdcf1b9a7417",
+    "term": "いただく",
+    "definition": "courteous expression for 食べる／飲む",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "aba9be3a-5df9-4984-ae04-02cd259d7049",
+    "term": "おっしゃる　<div>おっしゃいます</div>",
+    "definition": "honorific expression for いう",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "fee27090-66d1-421b-8c29-c9205ad37f19",
+    "term": "数える　かぞえる",
+    "definition": "to count",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "51c0d5d6-b77b-4787-8a0c-bb9be4cf7a7e",
+    "term": "(に) かける",
+    "definition": "to sit down (not on floor)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "04787644-dd14-423e-a4d3-c6a0c07078a8",
+    "term": "(が) 起こる",
+    "definition": "to happen; (something) happens",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "fea6d5b0-dd8b-4090-b48e-1d7fed867ea2",
+    "term": "ゆれる",
+    "definition": "to shake; to sway",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "885a7b3d-7cf7-41ff-8fae-78f1310fc01c",
+    "term": "吐く",
+    "definition": "to vomit",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "a39eadb4-4db7-4806-85c2-40eb322aec95",
+    "term": "うける",
+    "definition": "to undergo a medical procedure",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "feaf1578-631b-49cb-9c5f-1c3668f35290",
+    "term": "貸す",
+    "definition": "to lend",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "3b9ff106-8244-40c2-be76-bd5151237c7f",
+    "term": "借りる",
+    "definition": "to borrow",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "ebafe21a-795f-458e-ae60-1db6a29cde51",
+    "term": "落とす",
+    "definition": "to drop (something)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "cb56a9e6-fa81-4fde-a424-0e089f44989d",
+    "term": "落ちる",
+    "definition": "(something) drops / falls",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "83f251a7-b10e-49c6-ab46-1cf2108e0952",
+    "term": "間違える",
+    "definition": "to make a mistake",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "e6130882-a959-434a-b11d-112d6c7b87dc",
+    "term": "違う",
+    "definition": "to be different",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "6aa3c37a-26f8-4188-88ea-2e972674878d",
+    "term": "風",
+    "definition": "wind",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "e322841b-9aa2-4ad2-88d1-928b4d8ee36b",
+    "term": "ちょれい",
+    "definition": "morning gathering (at work)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "a6c81dd9-3f1d-4d09-b284-d18b264311ea",
+    "term": "グラフ",
+    "definition": "graph",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "34e4b065-7821-4f65-b490-046904301947",
+    "term": "進捗",
+    "definition": "progress",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "372c40da-9609-4fed-95e6-a92e4ce9ec81",
+    "term": "助かりました",
+    "definition": "It was helpful",
+    "tags": ["phrase"]
+  },
+  {
+    "_id": "cfb75834-7728-4e70-8ef7-d62264944cab",
+    "term": "ちょい飲み",
+    "definition": "A few quick drinks",
+    "tags": ["phrase"]
+  },
+  {
+    "_id": "fbc81625-c4b5-4dd5-9d43-55105eab4b3d",
+    "term": "(に) 反対する　はんたいする",
+    "definition": "to be against; to disagree",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "ec6240ad-75ed-4ef8-9fbe-c079462b4dbe",
+    "term": "(に) 賛成する　さんせいする",
+    "definition": "to agree with",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "4bd09624-5215-4875-bba0-ee2e4dc1445f",
+    "term": "(に) 自信を持つ",
+    "definition": "to have confidence (in)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "62549c23-712c-4df9-956f-6723056b4bc2",
+    "term": "自信",
+    "definition": "confidence",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "af2367cb-6477-4ca0-bb14-7e2c50c4778f",
+    "term": "かぎを開ける",
+    "definition": "to unlock",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "a2295f01-03aa-4ff0-9af1-c2afe5b5b0bd",
+    "term": "感じる",
+    "definition": "to feel; to sense",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "f9371680-6e00-4e32-b760-3b29e6d424f0",
+    "term": "殺す　ころす",
+    "definition": "to kill",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "d38094ca-64ea-4ed1-a454-bb881795100c",
+    "term": "続く",
+    "definition": "(something) continues",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "abb2a199-9192-4501-806e-8a64a00e753f",
+    "term": "回る",
+    "definition": "to rotate",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "ba8e57dd-d461-4f92-bd38-2b99efdc6390",
+    "term": "徹夜する　てつやする",
+    "definition": "to stay up all night",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "64d866e1-497e-4fef-b3f9-8ea00d3ef2c8",
+    "term": "おしゃれ",
+    "definition": "stylish; fashionable",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "f842a918-089a-4c6e-b518-51d602aa4f89",
+    "term": "宇宙人",
+    "definition": "alien",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "2e3c9738-79f3-4a85-b1ea-c8dcad77989f",
+    "term": "大人",
+    "definition": "adult",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "25d05c92-4a13-4c6b-a53b-b4184614a4bc",
+    "term": "歌詞",
+    "definition": "lyrics",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "e7988678-5beb-47f3-be5e-03e4f6160ffc",
+    "term": "内容　ないよう",
+    "definition": "content(s)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "d2f8b5f3-d2af-4232-9ead-4f4723a3cb3e",
+    "term": "葉っぱ",
+    "definition": "leaf",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "5acfc4b7-cf9c-4e3b-bcfa-6ad2032ba5c1",
+    "term": "番組",
+    "definition": "program (TV, radio, etc)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "badf8f38-c9ee-41b8-af88-6d73b5400fd0",
+    "term": "やさしく",
+    "definition": "gently",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "57657f79-6aa0-4920-b037-3e2fc58d1b7c",
+    "term": "~末　まつ",
+    "definition": "end of…",
+    "tags": ["suffix"]
+  },
+  {
+    "_id": "c93fad07-1cc9-4684-b21e-1a9b99f04389",
+    "term": "果物",
+    "definition": "fruit",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "24fb7625-343c-4c02-bc49-28f214e3a91c",
+    "term": "全部",
+    "definition": "all",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "5102e5b9-e2e0-4fd1-8ae1-ca38bc970c80",
+    "term": "全部で",
+    "definition": "in total",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "4c1c0536-f66c-41d6-aec0-72a2447f1e43",
+    "term": "銀行",
+    "definition": "bank",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "4efd418c-160c-490b-8b97-3aa296cecd0b",
+    "term": "銀",
+    "definition": "silver",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "15f0019c-4a0d-4957-ba79-350b018fd41d",
+    "term": "紙",
+    "definition": "paper",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "2d38407a-d506-4fdd-b235-dd29c2f71693",
+    "term": "明らか",
+    "definition": "evident",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "64bb8081-402d-4a0c-8ed7-e43478534578",
+    "term": "明らかに",
+    "definition": "evidently",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "a2a98d85-0821-4494-a313-9603bf94df80",
+    "term": "注目される",
+    "definition": "to receive attention",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "50e79ec8-2b0c-49ea-85cf-fb9c550aa97a",
+    "term": "失礼(な)&nbsp;",
+    "definition": "rude(ness)",
+    "tags": ["adjective", "noun"]
+  },
+  {
+    "_id": "7399c451-78e5-47fc-8fa2-7143cdee110d",
+    "term": "無事",
+    "definition": "(used to express relief at) safety, security",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "fcbd5f71-57ed-4a36-8f36-a41ab03138c8",
+    "term": "福井県",
+    "definition": "Fukui Prefecture",
+    "tags": ["noun", "prefecture"]
+  },
+  {
+    "_id": "7bc0342b-a77a-4337-a793-4a948ab0825f",
+    "term": "福井市",
+    "definition": "Fukui City",
+    "tags": ["city", "geography", "noun"]
+  },
+  {
+    "_id": "21770c2a-9849-4546-ad28-d453d96df2de",
+    "term": "福岡市",
+    "definition": "Fukuoka City",
+    "tags": ["city", "geography", "noun"]
+  },
+  {
+    "_id": "b128e5e2-3ac0-4e80-98b2-525db79c6dd6",
+    "term": "福岡県",
+    "definition": "Fukuoka Prefecture",
+    "tags": ["geography", "noun", "prefecture"]
+  },
+  {
+    "_id": "e0733e0b-55a8-4940-ac7f-a4835722d43d",
+    "term": "九州",
+    "definition": "Kyushu",
+    "tags": ["geography", "noun"]
+  },
+  {
+    "_id": "6aaf626b-0210-40fd-a9be-aa1a1644e82f",
+    "term": "本州",
+    "definition": "Honshu",
+    "tags": ["geography", "noun"]
+  },
+  {
+    "_id": "b71ec1eb-ace3-4258-a757-de837624eb67",
+    "term": "乗車する",
+    "definition": "to board (a bus etc)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "0a369629-6b13-450f-ad1d-dd37bba4cb14",
+    "term": "無料",
+    "definition": "free of charge",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "6197409e-c66e-4eb4-8aaa-1e7460bc8ed7",
+    "term": "無料体験",
+    "definition": "free trial",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "4e100f46-88d0-43f2-b986-740f4e4734f0",
+    "term": "体験",
+    "definition": "experience (focused on one off event)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "21b79a67-521d-4061-9333-0c6892c45fdd",
+    "term": "野遊び",
+    "definition": "excursion",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "1f336d41-db64-4ead-877c-f682ee7a2b68",
+    "term": "車両",
+    "definition": "train car; vehicle",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "890a6d23-de71-4f52-92ef-dd32d14ff2b5",
+    "term": "迎える",
+    "definition": "to go out to receive, to take in (as wife, etc)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "8e2d8f71-a223-4e6f-af61-db4e852a8627",
+    "term": "館",
+    "definition": "archaic word for mansion",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "f7b26607-3973-4ad3-a10d-4ae231d41207",
+    "term": "旅立つ",
+    "definition": "to depart; embark",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "937f6aee-195e-41f7-bbea-c619c641d550",
+    "term": "最初",
+    "definition": "first (chronologically, starting point, etc)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "7565007b-204e-4e46-89b5-6c8785437457",
+    "term": "中心となる",
+    "definition": "to play a central role",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "c3fdccf4-d571-4810-adbe-418003d80274",
+    "term": "文物",
+    "definition": "products of civilization",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "144692a7-9c57-4b74-9131-47470c070f4c",
+    "term": "都市",
+    "definition": "city",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "be4969df-ccb8-4aff-9893-0050e8358d94",
+    "term": "学問",
+    "definition": "(the pursuit of) knowledge",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "5f5041fa-de18-494a-abac-34374caeb2d9",
+    "term": "お上",
+    "definition": "emperor",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "5a1bb6ba-10a0-4e97-a643-76b810dc4d0a",
+    "term": "世間",
+    "definition": "the unwritten rules of Japanese culture",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "caa2caad-43e0-4336-b36d-51d9157b2f51",
+    "term": "指す",
+    "definition": "to point to; to point out",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "34eb34f2-361f-4067-8730-d74ebe20a819",
+    "term": "(を)目指す",
+    "definition": "to aim for (x)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "2daf69e9-535a-4925-97af-2241358356dc",
+    "term": "交通",
+    "definition": "traffic",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "76f49b44-19db-44d0-9f01-22bc18483507",
+    "term": "交差点",
+    "definition": "intersection",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "48b6830a-f639-49e5-a28e-3734424cf5ab",
+    "term": "横断歩道　おうだんほどう",
+    "definition": "crosswalk",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "1b870160-0117-4dab-8c2c-1b6ae81c3523",
+    "term": "通話",
+    "definition": "phone call",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "af22ec87-c9ad-4883-9d8d-7e8f7b0f8960",
+    "term": "写す",
+    "definition": "to take a photo; to transcribe",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "8663d8f8-d059-4804-a14a-e72c858efa95",
+    "term": "写る",
+    "definition": "to be shown up in a photo&nbsp;",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "72de9870-09d3-4cba-8781-ed3624528be5",
+    "term": "進化",
+    "definition": "evolution",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "9876bc9f-badc-452b-8cfd-90e92eb1f66e",
+    "term": "恐竜　きょうりゅう",
+    "definition": "dinosaur",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "fdad4688-b387-471c-b884-fafc59f9afa1",
+    "term": "花火",
+    "definition": "fireworks",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "add0ff4f-b834-4d01-8d72-dbd9fa4e61bc",
+    "term": "花火大会",
+    "definition": "fireworks show",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "84625e08-a1b7-4063-b084-93b92aec3ce8",
+    "term": "大会",
+    "definition": "mass gathering",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "ca883a54-0b31-4ccb-9942-85ebaace0e27",
+    "term": "社交場",
+    "definition": "social meeting place",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "ca203711-ec36-4dbd-a602-f736dbfe2d9b",
+    "term": "会場",
+    "definition": "venue",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "5519a8ed-7f0e-4a84-a4a2-2311d82ab49e",
+    "term": "作業",
+    "definition": "task",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "2d903ec0-559d-4272-b997-e59987481abd",
+    "term": "作業中",
+    "definition": "work in progress",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "9ff5b26a-4e1d-4e8d-92b9-57283a5a7a56",
+    "term": "不公平",
+    "definition": "unfair",
+    "tags": ["adjective", "noun"]
+  },
+  {
+    "_id": "14c0b360-1a00-4a24-a558-0d4565cb6aa3",
+    "term": "不可能",
+    "definition": "impossible (objectively)",
+    "tags": ["adjective", "noun"]
+  },
+  {
+    "_id": "32dfa01d-50ce-4fe5-8703-74b08f191b1d",
+    "term": "合計",
+    "definition": "sum total",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "6e830ee4-eb00-4faf-a70d-8a4f7d60f991",
+    "term": "メロンパン",
+    "definition": "melonpan (fluffy dough with crispy crust)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "b0225490-594a-406a-969a-8d7e8a3dd783",
+    "term": "下車する",
+    "definition": "to get off (bus etc)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "d465c15e-7427-474c-959d-f15efc3d653b",
+    "term": "お腹",
+    "definition": "stomach",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "2c763bae-b839-47e6-b391-6bfbf9922935",
+    "term": "腹",
+    "definition": "stomach (rough / casual)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "a69ca6ec-e172-437a-85f0-1f453dda2cf7",
+    "term": "蜂",
+    "definition": "bee",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "2093f32b-21e8-48cf-9ece-d7b693f1c7cb",
+    "term": "蜂蜜　はちみつ",
+    "definition": "honey",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "307fe337-7809-4a9f-9415-08df5c9fce67",
+    "term": "養蜂　ようほう",
+    "definition": "beekeeping",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "56f3fab2-4f78-43bb-bb58-44287bf93589",
+    "term": "外交",
+    "definition": "diplomacy",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "9784f0a8-233b-4b21-beab-d2548316b961",
+    "term": "配信",
+    "definition": "livestream&nbsp;",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "7b9677b4-c910-403f-bae3-f1ebfcbed129",
+    "term": "作動する",
+    "definition": "to operate (machinery etc)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "29369042-1396-41dc-a488-0c8d590350ee",
+    "term": "活用する",
+    "definition": "to conjugate",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "12b7bcc9-c889-486b-8d14-156b9bb8f8a8",
+    "term": "利用する",
+    "definition": "to take advantage of",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "8a96762c-1771-4ebf-bfee-b53ffaf97953",
+    "term": "夜明け",
+    "definition": "daybreak",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "cc012267-8e0f-4cf1-9337-6e94bd006075",
+    "term": "通す",
+    "definition": "to stick through&nbsp;",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "ffbacb5c-be3d-45d2-959a-167baff22fa9",
+    "term": "お腹が一杯",
+    "definition": "full (stomach)",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "4953c78e-7a61-4c09-993b-8059aec97960",
+    "term": "-しなくてもいい",
+    "definition": "you don’t have to (x) (grammar)",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "3c40f2dd-69a2-4578-ac87-ae2e317fe5a2",
+    "term": "いちご",
+    "definition": "strawberry",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "621dfc74-d97a-4472-a9d8-6f4d1b03878b",
+    "term": "-てみる",
+    "definition": "to try to (x)",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "48a7d76d-29d2-4027-9931-d5779931eab1",
+    "term": "用が入った",
+    "definition": "something came up",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "a0bcf2b3-8931-4d28-8abb-5d35006b04e2",
+    "term": "まあいいか",
+    "definition": "oh well",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "afc264e9-1166-421e-9868-e824915e04a3",
+    "term": "低下する　ていかする",
+    "definition": "to decrease in quality or ability (formal)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "afb47477-4c9b-4d78-8153-9f51179e684d",
+    "term": "-はいい",
+    "definition": "I don’t care for (x); no thanks to (x)",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "36ebf2fb-19e0-4403-805c-a0e5ea952326",
+    "term": "頼む (standalone phrase)",
+    "definition": "I’m counting on you; I’m begging you",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "3f4e212d-c5e1-404c-9547-ee1b381020c8",
+    "term": "さてと",
+    "definition": "well then! (Implying new movement)",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "827041f4-c7b0-42e1-862e-57d047f00c29",
+    "term": "ちなみに、",
+    "definition": "by the way, (adding supplementary info)",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "aac92308-b2ad-4016-9a2d-582090437212",
+    "term": "燃えるゴミ　もえるゴミ",
+    "definition": "burnable trash",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "6c68fa99-08b6-4414-873b-933c083f0f72",
+    "term": "(X)他にも、",
+    "definition": "In addition to X,",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "38813de4-2710-45fb-bf04-4fdb2da33228",
+    "term": "etc. (formal)",
+    "definition": "など",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "a1b184cd-672a-4852-8ae4-0091ab68f62e",
+    "term": "しっかりする",
+    "definition": "to pull oneself together",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "c2e89449-e97f-457e-a903-71eb4176684b",
+    "term": "今でも",
+    "definition": "even now",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "44d84457-8318-4b03-8854-c718083ce658",
+    "term": "<div>V(plain, neg) ~くてもいい</div><div><br></div>心配しなくてもいい。",
+    "definition": "<div>you don’t have to (V)</div><div>",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "97c10005-42da-497b-8423-9d735c94c3eb",
+    "term": "会えてよかった",
+    "definition": "It was nice seeing you",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "27437a6e-8ab7-4168-b572-001dc0141251",
+    "term": "お会いできてよかったです",
+    "definition": "It was a pleasure meeting you",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "3da5f092-2441-4595-b8c4-5eaffee4b5ba",
+    "term": "最高(の)",
+    "definition": "(the) best",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "1cafaff0-6f19-49bd-a31d-a791b4590ed5",
+    "term": "最悪(な)",
+    "definition": "(the) worst",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "7fafd4b5-2ee2-484e-b6b3-4e486f5bda3a",
+    "term": "ひき肉",
+    "definition": "ground meat",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "e1e5c913-5b11-485c-9370-341402608f2d",
+    "term": "大根",
+    "definition": "radish",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "f70fd552-c591-4a1d-b735-b71c653f3db4",
+    "term": "醤油　しょうゆ",
+    "definition": "soy sauce",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "d62c6edd-bafb-4f26-ae83-4dc8aba4b902",
+    "term": "まいったな",
+    "definition": "I give up /&nbsp;(you) got me there",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "18621bbb-112d-4421-9a9e-b98bbce91621",
+    "term": "手がはなせない",
+    "definition": "my hands are tied / I’m busy&nbsp;",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "5fcbad84-f504-41fa-8aca-16990c28fa71",
+    "term": "お絵描きする",
+    "definition": "to doodle",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "a03377d3-6442-4451-8435-872ec70623f7",
+    "term": "ここはひとつ、",
+    "definition": "just this once, …",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "531a2578-834c-4bca-b5da-644471a1ecb4",
+    "term": "おだてる",
+    "definition": "to sweet-talk",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "8fcdacbc-07cb-4a22-b1ab-a59f0a1c8f68",
+    "term": "ゾウ",
+    "definition": "elephant",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "462cf040-e6ec-4e87-909f-be77e18bd713",
+    "term": "くだらない",
+    "definition": "absurd; foolish",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "7702b7a5-7bd4-41a6-b766-c77d29a16bef",
+    "term": "作戦　さくせん",
+    "definition": "tactics; strategy",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "e9aa056d-f79d-444e-8279-0c3ce4de88f0",
+    "term": "パァになる",
+    "definition": "to go down the drain",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "c68ec202-f4c3-4137-bba3-4bfc1ec13bbe",
+    "term": "青春",
+    "definition": "youth",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "bbd2e83d-c9da-470d-a0ad-8386492f5ad6",
+    "term": "超~",
+    "definition": "super (prefix)",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "7c10f533-a686-4251-bd4d-4db15ef9c37d",
+    "term": "正直、",
+    "definition": "honestly,",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "373cf5e9-b5b1-4daf-8a7b-efecaebe0598",
+    "term": "退屈",
+    "definition": "boring",
+    "tags": ["adjective", "noun"]
+  },
+  {
+    "_id": "077d2f9b-7fc0-4ac6-8c03-a1eeb2a96b5f",
+    "term": "得意",
+    "definition": "(one’s) strong point",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "15730c32-9388-48c6-beff-8f3f7d753be1",
+    "term": "って言い切る",
+    "definition": "to say with certainty",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "4e6ed613-72b9-4d9a-8e47-eeb28b7fe93b",
+    "term": "しかも",
+    "definition": "moreover,",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "f901665c-7b63-400f-8841-abcdb84001f6",
+    "term": "パチパチ",
+    "definition": "crackling, popping onomatopoeia&nbsp;",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "4ac58011-7719-41e4-8d0b-dbd32e096449",
+    "term": "思いつく",
+    "definition": "to hit upon on idea",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "bea804f9-1e4d-4a87-8108-19caa5421b76",
+    "term": "速攻で",
+    "definition": "immediately",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "b503d9aa-2901-4d2a-85eb-533d10e9d1e4",
+    "term": "女性",
+    "definition": "(young) woman",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "57e8edb3-4c20-4179-8918-8c6f6e946ae8",
+    "term": "専用(する)",
+    "definition": "(one’s) exclusive use",
+    "tags": ["noun", "verb"]
+  },
+  {
+    "_id": "0c972db6-6410-4363-a12d-81b34fbd3b7f",
+    "term": "童貞　どうてい",
+    "definition": "(a man’s) virginity; virgin",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "a204dcb8-a031-45d1-a9bc-394f4f766fc4",
+    "term": "紹介",
+    "definition": "introduction",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "2e72776d-23bb-4ff5-bf86-0f67856469d3",
+    "term": "ちゃんと",
+    "definition": "diligently",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "4e4610d2-3c9c-4bae-9810-9473a0373470",
+    "term": "~ばよかった",
+    "definition": "(I) should have (x) (regret about past action not taken)",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "f06c3e76-8ca9-4a5c-868c-f78abf428657",
+    "term": "そんなに",
+    "definition": "that much; so (adverb)",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "b4edf746-2b4b-45c0-9947-86402d1f4e9b",
+    "term": "だって",
+    "definition": "contraction of だと言うって",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "7a0c466a-1ca7-44e1-88d8-002118530cca",
+    "term": "どうせ、",
+    "definition": "in any case",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "89c223de-00dd-418f-b682-3b5637cf92db",
+    "term": "相手",
+    "definition": "the other party; partner",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "d8a1e8e3-65f6-4599-95d5-6df117e64a6e",
+    "term": "遠ざける　とおざける",
+    "definition": "to keep at a distance; push away",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "e3553537-51a0-485f-b254-9e20b4cb8676",
+    "term": "まじで",
+    "definition": "seriously, for real (X)",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "2949e20d-fd7c-4589-b599-ddf84e211e4e",
+    "term": "〜の言う通り(だ)",
+    "definition": "just as ~ says",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "8a53c820-c9d9-4756-8f5d-e7be7f57cb52",
+    "term": "り~ かける",
+    "definition": "on the verge of (verb)",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "5d8243ec-7459-4b0e-9896-e54199d3249c",
+    "term": "可能",
+    "definition": "possible",
+    "tags": ["adjective", "noun"]
+  },
+  {
+    "_id": "082071a8-4237-46ec-8994-bed6e41b163d",
+    "term": "中央",
+    "definition": "center (geographical)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "f84738ca-435d-40cf-ac6a-52352823e85c",
+    "term": "実は、",
+    "definition": "as a matter of fact,",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "a7e8067e-5c6c-4dda-9bd0-bd40f5afa0bb",
+    "term": "場合",
+    "definition": "situation, case&nbsp;",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "2483c838-bd04-4a5d-bc66-32536d9d3ca4",
+    "term": "止まる",
+    "definition": "to remain in one place",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "a1388e30-4663-438e-950f-f49d0e96113f",
+    "term": "カエル",
+    "definition": "frog",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "f6430c6c-8c7d-4e3e-ac65-baeca5431178",
+    "term": "ブランコ",
+    "definition": "swing",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "3736dbe5-3a1e-4ac5-89c3-62defbfe480c",
+    "term": "空き家",
+    "definition": "vacant house",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "8c771071-86d8-4b1c-8048-93c87de5ed5c",
+    "term": "セミ",
+    "definition": "cicada",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "9c3b32be-6a3a-471d-bb7a-000d5a17e871",
+    "term": "呼ぶ",
+    "definition": "to call out to",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "8f3a2da2-1a42-4ebc-8771-9410c33c3ad9",
+    "term": "捕まえる　つかまえる",
+    "definition": "to seize; to catch",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "bcae33e5-0e4f-437a-8fd2-72f3ed0b4190",
+    "term": "やっつける",
+    "definition": "to attack, to finish off (an enemy)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "3ca5ae64-28ae-4752-8a1d-61e6426644a2",
+    "term": "長女",
+    "definition": "eldest daughter",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "1176a6d7-b582-4f87-a7c0-c0fbb60ed7dc",
+    "term": "次女",
+    "definition": "second daughter",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "fc0e1c9e-8bf6-4050-8931-c93737d4a534",
+    "term": "未子",
+    "definition": "youngest child",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "96437deb-beec-416a-90a1-ecbc74717bba",
+    "term": "a long way off; far away&nbsp;",
+    "definition": "遠く(の)&nbsp;<div>とおく(の)</div>",
+    "tags": ["adjective", "noun"]
+  },
+  {
+    "_id": "d5b43c4c-82f0-4da6-b1ab-2850bcbb3dd5",
+    "term": "何にも",
+    "definition": "not anything",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "62d7d76d-c7af-4297-bd8f-c20c883efd27",
+    "term": "気温",
+    "definition": "air temperature",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "086c2b6f-1594-449b-94a9-df0f265c9c0b",
+    "term": "返事",
+    "definition": "response",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "65c57c00-0987-4978-8fb3-95051982aca9",
+    "term": "真ん中",
+    "definition": "middle; center",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "cb4087b7-7b32-4070-b686-e58e0f6ef186",
+    "term": "追いかける",
+    "definition": "to chase after&nbsp;",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "62863588-c585-46fd-b082-db887409dc93",
+    "term": "反動",
+    "definition": "recoil; backlash",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "41d294bf-9d73-45a3-a224-499d543e02ac",
+    "term": "二度寝する<div>にどねする</div>",
+    "definition": "to go back to sleep",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "0b552ae9-a0b0-4381-9d88-41d5df06a3a8",
+    "term": "つまり、",
+    "definition": "in other words,",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "616b44ad-4f98-4d32-b877-5d957ad90efa",
+    "term": "&nbsp;そっとしておこう",
+    "definition": "let’s leave it be",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "6cb310c7-50d8-444b-8ccc-2f44ebeacf77",
+    "term": "出てくる",
+    "definition": "to come out",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "2934c777-63c6-447c-b64b-17e571829df9",
+    "term": "どうかしたの？",
+    "definition": "Is something wrong?",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "dbe9e7bb-4c80-4dd6-91a5-38159b04f59e",
+    "term": "さっさと",
+    "definition": "quickly, without dawdling",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "3b8ecf26-a37e-47c1-884d-3f577fd3ac8a",
+    "term": "交換する<div>こうかんする</div>",
+    "definition": "to replace",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "b47008f6-df2a-4286-807b-94f84631b5d5",
+    "term": "~たまえ",
+    "definition": "archaic command / request ending",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "1e8589af-6e0d-4289-9fc0-4c89533ec04e",
+    "term": "戻る",
+    "definition": "to turn back",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "ad864396-5e78-4c76-b6c5-be134c9d2a72",
+    "term": "怪しい",
+    "definition": "suspicious",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "d1a5242d-5132-41bc-b951-f1a0ae7f34f7",
+    "term": "大体わかった",
+    "definition": "I get the gist",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "8e70fdc4-9c46-4416-93de-84bfc9be1974",
+    "term": "つっかえる",
+    "definition": "to get stuck",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "25322485-5f73-4a75-8e79-ba4931aa06ff",
+    "term": "嫁",
+    "definition": "bride; daughter-in-law",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "9a0047f7-7686-4521-94d9-090229a0ed66",
+    "term": "世紀",
+    "definition": "century&nbsp;",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "deba09c3-bc1b-4e29-84c7-6de8df7d756d",
+    "term": "周辺",
+    "definition": "surrounding area",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "59ea0c58-f08e-43fa-8d30-e698a1426e4c",
+    "term": "たたかう",
+    "definition": "to fight",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "a252a5bf-7025-42a6-8857-0df334a84c04",
+    "term": "呪文",
+    "definition": "spell",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "62419a1f-38e2-4c68-92cc-f7d4088c6412",
+    "term": "都",
+    "definition": "historic capital",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "9da793f2-f436-4d9e-83ea-b308a3cbd994",
+    "term": "遥か　はるか(な)",
+    "definition": "far (emphatic)",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "2158bdaa-4034-46ff-be1d-40bcc77de9be",
+    "term": "村",
+    "definition": "village",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "6a02f295-7f38-48d2-9ec5-17070da32195",
+    "term": "奇妙　きみょう",
+    "definition": "bizarre; strange (more literary)",
+    "tags": ["adjective", "noun"]
+  },
+  {
+    "_id": "4d08ad26-1e16-4bc6-9c4b-a59c2ac3b8c6",
+    "term": "幻獣　げんじゅう",
+    "definition": "cryptid",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "ee43cb14-8a0c-4d36-bb9d-f5ad7307a145",
+    "term": "伝説",
+    "definition": "legend",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "c6b97a5e-423f-4b72-aa6a-ec528aaff7d0",
+    "term": "呼び起こす",
+    "definition": "to awaken (something)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "639ea43c-fee7-47ca-817a-486ece3d0a1d",
+    "term": "~てはならない",
+    "definition": "literary formal version of ~てはいけない",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "3c804a28-4068-4a37-9d2e-573eb36a8e81",
+    "term": "~として",
+    "definition": "as (N),",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "c4b512af-25f8-41ad-a128-445fcecec823",
+    "term": "(を) 恐れる　おそれる",
+    "definition": "to fear (X)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "32a46033-fe30-4726-b8e1-04a9d415f97e",
+    "term": "丁重に",
+    "definition": "courteously; reverently",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "29201f63-3322-4c05-ad30-950f2c2607ba",
+    "term": "祀る",
+    "definition": "to venerate",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "e8d3e964-6e15-4f6b-ae04-09c65603cd00",
+    "term": "勇者",
+    "definition": "hero",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "3be8a13e-ee57-4d9a-b729-a9acf29fbc4b",
+    "term": "魔王　まおう",
+    "definition": "demon king",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "f922ce18-b648-493f-b2e7-1f2fc03bafbb",
+    "term": "引っ張る",
+    "definition": "to strongly pull",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "50646bc7-6be3-4386-946b-a6bf82d7cc03",
+    "term": "適当　てきとう",
+    "definition": "-suitable; appropriate<div>-half-hearted; sloppy</div>",
+    "tags": ["adjective", "noun"]
+  },
+  {
+    "_id": "4aacc7e1-2f00-450d-84b5-d561f0eb4b86",
+    "term": "慰める　なぐさめる",
+    "definition": "to comfort; to console",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "153e619f-7c4c-4430-a73e-ee11317137c4",
+    "term": "ごまかす",
+    "definition": "to deceive by covering up / distraction",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "9125ea92-c680-4075-b044-3da310956e5d",
+    "term": "地球温暖化<div>地球おんだんか</div>",
+    "definition": "global warming",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "22ac2891-7c57-4e35-afae-6b3009967b07",
+    "term": "意外いと",
+    "definition": "unexpectedly / surprisingly&nbsp;",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "73a7caf2-0ca4-4043-b7fc-0e50b03f2108",
+    "term": "金",
+    "definition": "gold",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "005eb6f0-28c5-4aba-8e9a-e5db3264c748",
+    "term": "(を) 与える",
+    "definition": "to bestow",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "24f7544a-57b4-46cc-8933-416fa9f31fab",
+    "term": "王国",
+    "definition": "kingdom",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "5e287b43-7414-4695-92a3-0d7ca3fdd815",
+    "term": "王子",
+    "definition": "prince",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "ef4e02d1-2acc-4872-b50c-4343bffa9543",
+    "term": "AをBとする",
+    "definition": "make / designate A as B",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "17335d10-9ab7-4704-b733-a93cb08929a7",
+    "term": "王様",
+    "definition": "king",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "461f574c-7285-40c6-b8b3-ff2e604f3f0f",
+    "term": "おふれ",
+    "definition": "official notice",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "ff81c3a3-295d-40b6-918a-da279f958fe5",
+    "term": "立て札",
+    "definition": "sign on a post",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "89decd5a-de4a-4fcf-807e-742e5c8f8223",
+    "term": "薪　たきぎ",
+    "definition": "firewood",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "4359e4aa-32c4-4523-b2c2-ed9d51c6b6f6",
+    "term": "おまんま",
+    "definition": "meal",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "c68c12af-ba4d-42cb-abe6-ceae59ff5bbe",
+    "term": "怠ける　なまける",
+    "definition": "to be lazy, idle",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "43305a29-db36-43f1-9b83-a63b0f7238ec",
+    "term": "祟る　たたる",
+    "definition": "to curse",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "a1fb8a36-4e65-4308-9270-dfa30fda83ba",
+    "term": "迷信",
+    "definition": "superstition",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "d39b0c42-5bd9-4c3e-b984-ad66d76392e6",
+    "term": "外れ",
+    "definition": "outskirts",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "10fa2f59-3f03-408d-a46e-d99c327548af",
+    "term": "相変わらず",
+    "definition": "as always,",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "799c2478-df8e-4aab-bb34-78b59e87ccba",
+    "term": "変わり者",
+    "definition": "oddball",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "02ec785f-84b0-4c5b-b410-c1ed922a4afb",
+    "term": "錆びる　さびる",
+    "definition": "to rust",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "7a421299-f5c2-4e2a-b8c4-9147e105480f",
+    "term": "室温",
+    "definition": "temperature of a room",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "56affb2d-8204-487b-9247-b0a4790a44d9",
+    "term": "常温　じょうおん",
+    "definition": "room temperature",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "96abb903-9e25-4fb6-81cf-3409fffd4200",
+    "term": "先月",
+    "definition": "last month",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "6746a347-ff31-4330-b2c0-a0ea8de013c7",
+    "term": "(X)に来てからどのくらいになりますか?",
+    "definition": "How long have you been in (X)? (Polite)",
+    "tags": ["phrase"]
+  },
+  {
+    "_id": "34f66c90-71a9-499f-bc2d-be57c424c880",
+    "term": "言語",
+    "definition": "language (formal)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "d9512f59-353b-4ba1-bae2-100169195f86",
+    "term": "跳ねる　はねる",
+    "definition": "to jump or bounce up and down",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "bd28dcee-41f7-4f15-ac59-33330de8da21",
+    "term": "ほんまに",
+    "definition": "for real (Kansai)",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "9b813b07-edd8-4302-b15e-d3e2e5b4b0b2",
+    "term": "頭痛",
+    "definition": "headache",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "6b84f904-7c5a-44d3-b6ac-06384b24f5ec",
+    "term": "名所",
+    "definition": "famous place; point of interest&nbsp;",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "d911457e-a191-4c09-af47-98d26e6df4b3",
+    "term": "第一課",
+    "definition": "lesson one",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "c98aaa63-da9d-49b6-bbdf-4b79a4e2a04f",
+    "term": "名物",
+    "definition": "famous product",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "74824738-4303-49aa-9593-8923cb12ff7f",
+    "term": "通し番号",
+    "definition": "running number",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "5aea9f02-f80c-4f7d-b9c9-f13e53834bb2",
+    "term": "品詞",
+    "definition": "part of speech",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "35e9a467-9317-4c55-89f2-999c82cacad6",
+    "term": "本文",
+    "definition": "text (of a book, document, etc)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "48db58c3-8871-426d-a4ed-68ac0924419e",
+    "term": "出身地",
+    "definition": "one’s birthplace; native place",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "f92ef93d-4363-42dc-adf8-bc93bbdb1d09",
+    "term": "太字",
+    "definition": "bold typeface",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "2a4af0f6-6838-46ed-bf55-93fdf969d150",
+    "term": "皆さん",
+    "definition": "everyone (polite)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "f0699806-17a4-4a79-830c-7803c46f6ac0",
+    "term": "首都",
+    "definition": "capital city",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "726d1180-51d4-4fd0-af48-f950e79405b5",
+    "term": "気候　きこう",
+    "definition": "climate",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "d0da3e23-e337-4b8f-9220-691a48d650a3",
+    "term": "大陸　たいりく",
+    "definition": "continent",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "8b8fcf5e-92d1-4f0e-a9e9-c709194968a4",
+    "term": "島国",
+    "definition": "island country",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "69a55612-996a-49f9-9591-30310f7a85f8",
+    "term": "四国",
+    "definition": "shikoku&nbsp;",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "c0ebfeb5-4d2a-42fe-b111-4592aca58329",
+    "term": "島",
+    "definition": "island",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "36d6c1d1-532d-4be7-b1e0-909583450357",
+    "term": "国土",
+    "definition": "national land",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "5abef9e1-837c-485d-b6e5-4a033f41ea1b",
+    "term": "約",
+    "definition": "about (used before a number)",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "812dc3b5-cfc6-4ffd-a47d-73e02579219e",
+    "term": "全体",
+    "definition": "whole; entirety",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "3e9df0e0-da1d-40d4-a636-1fd6aa653214",
+    "term": "25分の1",
+    "definition": "one twenty-fifth",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "45355b59-ac1a-49a4-8ec7-c9b2ca065aaf",
+    "term": "戦争　せんそう",
+    "definition": "war",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "4470b5a0-a0b1-43cf-808b-f798faba12f9",
+    "term": "恐ろしい　おそろしい",
+    "definition": "horrifying",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "4eb15d50-af97-4104-bf86-ce2c8a292949",
+    "term": "花見",
+    "definition": "cherry blossom viewing&nbsp;",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "c609b6e3-1915-4043-9ebf-d0a1613414a9",
+    "term": "会話",
+    "definition": "conversation",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "cd224e1e-9be3-4db8-9016-45719bb74e40",
+    "term": "糸",
+    "definition": "thread",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "8e4f0572-ee2f-4080-b182-de0a020bddfa",
+    "term": "貝",
+    "definition": "seashell",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "330c751b-69f9-475a-9530-edeb27ba1d85",
+    "term": "石",
+    "definition": "rock; pebble; stone",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "bbdb6698-614a-4651-913a-67901ef646ae",
+    "term": "岩",
+    "definition": "boulder; rocky outcrop&nbsp;",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "7289943a-0a4c-4c2a-a6ce-352e20429844",
+    "term": "門",
+    "definition": "gate",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "76e627d3-84a1-4070-91b2-3ab971f64229",
+    "term": "馬",
+    "definition": "horse",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "3ceeb736-6394-43e4-830c-16e3b67552f9",
+    "term": "-様",
+    "definition": "-sama",
+    "tags": ["honorific"]
+  },
+  {
+    "_id": "119e554b-fbf0-4db5-95fe-ec39720952f0",
+    "term": "職業",
+    "definition": "(one’s) profession / occupation",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "1817f099-d7c2-4576-a16c-126b9c629130",
+    "term": "職場",
+    "definition": "workplace",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "f5b30e0e-23b4-4ca8-8ef3-a566b4569b16",
+    "term": "形容詞　けいようし",
+    "definition": "adjective",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "a02176dc-2ae5-4dac-93e3-d1dcb2794258",
+    "term": "現在形　げんざいけい",
+    "definition": "present tense",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "fe91d6b0-a180-4898-aedc-5cb94d33f156",
+    "term": "過去形",
+    "definition": "past tense",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "895f7b10-adb1-4260-a427-6d7bc9e85aa9",
+    "term": "副詞　ふくし",
+    "definition": "adverb",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "69b2de79-c6f9-44ef-97d5-03220fbaa328",
+    "term": "主語",
+    "definition": "subject (in grammar)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "6acfe6a5-f2e6-4e3e-9457-823f503c48bc",
+    "term": "受身形",
+    "definition": "passive form",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "e549e5bb-7a45-4e55-b426-50026d01ab62",
+    "term": "使役形　しえきけい",
+    "definition": "causative form",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "464cffa6-1791-4dfe-bd3e-2cce4db4cec4",
+    "term": "接続詞　せつぞくし",
+    "definition": "conjunction",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "7ae6968a-b426-4c90-9750-bb8400a23201",
+    "term": "修飾する　しゅうしょくする",
+    "definition": "to modify",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "79e9238d-3dd8-42de-a84e-105ceef62612",
+    "term": "省略する　しょうりゃくする",
+    "definition": "to omit",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "4e48c77e-b1f2-408d-9a94-5a06777ae7fd",
+    "term": "絹",
+    "definition": "silk",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "93a8fe9a-5cf8-4c65-9a2a-a07ccedab489",
+    "term": "大豆",
+    "definition": "soybean",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "9d3fd3ed-093c-4c16-afb1-ff02b1c53f4d",
+    "term": "飛び越える　とびこえる",
+    "definition": "to jump over",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "a8679b3d-9d09-40c3-b547-fa0fad627459",
+    "term": "前回",
+    "definition": "last time",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "941eee96-d2cd-40f3-b8a8-e737ed1ca811",
+    "term": "一年中",
+    "definition": "all year round",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "462ad6ab-66ef-4250-80fe-fdbfcb3f68a5",
+    "term": "~階",
+    "definition": "Counter for stories of a building",
+    "tags": ["counter"]
+  },
+  {
+    "_id": "b2f39ae7-6830-4dd8-b48c-d7899b877af8",
+    "term": "見学",
+    "definition": "study by observation",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "579d07a6-a694-4fb0-9b6c-05e1b9f7a739",
+    "term": "都道府県",
+    "definition": "prefectures (of Japan)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "c4b25b88-4d0a-4cc8-bd4d-ec39446c4ed8",
+    "term": "壁　かべ",
+    "definition": "wall",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "09990d68-e33e-44f9-8e3b-edb704ef198e",
+    "term": "~度",
+    "definition": "degree counter (angle, temperature, etc)",
+    "tags": ["counter"]
+  },
+  {
+    "_id": "641c2064-17e1-4d79-b35e-0b6cb0c93ff7",
+    "term": "地名",
+    "definition": "place name",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "21f574ed-2da6-4d30-9612-8d42c5756c39",
+    "term": "行事",
+    "definition": "traditional / formal event",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "61547520-a030-4a9c-ba7a-850a5143521f",
+    "term": "(~を) &nbsp;行う",
+    "definition": "to conduct, carry out",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "dc3c4251-23b2-49b9-90cc-d9b6b12fff51",
+    "term": "特別(な)",
+    "definition": "special",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "ae4209fd-8bb3-4f0f-a481-8fbefe125f9b",
+    "term": "紙芝居　かみしばい",
+    "definition": "a story told through pictures",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "1c6ab99d-7f40-4a06-af34-ac0cb6224b2b",
+    "term": "本当の(N)",
+    "definition": "real, true N",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "cb3d0fcb-fdbc-436d-baed-5536c3b37810",
+    "term": "聞き返す",
+    "definition": "to raise a question about what has just been said",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "eb4e7952-13db-41bf-bba3-b12bbc42479c",
+    "term": "専門",
+    "definition": "one’s specialization",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "cecba6c7-414c-48e4-b98f-a2f509d05aeb",
+    "term": "昔話",
+    "definition": "old tale",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "c13c34f7-db67-4df9-b0b4-985a7bd60101",
+    "term": "田舎",
+    "definition": "countryside; rural area",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "cf07079d-87a9-4fc5-8e7f-a1c5e81808a8",
+    "term": "関東地方",
+    "definition": "the Kanto region",
+    "tags": ["geography", "noun"]
+  },
+  {
+    "_id": "55a76e70-044f-47e5-9af5-cbbd5425a905",
+    "term": "周り",
+    "definition": "direct surroundings",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "51d3d58e-84b7-491b-b326-7fd1cc381925",
+    "term": "入る<div><br><div>大学のクラブに入ります。</div></div>",
+    "definition": "to join in",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "021a0663-41d7-4e67-b357-fee20f95c496",
+    "term": "入る<div><br></div>\n<div>予定が入ります。</div>",
+    "definition": "to be scheduled",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "0cfbd7cf-25f6-4494-88e9-28b6c1748f66",
+    "term": "最も",
+    "definition": "most; extremely",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "71898bac-38c1-4a64-be41-d54459824f8e",
+    "term": "(お)城　しろ",
+    "definition": "castle",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "4e488460-4718-4cb4-ae33-a41f49c51b75",
+    "term": "ユネスコ",
+    "definition": "UNESCO",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "57abd1b0-c54d-4628-9b50-7782c1a981ed",
+    "term": "世界遺産　世界いさん",
+    "definition": "world heritage site (classified by UNESCO)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "bfaa3ed4-fb8d-4e17-872b-b0cfe57fc07f",
+    "term": "(が)残る",
+    "definition": "to remain; to be left over",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "722cbdd1-2849-47c0-a6d8-108768f9f698",
+    "term": "形",
+    "definition": "shape; appearance",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "d6ad28df-eab6-49ea-be1e-21ebafa1782e",
+    "term": "江戸時代　えど時代",
+    "definition": "The Edo period",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "9f5ad24b-92ab-49b3-8096-eb57e8a1e457",
+    "term": "撮影する　さつえいする",
+    "definition": "to film / shoot (a movie, photograph, etc)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "4f67f662-5753-42f7-b4a1-322a852b0cc2",
+    "term": "火山",
+    "definition": "volcano",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "96a8cfbe-2ef3-401d-b766-cf59ae1a8267",
+    "term": "リラックスする",
+    "definition": "to relax",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "b50422af-0eee-4592-9376-ee6dfc4813f2",
+    "term": "~階",
+    "definition": "floor counter",
+    "tags": ["counter"]
+  },
+  {
+    "_id": "ca3d94be-9bb6-4c8b-8cf6-628630059645",
+    "term": "間",
+    "definition": "space (between things, abstract)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "4741b9c6-b43a-4f2e-a08a-d6066ab9fe35",
+    "term": "土産話　みやげばなし",
+    "definition": "travel anecdote / story",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "8ebf9cbc-e0ea-4089-8689-a5eb01830266",
+    "term": "特徴　とくちょう",
+    "definition": "feature; trait",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "bb45ed49-8676-4726-8378-0af2c3f08755",
+    "term": "Nからできる<div><br></div><div>しょうゆは大豆からできます。</div>",
+    "definition": "(general thing) Is made from N (used when not immediately obvious)",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "e3bca364-9a08-499c-8834-626edc7792bc",
+    "term": "Nからできている<div><br></div><div>この口紅は貝からできています。</div>",
+    "definition": "(specific thing) is made from N (used when not immediately obvious)",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "61e1f2a2-4388-4102-a649-075964f5ccda",
+    "term": "口紅",
+    "definition": "lipstick",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "8ddc2350-adc0-4055-b858-a25fbeb66593",
+    "term": "Nでできる<div><br></div><div>いすは木でできます。</div>",
+    "definition": "(something) is made from N (used when it’s obvious)",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "881cac70-85e4-47f8-8846-bdba9f8d894c",
+    "term": "Adj stem + さ<div><br></div><div>ふじさんの高さは3,776メートルです。</div>",
+    "definition": "noun form of adjective<div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "883fde42-62d1-406a-9c9c-a7b7f77a2afb",
+    "term": "京都府",
+    "definition": "Kyoto prefecture&nbsp;",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "73373a47-7c5c-48ff-904f-dfbaa7135ee6",
+    "term": "大阪府",
+    "definition": "Osaka prefecture",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "d0a93631-2d94-4c4d-89a1-f8d4c37ba53a",
+    "term": "東京都",
+    "definition": "Tokyo prefecture",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "fe34a344-b158-4417-acad-ac1c1c90364d",
+    "term": "常識　じょうしき",
+    "definition": "common sense",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "0d952ee3-e9c4-4ae7-a202-14b9ffaab334",
+    "term": "政府",
+    "definition": "government",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "743f0523-4730-4948-87e1-f0e7b19a835d",
+    "term": "集中する",
+    "definition": "to concentrate",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "03da24fc-6ce7-4cd5-9ab1-f11642fdb359",
+    "term": "~ずつ",
+    "definition": "each",
+    "tags": ["suffix"]
+  },
+  {
+    "_id": "83665190-3c0d-42ea-9258-6bacca8047c1",
+    "term": "部分",
+    "definition": "part; section",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "dc022cbf-8efe-4ae8-a58f-af934bd3d1c7",
+    "term": "海外",
+    "definition": "overseas",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "5431b479-02cb-42b9-a255-dd1ef997266e",
+    "term": "都会",
+    "definition": "city (conceptual; e.g. ‘city life’)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "12355336-744d-4431-bc3d-0d439456a831",
+    "term": "湿度　しつど",
+    "definition": "humidity",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "9f65f2cf-1858-4d4b-ada6-e1aeb370c7bb",
+    "term": "完璧　かんぺき(な)",
+    "definition": "perfect; flawless",
+    "tags": ["adjective", "noun"]
+  },
+  {
+    "_id": "5977ff2e-b920-4f0b-87d5-065eb928f14c",
+    "term": "くだけた",
+    "definition": "relaxed; informal",
+    "tags": ["adjective", "irregular"]
+  },
+  {
+    "_id": "120abc75-758b-428f-956b-7341eeb4fb39",
+    "term": "丁寧　ていねい(な)",
+    "definition": "polite",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "31e1d1a4-f603-49f1-a603-01af8b4f7263",
+    "term": "使い分ける<div>使い分け(N)</div>",
+    "definition": "to use different things properly according to situation",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "65ae39ef-a246-4762-a8c3-bf2ec7aacc7f",
+    "term": "スピーチレベル",
+    "definition": "level of politeness in speech",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "83cbb8c4-21cb-4644-899f-03d098bcc20b",
+    "term": "スピーチスタイル",
+    "definition": "speech style",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "f5940359-b7bd-466b-bd7d-426c9ac9e7df",
+    "term": "文末",
+    "definition": "the end of a sentence",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "97dfaf17-b6ed-4864-a696-f483519ae712",
+    "term": "(~に/が) 表れる",
+    "definition": "to appear / become evident (figuratively)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "046babe5-686a-4e17-bd49-c1592a8030e0",
+    "term": "(~に/が) 現れる",
+    "definition": "to appear; to show up (physically)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "8f9b7180-b99e-463e-a57e-1accb8465c66",
+    "term": "適切　てきせつ(な)",
+    "definition": "suitable; precise",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "fc5a2a07-27bf-4175-85aa-f5f803932c6e",
+    "term": "自然に",
+    "definition": "naturally",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "99392e80-4a3e-4889-b1c7-37d3014130bc",
+    "term": "場面",
+    "definition": "scene",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "e92cc2ea-cb3e-49cd-b5a2-180a330a0cb0",
+    "term": "観察する",
+    "definition": "to observe",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "316f6fe4-fd73-41e0-815e-d8fd4c64e046",
+    "term": "年齢　ねんれい",
+    "definition": "age (of a person)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "055cb5b2-2df3-4bfe-86f8-1618309c7902",
+    "term": "男性",
+    "definition": "young man",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "f269dc90-4894-4390-8ba6-e0d89f74a125",
+    "term": "俺",
+    "definition": "I (more casual than 僕)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "b28bfccb-8b0d-4ced-aec3-9a714b595547",
+    "term": "めっちゃ",
+    "definition": "very (colloquial for とても)",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "67af2c3a-e439-4acc-875a-c4ce075fa450",
+    "term": "うまいやろう",
+    "definition": "Kanazawa dialect for おいしいだろう",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "8b808edf-bc72-4abf-baa2-9ec7e3ab43ac",
+    "term": "随分　ずいぶん",
+    "definition": "a lot; very much (more than expected)",
+    "tags": ["adverb"]
+  },
+  {
+    "_id": "fd629aa4-499b-44cf-ad34-40e7933c0c04",
+    "term": "恋人",
+    "definition": "boyfriend / girlfriend / lover",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "34bb704c-171e-497b-a20a-6cc607df18e3",
+    "term": "男女",
+    "definition": "man and woman",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "e9758c25-28bb-4bfe-baef-096bd9568a10",
+    "term": "NはNPの一つです<div><br></div><div>ラーメンは私が大好きな食べ物の一つです。</div>",
+    "definition": "N is one of (NP) (where N is not a person)<div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "93748c5a-26fd-4a8d-a360-9e5b8e4431cc",
+    "term": "(Person)はNPの一人です<div><br></div><div>トムさんは選べたの一人です。</div>",
+    "definition": "(Person) is one of (NP)<div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "40c047c8-22c4-4f83-a2c7-c751aa2bbf0a",
+    "term": "<div>verb / i-adj: negative form of base<br></div><div>noun / na-adj: で</div><div>then なければ or なくては<br></div><div>then いけません or なりません</div><div></div>",
+    "definition": "grammar point for {have to / must / should} in FORMAL<div>-do not use for suggestion</div>",
+    "tags": ["grammar", "sentence"]
+  },
+  {
+    "_id": "fdd71971-cb4e-43ee-9b37-70017089f242",
+    "term": "<div>negative form of base, then</div>\n<div>なきゃなんない</div><div>or なくちゃなんない</div>\n<div></div><div>\n</div>",
+    "definition": "grammar point for {have to / must / should} in CASUAL<div>-do not use for suggestion</div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "ea0c8d62-baee-4695-a0de-76173dd98a10",
+    "term": "NPではなくて、NP.<div><br></div><div>先生には、「じゃあ、また」ではなくて、「失礼します」と言わなくてはいけませんよ。</div>",
+    "definition": "not A, but B (grammar) (formal)<div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "523e40c3-82a0-4f61-ab83-fbb50249e25a",
+    "term": "NPじゃなくて、NP<div><br></div><div>いえ、日本語の授業はここじゃなくて、となりの教室だよ。</div>",
+    "definition": "Not A, but B (grammar) (casual)<div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "29c03337-2ee2-4b45-ad08-3ebd558f8e88",
+    "term": "Vplain ~必要がある<div><br></div><div>この問題について考える必要があります。</div>",
+    "definition": "there is a need to (V)<div>it is necessary to (V)</div><div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "31652872-2625-48ac-ae81-4c7912dded02",
+    "term": "V(plain) ~必要はない　-必要はありません",
+    "definition": "there is no need to (V)<div>it is not necessary to (V)</div>\n<div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "77e10b79-c556-4b28-b0ad-3b82bd4ac1bd",
+    "term": "Xにとって<div><br></div><div>空気と水は人や動物にとってぜったいに必要なものです。</div>",
+    "definition": "something/someone is important, necessary, good, difficult etc. from the standpoint of X<div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "07aa105d-d062-4146-80c5-953e72c9bf79",
+    "term": "Nのために<div><br></div><div>父は家族にためにいっしょけんめい働いている。</div>",
+    "definition": "for the sake of N,<div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "db6522c5-d777-485a-bd99-250dcbd025bf",
+    "term": "野良猫",
+    "definition": "stray cat",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "78fdcc28-c065-4b55-9a9c-feea64217512",
+    "term": "遅れ",
+    "definition": "lag; falling-behind",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "7848b2d6-8947-40cb-98cb-ed2ee7a2367e",
+    "term": "遅れそうです",
+    "definition": "It looks like I might be running late.",
+    "tags": ["sentence"]
+  },
+  {
+    "_id": "ca2465d6-dced-4820-a107-8f004be89e23",
+    "term": "ケータイ",
+    "definition": "portable phone (umbrella term that includes smartphones)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "6beca696-8350-4118-97d7-55f8505f085b",
+    "term": "面白い",
+    "definition": "interesting; funny",
+    "tags": ["adjective"]
+  },
+  {
+    "_id": "bf51da25-8918-40a8-88b4-322354d289da",
+    "term": "(person に) (message を) 連絡する",
+    "definition": "to get in contact (with)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "c4f27a51-2a3b-458f-85cb-22c16d8cb8e3",
+    "term": "お願い (noun)",
+    "definition": "request; favor",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "a321aa13-c1a5-46d2-867e-72b0c1cf1712",
+    "term": "課長",
+    "definition": "section chief",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "4e9d33de-9415-4d76-98b0-6a058f936513",
+    "term": "~過ぎ",
+    "definition": "past; after (N)",
+    "tags": ["noun", "suffix"]
+  },
+  {
+    "_id": "473fb80f-b5b6-4413-bf30-a8f60c502010",
+    "term": "(noun が) (intransitive V) ~てある<div><br></div><div>窓が開けてある。</div>",
+    "definition": "verb ending for result of an intentional action&nbsp;<div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "68d88229-80c7-46ce-8154-7876cc06148f",
+    "term": "そりゃ",
+    "definition": "casual contraction for それは",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "133de742-2848-440f-8696-017f883a9267",
+    "term": "よくできる",
+    "definition": "to be well made",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "a04dfdda-80a9-449e-845a-29c790b06359",
+    "term": "(adj) ~方<div><br></div><div>あ！きれいな方のお姉ちゃんだ！</div>",
+    "definition": "the (adj) one<div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "8ae8122f-9860-433e-88be-f37c5d7f506a",
+    "term": "一言",
+    "definition": "a few words; something (to say)",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "ee0266d3-c8c9-4b55-bb2f-b62449f4db40",
+    "term": "~てはいけない",
+    "definition": "must not (V); may not (V)",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "155f2e66-8658-4174-aeaf-100f82577cb7",
+    "term": "デタラメ (な)",
+    "definition": "-nonsense; bullshit<div>-random; unsystematic</div>",
+    "tags": ["adjective", "noun"]
+  },
+  {
+    "_id": "be2e497d-cdd7-4c76-aa53-d98636228a98",
+    "term": "生物学",
+    "definition": "biology",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "196259f4-6259-4c7a-a932-9acb112c3637",
+    "term": "また、~<div><br></div><div>この本は面白く、また、生物学の勉強にもなります。</div>",
+    "definition": "also; additionally (sentence) (formal)<div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "3dffd266-6c6a-4cca-9f12-cb75411f54c2",
+    "term": "<div>(plain V or A-i)し、</div><div>(plain N or A-Na) だし、</div><div><br></div>日本語は難しいし、漢字も多いし、大変です。",
+    "definition": "Suffix for listing multiple reasons, or one reason with implication of more<div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "3935b955-1a7a-496f-baa6-bbb6030073e7",
+    "term": "現金",
+    "definition": "cash",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "51bf070f-54dd-4e6e-b998-430202180e77",
+    "term": "Xの代わりに<div><br></div><div>何かを買った時、現金やカードの代わりにスマホで払う人がふえている。</div>",
+    "definition": "instead of (X), (where X is used under normal circumstances)<div>",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "2be36910-1fa4-4d71-9b92-cc62c489b285",
+    "term": "<div>AかBか</div><div><br></div>私はびじゅつは分からないので、この絵が上手か上手じゃないかよく分からない。",
+    "definition": "<div>whether A or B; either A or B</div><div>",
+    "tags": ["grammar", "sentence"]
+  },
+  {
+    "_id": "9e1af9c3-6ab3-44e5-b627-f88b7153057b",
+    "term": "教室",
+    "definition": "classroom",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "5fc628fc-0eec-4728-be86-5f80ceaea272",
+    "term": "クーラー",
+    "definition": "cooling unit&nbsp;",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "e38304bd-9a37-429a-9534-530593eaf4ef",
+    "term": "効く",
+    "definition": "to work (something が); to act (on に)",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "28fa0573-a35b-4645-bc96-905ae624f307",
+    "term": "冷え性",
+    "definition": "sensitivity to cold",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "eee8a7a2-09b5-4778-9221-8c1091aa6ab3",
+    "term": "天井",
+    "definition": "ceiling",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "0159adab-d4f3-4b9c-a4cc-07dd73ed18d7",
+    "term": "のどが渇いた　のどがかわいた",
+    "definition": "I’m thirsty",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "42056beb-35be-4d1d-b659-0822281c69d4",
+    "term": "なんでやねん",
+    "definition": "what the hell?",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "55821928-110f-4bad-9c94-cdcfb7cbaf22",
+    "term": "未来",
+    "definition": "future",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "f3555be1-a850-4b06-a9a3-49facf11fc75",
+    "term": "どんぶらこ",
+    "definition": "peach floating on river (onomatopoeia)",
+    "tags": ["onomatopoeia"]
+  },
+  {
+    "_id": "a49f92b2-b401-49ea-a180-3ea86377e7cf",
+    "term": "負け犬",
+    "definition": "loser",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "f5f45e14-5936-4afd-a0c3-ff253b414232",
+    "term": "国際",
+    "definition": "international",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "b3273ef8-99f7-46a1-bed1-0fdf745346f3",
+    "term": "姉妹都市",
+    "definition": "sister city",
+    "tags": ["noun"]
+  },
+  {
+    "_id": "3ea11532-ef7a-456d-aa22-2d7a565f7bd2",
+    "term": "何よりも、",
+    "definition": "most importantly,",
+    "tags": ["expression"]
+  },
+  {
+    "_id": "a0db35c3-d4dc-489a-8e8e-4a0b28811510",
+    "term": "(X) を (Y) に似せる",
+    "definition": "to make X resemble Y",
+    "tags": ["verb"]
+  },
+  {
+    "_id": "98c9ecb2-a025-4351-aa10-c41db780406f",
+    "term": "(V)~ておく",
+    "definition": "to (V) ahead of time&nbsp;",
+    "tags": ["grammar"]
+  },
+  {
+    "_id": "1a029830-f226-4d4a-873d-6501ca76d96b",
+    "term": "世界観",
+    "definition": "-setting (of a fictional work)<div>-worldview</div>",
+    "tags": ["noun"]
+  }
+]

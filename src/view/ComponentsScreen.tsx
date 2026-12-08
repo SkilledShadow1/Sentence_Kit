@@ -1,105 +1,107 @@
 import { useState } from "react";
 import { Component } from "./Component";
-import EditComponentsScreen, {
-    type NewComponentData
-} from "./EditComponentScreen";
 import "./ComponentsScreen.css";
+import EditComponentsScreen, {
+  type NewComponentData,
+} from "./EditComponentScreen";
 
 interface ComponentsScreenProps {
-    onLogout: () => void;
-    onGenerate: () => void;
-    onTutorial: () => void;
+  onLogout: () => void;
+  onGenerate: () => void;
+  onTutorial: () => void;
+  onCustomCard: () => void;
 }
 
 interface ComponentData extends NewComponentData {
-    id: number;
+  id: number;
 }
 
 export default function ComponentsScreen({
-    onLogout,
-    onGenerate,
-    onTutorial
+  onLogout,
+  onGenerate,
+  onTutorial,
+  onCustomCard,
 }: ComponentsScreenProps) {
-    const [components, setComponents] = useState<ComponentData[]>([]);
+  const [components, setComponents] = useState<ComponentData[]>([]);
 
-    const [quantities, setQuantities] = useState<Record<number, number>>({});
+  const [quantities, setQuantities] = useState<Record<number, number>>({});
 
-    const [isPopupOpen, setIsPopupOpen] = useState(false);
+  const [isPopupOpen, setIsPopupOpen] = useState(false);
 
-    const handleQuantityChange = (id: number, newQuantity: number) => {
-        setQuantities((previous) => ({
-            ...previous,
-            [id]: newQuantity
-        }));
+  const handleQuantityChange = (id: number, newQuantity: number) => {
+    setQuantities((previous) => ({
+      ...previous,
+      [id]: newQuantity,
+    }));
+  };
+
+  const handleAddComponent = (newComponent: NewComponentData) => {
+    const newId = Date.now();
+
+    const componentWithId: ComponentData = {
+      id: newId,
+      ...newComponent,
     };
 
-    const handleAddComponent = (newComponent: NewComponentData) => {
-        const newId = Date.now();
+    setComponents((previous) => [...previous, componentWithId]);
 
-        const componentWithId: ComponentData = {
-            id: newId,
-            ...newComponent
-        };
+    setQuantities((previous) => ({
+      ...previous,
+      [newId]: 1,
+    }));
 
-        setComponents((previous) => [
-            ...previous,
-            componentWithId
-        ]);
+    setIsPopupOpen(false);
+  };
 
-        setQuantities((previous) => ({
-            ...previous,
-            [newId]: 1
-        }));
+  return (
+    <div className="components-screen">
+      <header className="components-screen-header">
+        <h1>Components</h1>
+        <button onClick={onCustomCard}> Custom Cards...</button>
+        <button onClick={onLogout}>LOGOUT ⏻</button>
+      </header>
 
-        setIsPopupOpen(false);
-    };
+      <main className="components-screen-grid">
+        {components.map((component) => (
+          <Component
+            key={component.id}
+            name={component.name}
+            tags={component.tags}
+            type={component.type}
+            quantity={quantities[component.id]}
+            onQuantityChange={(newQuantity) =>
+              handleQuantityChange(component.id, newQuantity)
+            }
+          />
+        ))}
 
-    return (
-        <div className="components-screen">
-            <header className="components-screen-header">
-                <h1>Components</h1>
-                <button onClick={onLogout}>LOGOUT ⏻</button>
-            </header>
+        <button
+          className="add-component-button"
+          onClick={() => setIsPopupOpen(true)}
+          aria-label="Add component"
+        >
+          +
+        </button>
+      </main>
 
-            <main className="components-screen-grid">
-                {components.map((component) => (
-                    <Component
-                        key={component.id}
-                        name={component.name}
-                        tags={component.tags}
-                        type={component.type}
-                        quantity={quantities[component.id]}
-                        onQuantityChange={(newQuantity) => handleQuantityChange(component.id, newQuantity)}
-                    />
-                ))}
+      <footer className="components-screen-footer">
+        <button onClick={onGenerate}>Generate</button>
+      </footer>
 
-                <button
-                    className="add-component-button"
-                    onClick={() => setIsPopupOpen(true)}
-                    aria-label="Add component"
-                >
-                    +
-                </button>
-            </main>
+      <button
+        className="tutorial-button"
+        onClick={onTutorial}
+        aria-label="Open tutorial"
+      >
+        ?
+      </button>
 
-            <footer className="components-screen-footer">
-                <button onClick={onGenerate}>Generate</button>
-            </footer>
-
-            <button
-                className="tutorial-button"
-                onClick={onTutorial}
-                aria-label="Open tutorial"
-            >
-                ?
-            </button>
-
-            {isPopupOpen && (
-                <EditComponentsScreen
-                    onClose={() => setIsPopupOpen(false)}
-                    onDone={handleAddComponent}
-                />
-            )}
-        </div>
-    );
+      {isPopupOpen && (
+        <EditComponentsScreen
+          onClose={() => setIsPopupOpen(false)}
+          onDone={handleAddComponent}
+        />
+      )}
+    </div>
+  );
 }
