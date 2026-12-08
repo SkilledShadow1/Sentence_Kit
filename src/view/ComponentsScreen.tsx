@@ -28,6 +28,8 @@ export default function ComponentsScreen({
 
   const [isPopupOpen, setIsPopupOpen] = useState(false);
 
+  const [editComponentId, setEditingComponentId] = useState<number | null>(null);
+
   const handleQuantityChange = (id: number, newQuantity: number) => {
     setQuantities((previous) => ({
       ...previous,
@@ -53,12 +55,25 @@ export default function ComponentsScreen({
     setIsPopupOpen(false);
   };
 
+  const handleEditComponent = (updatedComponent: NewComponentData) => {
+    setComponents((previous) =>
+        previous.map((component) =>
+            component.id === editComponentId ? {...component, ...updatedComponent } : component
+        )
+    );
+
+    setIsPopupOpen(false);
+    setEditingComponentId(null);
+  };
+
   return (
     <div className="components-screen">
       <header className="components-screen-header">
         <h1>Components</h1>
-        <button onClick={onCustomCard}> Custom Cards...</button>
-        <button onClick={onLogout}>LOGOUT ⏻</button>
+        <div className="components-screen-header-buttons">
+            <button onClick={onCustomCard}> Custom Cards...</button>
+            <button onClick={onLogout}>LOGOUT ⏻</button>
+        </div>
       </header>
 
       <main className="components-screen-grid">
@@ -72,6 +87,10 @@ export default function ComponentsScreen({
             onQuantityChange={(newQuantity) =>
               handleQuantityChange(component.id, newQuantity)
             }
+            onEdit={() => {
+                setEditingComponentId(component.id);
+                setIsPopupOpen(true);
+            }}
           />
         ))}
 
@@ -98,8 +117,30 @@ export default function ComponentsScreen({
 
       {isPopupOpen && (
         <EditComponentsScreen
-          onClose={() => setIsPopupOpen(false)}
-          onDone={handleAddComponent}
+          onClose={() => {
+            setIsPopupOpen(false);
+            setEditingComponentId(null);
+          }}
+          onDone={
+            editComponentId !== null ? handleEditComponent : handleAddComponent
+          }
+          initialData={
+            editComponentId !== null
+            ? (() => {
+                    const component = components.find(
+                        (component) => component.id === editComponentId
+                    );
+
+                    if (!component) return undefined;
+
+                    return {
+                        name: component.name,
+                        type: component.type,
+                        tags: component.tags,
+                    };
+            })()
+            : undefined
+          }
         />
       )}
     </div>

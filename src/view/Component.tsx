@@ -4,6 +4,7 @@ interface ComponentProps {
   type: "word" | "grammar";
   quantity: number;
   onQuantityChange: (newQuantity: number) => void;
+  onEdit: () => void;
 }
 
 export function Component({
@@ -12,17 +13,21 @@ export function Component({
   type,
   quantity,
   onQuantityChange,
+  onEdit,
 }: ComponentProps) {
   return (
     <div className="component">
       <span className="component-type">{type === "word" ? "W" : "G"}</span>
 
-      <div className="component-top">
+      <div className="component-top" onClick={onEdit}>
         <h3 className="component-name">{name}</h3>
 
         <div className="component-quantity">
           <button
-            onClick={() => onQuantityChange(quantity + 1)}
+            onClick={(event) => {
+                event.stopPropagation();
+                onQuantityChange(quantity + 1);
+            }}
             aria-label={`Increase ${name} quantity`}
           >
             +
@@ -31,7 +36,10 @@ export function Component({
           <span>{quantity}</span>
 
           <button
-            onClick={() => onQuantityChange(Math.max(0, quantity - 1))}
+            onClick={(event) => {
+                event.stopPropagation();
+                onQuantityChange(Math.max(0, quantity - 1));
+            }}
             aria-label={`Decrease ${name} quantity`}
           >
             -

@@ -9,12 +9,13 @@ export interface NewComponentData {
 interface EditComponentsScreenProps {
     onClose: () => void;
     onDone: (component: NewComponentData) => void;
+    initialData?: NewComponentData;
 }
 
-export default function EditComponentsScreen({onClose, onDone}: EditComponentsScreenProps) {
-    const [name, setName] = useState("");
-    const [type, setType] = useState<"word" | "grammar">("word");
-    const [tagsText, setTagsText] = useState("");
+export default function EditComponentsScreen({onClose, onDone, initialData,}: EditComponentsScreenProps) {
+    const [name, setName] = useState(initialData?.name ?? "");
+    const [type, setType] = useState<"word" | "grammar">(initialData?.type ?? "word");
+    const [tagsText, setTagsText] = useState(initialData?.tags.join(", ") ?? "");
 
     const handleDone = () => {
         const newComponent: NewComponentData = {
@@ -39,7 +40,9 @@ export default function EditComponentsScreen({onClose, onDone}: EditComponentsSc
             >
                 {/* popup header */}
                 <div className="edit-component-header">
-                    <h2 id="edit-component-title">Build Component</h2>
+                    <h2 id="edit-component-title">
+                        {initialData ? "Edit Component" : "Build Component"}
+                    </h2>
                     <button
                         className="edit-component-close"
                         onClick={onClose}

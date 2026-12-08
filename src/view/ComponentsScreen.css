@@ -136,8 +136,14 @@
   color: black;
 }
 
-.components-screen-header button {
+/* custom cards and logout buttons */
+.components-screen-header-buttons {
   display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.components-screen-header button {
   padding: 12px 20px;
   background: white;
   border: 2px solid #333;
@@ -175,13 +181,14 @@
 }
 
 .components-screen-footer button {
-  padding: 12px 60px;
+  padding: 15px 150px;
   font-size: 20px;
   background: white;
   border: 2px solid #333;
   border-radius: 4px;
   cursor: pointer;
   color: black;
+  font-weight: bold;
 }
 
 /* tutorial (?) button */
