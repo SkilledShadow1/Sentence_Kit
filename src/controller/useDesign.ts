@@ -54,7 +54,7 @@ export interface ModelActions {
   /**
    * Add Anki API path.
    */
-  addAnkiAPIFilepath(APIFile: string): void;
+  addAnkiAPIFilepath(APIFile: File): void;
 
 
   /**
@@ -199,9 +199,9 @@ export function useDesign(): SentenceKitController {
   }
 
 
-  function handleAddAnkiAPIFilepath(APIFilepath: string): void {
-    // Try to set the current API filepath. If an error occurs, throw it!
-    AnkiFile.readAnkiFile(APIFilepath).then((value) => {this.CurrentAnkiFile = value})
+  function handleAddAnkiAPIFilepath(APIFile: File): void {
+    // Try to load the selected Anki file. If an error occurs, throw it!
+    AnkiFile.readAnkiFile(APIFile).then((value) => {this.CurrentAnkiFile = value})
     
   }
 

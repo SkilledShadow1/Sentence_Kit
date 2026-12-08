@@ -1,10 +1,10 @@
 // This connects to the repository (AnkiPack) to allow for an easy way to the system to grab cards.
 import { Collection } from "ankipack";
-import { readFile } from "node:fs/promises";
+//import { readFile } from "node:fs/promises";
 import initSqlJs from "sql.js";
 import { AnkiDeck } from "../model/AnkiDeck.ts";
 
-const JAPANESE_APKG_PATH: string = "src/repository/Japanese.apkg";
+//const JAPANESE_APKG_PATH: string = "src/repository/Japanese.apkg";
 
 export class AnkiFile {
   private readonly collection: Collection;
@@ -15,10 +15,10 @@ export class AnkiFile {
     this.decks = AnkiFile.getUsableDecks(collection);
   }
 
-  public static async readAnkiFile(path: string): Promise<AnkiFile> {
+  public static async readAnkiFile(file: File): Promise<AnkiFile> {
     const SQL = await initSqlJs();
-    const file = await readFile(path);
-    const collection = Collection.open(file, SQL);
+    const bytes = new Uint8Array(await file.arrayBuffer());
+    const collection = Collection.open(bytes, SQL);
 
     return new AnkiFile(collection);
   }
@@ -62,12 +62,12 @@ export class AnkiFile {
   }
 }
 
-AnkiFile.readAnkiFile(JAPANESE_APKG_PATH).then((ankiFile) => {
-  const deckName: string = "Japanese::General";
-  const deck: AnkiDeck | undefined = ankiFile.getDeckByName(deckName);
-  if (deck === undefined) return;
+// AnkiFile.readAnkiFile(JAPANESE_APKG_PATH).then((ankiFile) => {
+//   const deckName: string = "Japanese::General";
+//   const deck: AnkiDeck | undefined = ankiFile.getDeckByName(deckName);
+//   if (deck === undefined) return;
 
-  for (const card of ankiFile.getDecks().at(0)?.getCards() || []) {
-    console.log(card);
-  }
-});
+//   for (const card of ankiFile.getDecks().at(0)?.getCards() || []) {
+//     console.log(card);
+//   }
+// });
