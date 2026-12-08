@@ -1,7 +1,7 @@
 // This connects to the repository (AnkiPack) to allow for an easy way to the system to grab cards.
 import { Collection } from "ankipack";
 //import { readFile } from "node:fs/promises";
-import { readFile } from "fs/promises";
+//import { readFile } from "fs/promises";
 import initSqlJs from "sql.js";
 import { Card } from "../model/Card.ts";
 import { SKCollection } from "../model/SKCollection.ts";
@@ -32,20 +32,20 @@ export class AnkiFileReader {
   }
 }
 
-class AnkiFileReaderConsole extends AnkiFileReader {
-  public static async readAnkiFileConsole(path: string): Promise<SKCollection> {
-    const SQL = await initSqlJs();
-    const file = await readFile(path);
-    const collection = Collection.open(file, SQL);
+// class AnkiFileReaderConsole extends AnkiFileReader {
+//   public static async readAnkiFileConsole(path: string): Promise<SKCollection> {
+//     const SQL = await initSqlJs();
+//     const file = await readFile(path);
+//     const collection = Collection.open(file, SQL);
 
-    return AnkiFileReader.createDeck(collection);
-  }
-}
+//     return AnkiFileReader.createDeck(collection);
+//   }
+// }
 
 // FOR TESTING PURPOSES ONLY
-const JAPANESE_APKG_PATH: string = "src/repository/Japanese.apkg";
-AnkiFileReaderConsole.readAnkiFileConsole(JAPANESE_APKG_PATH).then(
-  (ankiFile) => {
-    console.log(JSON.stringify(ankiFile.getTagsDetails()));
-  },
-);
+// const JAPANESE_APKG_PATH: string = "src/repository/Japanese.apkg";
+// AnkiFileReaderConsole.readAnkiFileConsole(JAPANESE_APKG_PATH).then(
+//   (ankiFile) => {
+//     console.log(JSON.stringify(ankiFile.getTagsDetails()));
+//   },
+// );
