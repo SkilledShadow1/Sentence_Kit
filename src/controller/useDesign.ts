@@ -238,11 +238,23 @@ export function useDesign(): SentenceKitController {
   let CurrentAnkiFile = SKCollection.getInstance();
   let CurrentAnkiFileExists = true;
   const CurrentComponents: Map<string, [number, Component]> = new Map();
-  let RandomCards: Card[] = [];
+  let RandomCards: Map<string, Card> = new Map();
 
   function handleRollCards(): void {
-    RandomCards = [];
+    RandomCards = new Map();
     for (const comp of CurrentComponents) {
+      let cardCandidates : Card[] = comp[1][1].getListOfFlashcards(CurrentAnkiFile)
+      var cardstoadd = comp[1][0]
+      while(cardstoadd > 0 && cardCandidates.length > 0) {
+        //cards[Math.floor(Math.random() * cards.length)]
+        var index = Math.floor(Math.random() * cardCandidates.length)
+        const candidate = cardCandidates[index]
+        cardCandidates = cardCandidates.splice(index, 1)
+        RandomCards.set(candidate.id, candidate)
+        cardstoadd -= 1
+        // this is a little bit silly, but i can't imagine we're going to need more than ~3 cards per thingy.
+        // I'm counting this efficient enough.
+      }
     }
   }
 
@@ -358,5 +370,7 @@ export function useDesign(): SentenceKitController {
     TutorialActive,
     CurrentAnkiFile,
     CurrentAnkiFileExists,
+    CurrentComponents,
+    RandomCards
   };
 }
