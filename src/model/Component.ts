@@ -1,6 +1,6 @@
 // Represents a category of flashcards.
 
-import type { Card } from "./Card";
+import { TypedCard, type Card } from "./Card";
 import type { SKCollection } from "./SKCollection";
 
 // Has a name and a list of tags, can get a random flashcard that fits that amount of flags.
@@ -33,14 +33,21 @@ export class Component {
 
   // Generate a flashcard from SKCollection that corresponds to the tags on this component.
   // This should return whatever a Card.
-  public getRandomFlashcard(collection: SKCollection): Card {
+  public getRandomFlashcard(collection: SKCollection): TypedCard {
     const cards = this.getListOfFlashcards(collection);
     return cards[Math.floor(Math.random() * cards.length)];
   }
 
-  public getListOfFlashcards(collection: SKCollection): Card[] {
+  public getListOfFlashcards(collection: SKCollection): TypedCard[] {
     const tagList: string[] = [];
     this.tags.forEach((v, k) => (v ? tagList.push(k) : null));
-    return collection.deckSearch(tagList);
+    const cards: Card[] = collection.deckSearch(tagList);
+    const returnval : TypedCard[] = []
+    for(var card of cards) {
+      const typedCard = new TypedCard(card)
+      typedCard.type = this.type
+      returnval.push(typedCard)
+    }
+    return returnval
   }
 }

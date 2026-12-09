@@ -1,6 +1,7 @@
 //Values used to create an in-house card, independent of any Anki package format.
 
 import type { CollectionNote } from "ankipack";
+import { Term } from "../view/Term"
 
 //Tags are optional; new cards always receive an ID automatically.
 export interface CardInput {
@@ -21,6 +22,8 @@ export interface CardRecord {
   definition: string;
   tags: string[];
 }
+
+
 
 // A normalized card used by custom cards and imported Anki notes alike.
 export class Card {
@@ -100,4 +103,14 @@ export class Card {
   public toString(): string {
     return `Card(id: ${this.id}, term: ${this.term}, definition: ${this.definition}, tags: ${this.tags.join(", ")})`;
   }
+}
+
+
+
+/**
+ *  Used when exporting the card to a view from a given component.
+ *  The view needs to know what type of card this is {@link Term}, but no part of the model needs it.
+ */
+export class TypedCard extends Card {
+  public type: "Word" | "Grammar" = "Word"
 }

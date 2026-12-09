@@ -1,3 +1,4 @@
+import { Card, TypedCard } from "../model/Card";
 import { Term } from "./Term";
 
 /** Props for {@link Toolbar}. */
@@ -51,11 +52,51 @@ const term5 = {
   termShown: "tú",
 };
 
-const exampleTerms = [term1, term2, term3, term4, term5];
+const card1 = new TypedCard(
+  new Card({
+  term: "rojo",
+  definition: "red"
+}))
+const card2 = new TypedCard(
+  new Card({
+    term: "mesa",
+    definition: "table"
+}))
+const card3 = new TypedCard(
+  new Card({
+    term: "pretérito",
+    definition: "preterite"
+  }))
+const card4 = new TypedCard(
+  new Card({
+    term: "hablar",
+    definition: "to speak"
+  })
+)
+const card5 = new TypedCard(
+  new Card({
+    term: "tú",
+    definition: "you (informal)"
+  })
+)
+card1.type = "Word"
+card2.type = "Word"
+card3.type = "Grammar"
+card4.type = "Word"
+card5.type = "Word"
+
+
+
+
+
+const exampleTerms : TypedCard[] = [card1, card2, card3, card4, card5];
+
+function onTranslateTerms() {
+  // Do this here. Card data should have the information to make this possible from the view.
+}
 
 export function PracticeScreen({
   onLogout,
-  onTranslateTerms,
   onReroll,
   onBackArrow,
   onTutorial,
@@ -72,13 +113,11 @@ export function PracticeScreen({
       </aside>
       <section className="practice-terms-box">
         {exampleTerms.map((term) => (
-          <Term
-            id={term.id}
-            orignialTerm={term.originalTerm}
-            termShown={term.termShown}
-            translatedTerm={term.translatedTerm}
-            type={term.type === "word" ? "word" : "grammar"}
-          />
+          <Term card={term} 
+          onTermClicked={function (termShown: string): void {
+            throw new Error("Function not implemented.");
+          } } 
+          termShown={term.term}/>
         ))}
       </section>
       <section className="practice-text-box">

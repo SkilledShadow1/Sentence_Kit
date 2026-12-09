@@ -24,7 +24,9 @@ import { Component } from "../model/Component";
 import { SKCollection } from "../model/SKCollection";
 import { AnkiFileReader } from "../repository/AnkiPackConnector";
 
-declare const ScreenState: "Login" | "Components" | "Practice";
+
+export const SCREEN_STATES = ["Login", "Components", "Practice"] as const;
+export type ScreenState = (typeof SCREEN_STATES)[number];
 
 /**
  * Operations the view is allowed to perform on the model (through this, the controller)
@@ -126,10 +128,6 @@ export interface ModelActions {
    */
   resetPassword(email: string, username: string, forgotpasstoken: any): void;
 
-  /**
-   * Switch main screens.
-   */
-  switchState(newstate: typeof ScreenState): void;
 
   /**
    * Roll all cards, drawing random terms from the selected components.
@@ -163,9 +161,9 @@ export interface SentenceKitController {
 
   // More generic screen states. Add other popups here.
   // Edit the ScreenState type declaration above.
-  CurrentScreenState: typeof ScreenState;
+  //CurrentScreenState: ScreenState;
   // Tutorial screens should match the CurrentScreenState as well.
-  TutorialActive: boolean;
+  //TutorialActive: boolean;
 
   // Current Repository state.
   CurrentAnkiFile: SKCollection;
@@ -223,7 +221,6 @@ export function useDesign(): SentenceKitController {
     assignTagToCard: handleAssignTagToCard,
     forgotPasswordRequest: handleForgotPasswordRequest,
     resetPassword: handleResetPassword,
-    switchState: handleSwitchState,
     getComponent: (id) => {
       return getComponentData(id, 1) as Component | false;
     },
@@ -233,8 +230,7 @@ export function useDesign(): SentenceKitController {
     rollCards: handleRollCards,
   };
 
-  let CurrentScreenState: typeof ScreenState = "Components";
-  let TutorialActive: boolean = false;
+  //let TutorialActive: boolean = false;
   let CurrentAnkiFile = SKCollection.getInstance();
   let CurrentAnkiFileExists = true;
   const CurrentComponents: Map<string, [number, Component]> = new Map();
@@ -258,10 +254,7 @@ export function useDesign(): SentenceKitController {
     }
   }
 
-  function handleSwitchState(a: typeof ScreenState) {
-    CurrentScreenState = a;
-    TutorialActive = false;
-  }
+  
 
   function getComponentData(
     id: string,
@@ -366,8 +359,6 @@ export function useDesign(): SentenceKitController {
   // Final return statement, creating the controller. Add all other state info relevant to the model here.
   return {
     actions,
-    CurrentScreenState,
-    TutorialActive,
     CurrentAnkiFile,
     CurrentAnkiFileExists,
     CurrentComponents,
