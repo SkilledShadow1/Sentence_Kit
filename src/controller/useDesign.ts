@@ -19,7 +19,7 @@
  */
 
 import { createContext, useContext } from "react";
-import { Card } from "../model/Card";
+import { Card, TypedCard } from "../model/Card";
 import { Component } from "../model/Component";
 import { SKCollection } from "../model/SKCollection";
 import { AnkiFileReader } from "../repository/AnkiPackConnector";
@@ -178,7 +178,7 @@ export interface SentenceKitController {
    * Random cards. Drawn randomly from your current components; draw them again by using actions.RollCards().
    * May be empty or contain erroneous data if you have not called this method.
    */
-  RandomCards: Map<string, Card>;
+  RandomCards: Map<string, TypedCard>;
 
   // note to self: maybe split ModelActions as an interface into ModelActions and RepoActions for readability (even though they still both go through the model!)
   //
@@ -234,12 +234,12 @@ export function useDesign(): SentenceKitController {
   let CurrentAnkiFile = SKCollection.getInstance();
   let CurrentAnkiFileExists = true;
   const CurrentComponents: Map<string, [number, Component]> = new Map();
-  let RandomCards: Map<string, Card> = new Map();
+  let RandomCards: Map<string, TypedCard> = new Map();
 
   function handleRollCards(): void {
     RandomCards = new Map();
     for (const comp of CurrentComponents) {
-      let cardCandidates : Card[] = comp[1][1].getListOfFlashcards(CurrentAnkiFile)
+      let cardCandidates : TypedCard[] = comp[1][1].getListOfFlashcards(CurrentAnkiFile)
       var cardstoadd = comp[1][0]
       while(cardstoadd > 0 && cardCandidates.length > 0) {
         //cards[Math.floor(Math.random() * cards.length)]
