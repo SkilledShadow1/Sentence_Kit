@@ -5,6 +5,7 @@ interface ComponentProps {
   quantity: number;
   onQuantityChange: (newQuantity: number) => void;
   onEdit: () => void;
+  color: string;
 }
 
 export function Component({
@@ -14,9 +15,10 @@ export function Component({
   quantity,
   onQuantityChange,
   onEdit,
+  color,
 }: ComponentProps) {
   return (
-    <div className="component">
+    <div className="component" style={{ backgroundColor: color }}>
       <span className="component-type">{type === "word" ? "W" : "G"}</span>
 
       <div className="component-top" onClick={onEdit}>

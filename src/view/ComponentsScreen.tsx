@@ -14,6 +14,7 @@ interface ComponentsScreenProps {
 
 interface ComponentData extends NewComponentData {
   id: number;
+  color: string;
 }
 
 export default function ComponentsScreen({
@@ -40,9 +41,13 @@ export default function ComponentsScreen({
   const handleAddComponent = (newComponent: NewComponentData) => {
     const newId = Date.now();
 
+    const hue = (components.length * 137.508) % 360;
+    const color = `hsl(${hue}, 65%, 85%)`;
+
     const componentWithId: ComponentData = {
       id: newId,
       ...newComponent,
+      color: color,
     };
 
     setComponents((previous) => [...previous, componentWithId]);
@@ -84,6 +89,7 @@ export default function ComponentsScreen({
             tags={component.tags}
             type={component.type}
             quantity={quantities[component.id]}
+            color={component.color}
             onQuantityChange={(newQuantity) =>
               handleQuantityChange(component.id, newQuantity)
             }
