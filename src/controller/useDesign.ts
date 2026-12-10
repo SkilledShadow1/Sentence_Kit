@@ -23,7 +23,7 @@ import { Card, TypedCard } from "../model/Card";
 import { Component } from "../model/Component";
 import { SKCollection } from "../model/SKCollection";
 import { AnkiFileReader } from "../repository/AnkiPackConnector";
-
+import {useState} from "react";
 
 export const SCREEN_STATES = ["Login", "Components", "Practice"] as const;
 export type ScreenState = (typeof SCREEN_STATES)[number];
@@ -206,6 +206,7 @@ export function useSentenceKitContext(): SentenceKitController {
   
  */
 export function useDesign(): SentenceKitController {
+
   const actions: ModelActions = {
     login: handleLogin,
     logout: handleLogout,
@@ -233,7 +234,11 @@ export function useDesign(): SentenceKitController {
   //let TutorialActive: boolean = false;
   let CurrentAnkiFile = SKCollection.getInstance();
   let CurrentAnkiFileExists = true;
-  const CurrentComponents: Map<string, [number, Component]> = new Map();
+  //const CurrentComponents: Map<string, [number, Component]> = new Map();
+
+  const [CurrentComponents, setCurrentComponents] = 
+  useState<Map<string, [number, Component]>>(() => new Map());
+
   let RandomCards: Map<string, TypedCard> = new Map();
 
   function handleRollCards(): void {
@@ -301,8 +306,10 @@ export function useDesign(): SentenceKitController {
     name: string,
     type: "Grammar" | "Word",
   ): void {
-    const newComponent = new Component(name, tags, type);
-    CurrentComponents.set(newComponent.id, [1, newComponent]);
+    const component = new Component(name, tags, type);
+    setCurrentComponents((previous) =>
+    new Map(previous).set(component.id, [1, component]),
+  );
   }
 
   function handleEditComponent(
