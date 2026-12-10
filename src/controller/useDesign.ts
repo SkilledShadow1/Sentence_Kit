@@ -246,6 +246,9 @@ export function useDesign(): SentenceKitController {
   const [CurrentComponents, setCurrentComponents] = 
   useState<Map<string, [number, Component]>>(() => new Map());
 
+  const [RandomCards, setRandomCards] =
+  useState<Map<string, TypedCard>>(() => new Map());
+
   /**
    * Apply a change to a copy of CurrentComponents and save the copy as the new state.
    * Always use this instead of mutating CurrentComponents directly
@@ -260,24 +263,22 @@ export function useDesign(): SentenceKitController {
     });
   }
 
-  let RandomCards: Map<string, TypedCard> = new Map();
+  //let RandomCards: Map<string, TypedCard> = new Map();
 
   function handleRollCards(): void {
-    RandomCards = new Map();
+    const rolled = new Map<string, TypedCard>();
     for (const comp of CurrentComponents) {
       const cardCandidates : TypedCard[] = comp[1][1].getListOfFlashcards(CurrentAnkiFile)
-      var cardstoadd = comp[1][0]
+      let cardstoadd = comp[1][0];
       while(cardstoadd > 0 && cardCandidates.length > 0) {
-        //cards[Math.floor(Math.random() * cards.length)]
-        var index = Math.floor(Math.random() * cardCandidates.length)
+        const index = Math.floor(Math.random() * cardCandidates.length)
         const candidate = cardCandidates[index]
         cardCandidates.splice(index, 1) // removes the drawn card so it can't be picked twice
-        RandomCards.set(candidate.id, candidate)
+        rolled.set(candidate.id, candidate);
         cardstoadd -= 1
-        // this is a little bit silly, but i can't imagine we're going to need more than ~3 cards per thingy.
-        // I'm counting this efficient enough.
       }
     }
+    setRandomCards(rolled);
   }
 
   
