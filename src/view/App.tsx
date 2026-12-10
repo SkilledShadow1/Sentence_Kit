@@ -38,14 +38,8 @@ function renderMain(context: SentenceKitController, state: ScreenState, setState
       return (
         <ComponentsScreen
           onLogout={() => alert("Logout button clicked!")}
-<<<<<<< Updated upstream
           onGenerate={() => setState("Practice")}
           onTutorial={() => setTutorialActive(true)}
-          onCustomCard={() => alert("Custom card button clicked!")}
-=======
-          onGenerate={() => context.actions.switchState("Practice")}
-          onTutorial={() => (context.TutorialActive = true)}
->>>>>>> Stashed changes
         />
       );
     }

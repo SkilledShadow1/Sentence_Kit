@@ -9,6 +9,15 @@
   color: black;
 }
 
+.custom-cards-screen h1,
+.custom-cards-screen h2,
+.custom-cards-screen h3,
+.custom-cards-screen p,
+.custom-cards-screen label,
+.custom-cards-screen strong {
+    color: #000000;
+}
+
 /* header */
 .custom-cards-header {
   display: flex;
@@ -208,6 +217,15 @@
   padding: 25px;
   box-sizing: border-box;
   color: black;
+}
+
+.add-card-popup h1,
+.add-card-popup h2,
+.add-card-popup h3,
+.add-card-popup p,
+.add-card-popup label,
+.add-card-popup strong {
+    color: #000000;
 }
 
 /* popup header */

@@ -237,6 +237,15 @@
   color: black;
 }
 
+.edit-component-popup h1,
+.edit-component-popup h2,
+.edit-component-popup h3,
+.edit-component-popup p,
+.edit-component-popup label,
+.edit-component-popup strong {
+    color: #000000;
+}
+
 /* build components header */
 .edit-component-header {
   display: flex;
