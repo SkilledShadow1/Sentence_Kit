@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef } from "react";
 import { Component } from "./Component";
 import "./ComponentsScreen.css";
 import EditComponentsScreen, {
@@ -35,6 +35,10 @@ export default function ComponentsScreen({
   const [isPopupOpen, setIsPopupOpen] = useState(false);
 
   const [editComponentId, setEditingComponentId] = useState<number | null>(null);
+
+  const fileInputRef = useRef<HTMLInputElement>(null);
+
+  const [apkgFile, setApkgFile] = useState<File | null>(null);
 
   const handleQuantityChange = (id: number, newQuantity: number) => {
     setQuantities((previous) => ({
@@ -121,7 +125,27 @@ export default function ComponentsScreen({
                 <button onClick={() => setShowCustomCards(true)}> 
                   Custom Cards...
                 </button>
-                <button onClick={onLogout}>LOGOUT ⏻</button>
+                <button onClick={() => fileInputRef.current?.click()}>
+                  Import File
+                  {apkgFile && (
+                    <span className="file-selected-icon" title={apkgFile.name}>
+                      ✓
+                    </span>
+                  )}
+                </button>
+                <button onClick={onLogout}>Logout ⏻</button>
+                <input
+                  type="file"
+                  accept=".apkg"
+                  ref={fileInputRef}
+                  style={{ display: "none" }}
+                  onChange={(event) => {
+                    const file = event.target.files?.[0];
+                    if (file) {
+                      setApkgFile(file);
+                    }
+                  }}
+                />
             </div>
           </header>
 

@@ -154,6 +154,21 @@
   font-size: 15px;
 }
 
+/* checkmark indicator for successful file uploads */
+.file-selected-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    margin-left: 8px;
+    border-radius: 50%;
+    background-color: #d8f0dc;
+    color: #218838;
+    font-size: 18px;
+    font-weight: bold;
+}
+
 .components-screen-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
