@@ -53,11 +53,13 @@ export function Component({
         <strong>Tags</strong>
 
         <div className="component-tags-list">
-          <ul>
-            {tags.map((tag, index) => (
-              <li key={`${tag}-${index}`}>{tag}</li>
+          <div className="component-tags-container">
+            {tags.map((tag) => (
+              <span className="component-tag" key={tag}>
+                {tag}
+              </span>
             ))}
-          </ul>
+          </div>
         </div>
       </div>
     </div>

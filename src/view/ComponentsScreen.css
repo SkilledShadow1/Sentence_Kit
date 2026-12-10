@@ -4,10 +4,8 @@
   border: 2px solid #333;
   border-radius: 4px;
   padding: 16px;
-  min-height: 190px;
-  display: flex;
-  flex-direction: column;
-  color: black;
+  min-height: 160px;
+  box-sizing: border-box;
 }
 
 /* W/G indicator */
@@ -90,25 +88,36 @@
   background-color: white;
   border: 1px solid #333;
   border-radius: 3px;
-  min-height: 55px;
-  max-height: 100px;
-  padding: 5px 10px;
+  height: 55px;
+  min-height: 0;
+  max-height: 55px;
+  flex: 0 0 55px;
+  padding: 8px;
   color: black;
   width: 100%;
   box-sizing: border-box;
-  text-align: left;
   overflow-y: auto;
+  overflow-x: hidden;
 }
 
-.component-tags-list ul {
-  margin: 0;
-  padding-left: 18px;
+/* container for individual tags */
+.component-tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+/* individual tag boxes */
+.component-tag {
+  display: inline-block;
+  padding: 4px 8px;
+  background-color: #e5e5e5;
+  border: 1px solid #bbb;
+  border-radius: 4px;
   font-size: 12px;
-  text-align: left;
-}
-
-.component-tags-list li {
-  margin-bottom: 3px;
+  color: black;
+  overflow-wrap: anywhere;
 }
 
 /* components screen */
@@ -127,6 +136,8 @@
   justify-content: space-between;
   align-items: center;
   margin-bottom: 30px;
+  flex-wrap: nowrap;
+  min-width: max-content;
 }
 
 .components-screen-header h1 {
@@ -140,6 +151,7 @@
   display: flex;
   align-items: center;
   gap: 12px;
+  flex-shrink: 0;
 }
 
 .components-screen-header button {
@@ -152,6 +164,7 @@
   color: black;
   font-weight: bold;
   font-size: 15px;
+  flex-shrink: 0;
 }
 
 /* checkmark indicator for successful file uploads */
@@ -171,9 +184,14 @@
 
 .components-screen-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(260px, 1fr));
   gap: 24px;
   align-content: start;
+  overflow-x: auto;
+  width: 100%;
+  min-width: 0;
+  padding: 16px 16px 16px 24px;
+  box-sizing: border-box;
 }
 
 /* add component (+) button */
@@ -302,10 +320,10 @@
   align-self: flex-start;
 }
 
-/* name input and tags */
-.edit-component-field input,
-.edit-component-field textarea {
+/* name input */
+.edit-component-field > input {
   width: 100%;
+  height: 10%;
   box-sizing: border-box;
   padding: 10px;
   border: 1px solid #333;
@@ -316,8 +334,58 @@
   font-size: 15px;
 }
 
-.edit-component-field textarea {
-  resize: vertical;
+/* tag input area */
+.edit-component-tags-input {
+  width: 100%;
+  min-height: 70px;
+  padding: 8px;
+  border: 1px solid #333;
+  border-radius: 3px;
+  background-color: white;
+  box-sizing: border-box;
+}
+
+/* container holding the tags */
+.edit-component-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+/* individual tags in popup */
+.edit-component-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 9px;
+  background-color: #e5e5e5;
+  border: 1px solid #e5e0e0;
+  border-radius: 4px;
+  font-size: 13px;
+  color: black;
+}
+
+/* remove tag button */
+.edit-component-tag button {
+  border: none;
+  background: none;
+  padding: 0;
+  color: #555;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* text input inside tag area */
+.edit-component-tags-input input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 5px 2px;
+  font-size: 14px;
+  background: transparent;
+  color: black;
+  box-sizing: border-box;
 }
 
 /* word/grammar switch */

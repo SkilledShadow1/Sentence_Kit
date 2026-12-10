@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type KeyboardEvent } from "react";
 
 export interface NewComponentData {
     name: string;
@@ -15,16 +15,40 @@ interface EditComponentsScreenProps {
 export default function EditComponentsScreen({onClose, onDone, initialData,}: EditComponentsScreenProps) {
     const [name, setName] = useState(initialData?.name ?? "");
     const [type, setType] = useState<"word" | "grammar">(initialData?.type ?? "word");
-    const [tagsText, setTagsText] = useState(initialData?.tags.join(", ") ?? "");
+    const [tagsText, setTagsText] = useState<string[]>(initialData?.tags ?? []);
+    const [tagInput, setTagInput] = useState("");
+
+    const handleAddTag = () => {
+        const newTag = tagInput.trim();
+        if (
+            newTag !== "" &&
+            !tagsText.some((tag) => tag.toLowerCase() === newTag.toLocaleLowerCase())
+        ) {
+            setTagsText((previous) => [...previous, newTag]);
+        }
+        setTagInput("");
+    };
+
+    const handleTagKeyDown = (
+        event: KeyboardEvent<HTMLInputElement>
+    ) => {
+        if (event.key === "Enter") {
+            event.preventDefault();
+            handleAddTag();
+        }
+    };
+
+    const handleRemoveTag = (tagToRemove: string) => {
+        setTagsText((previous) =>
+            previous.filter((tag) => tag !== tagToRemove)
+        );
+    };
 
     const handleDone = () => {
         const newComponent: NewComponentData = {
             name: name.trim(),
-            type: type,
-            tags: tagsText
-                .split(/[,\n]/)
-                .map((tag) => tag.trim())
-                .filter((tag) => tag !== "")
+            type,
+            tags: tagsText,
         };
 
         onDone(newComponent);
@@ -96,13 +120,31 @@ export default function EditComponentsScreen({onClose, onDone, initialData,}: Ed
                     <label htmlFor="component-tags-input">
                         Associated Tags
                     </label>
-                    <textarea
-                        id="component-tags-input"
-                        value={tagsText}
-                        onChange={(event) => setTagsText(event.target.value)}
-                        placeholder="Enter tags separated by commas or new lines"
-                        rows={5}
-                    />
+
+                    <div className="edit-component-tags-input">
+                        <div className="edit-component-tags">
+                            {tagsText.map((tag) => (
+                                <span className="edit-component-tag" key={tag}>
+                                    {tag}
+                                    <button
+                                        type="button"
+                                        onClick={() => handleRemoveTag(tag)}
+                                        aria-label={`Remove ${tag} tag`}
+                                    >
+                                        ×
+                                    </button>
+                                </span>
+                            ))}
+                        </div>
+                        <input
+                            id="component-tags-input"
+                            type="text"
+                            value={tagInput}
+                            onChange={(event) => setTagInput(event.target.value)}
+                            onKeyDown={handleTagKeyDown}
+                            placeholder="Type a tag and press Enter"
+                        />
+                    </div>
                 </div>
 
                 {/* done button */}
