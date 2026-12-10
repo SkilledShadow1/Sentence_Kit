@@ -1,4 +1,6 @@
 import { Card, TypedCard } from "../model/Card";
+import { useState } from "react";
+import "./PracticeScreen.css";
 import { Term } from "./Term";
 
 /** Props for {@link Toolbar}. */
@@ -6,7 +8,7 @@ export interface PracticeScreenProps {
   /** Called when the "LOGOUT" button is clicked. */
   onLogout: () => void;
   /** Called when the "Translate Terms" button is clicked. */
-  onTranslateTerms: () => void;
+  //onTranslateTerms: () => void;
   /** Called when the "Reroll" button is clicked. */
   onReroll: () => void;
   /** Called when the "<-" button is clicked. */
@@ -15,43 +17,12 @@ export interface PracticeScreenProps {
   onTutorial: () => void;
 }
 
-/** sample terms for now */
-const term1 = {
-  id: 1,
-  originalTerm: "rojo",
-  translatedTerm: "red",
-  type: "word",
-  termShown: "rojo",
-};
-const term2 = {
-  id: 2,
-  originalTerm: "mesa",
-  translatedTerm: "table",
-  type: "word",
-  termShown: "mesa",
-};
-const term3 = {
-  id: 3,
-  originalTerm: "pretérito",
-  translatedTerm: "preterite",
-  type: "grammar",
-  termShown: "pretérito",
-};
-const term4 = {
-  id: 4,
-  originalTerm: "hablar",
-  translatedTerm: "to speak",
-  type: "word",
-  termShown: "hablar",
-};
-const term5 = {
-  id: 5,
-  originalTerm: "tú",
-  translatedTerm: "you (informal)",
-  type: "word",
-  termShown: "tú",
-};
+interface TermData {
+  card: TypedCard;
+  termShown: string;
+}
 
+/** sample terms for now */
 const card1 = new TypedCard(
   new Card({
   term: "rojo",
@@ -85,15 +56,7 @@ card3.type = "Grammar"
 card4.type = "Word"
 card5.type = "Word"
 
-
-
-
-
-const exampleTerms : TypedCard[] = [card1, card2, card3, card4, card5];
-
-function onTranslateTerms() {
-  // Do this here. Card data should have the information to make this possible from the view.
-}
+const exampleTerms : TermData[] = [card1, card2, card3, card4, card5].map((card) => ({ card, termShown: card.term }),);
 
 export function PracticeScreen({
   onLogout,
@@ -101,33 +64,53 @@ export function PracticeScreen({
   onBackArrow,
   onTutorial,
 }: PracticeScreenProps) {
+
+  const [terms, setTerms] = useState<TermData[]>(exampleTerms);
+
+  const flip = (t: TermData): TermData => ({
+    ...t,
+    termShown: t.termShown === t.card.term ? t.card.definition : t.card.term,
+  });
+
+
+  const handleTranslateTerm = (id: string) => {
+    setTerms((prev) => prev.map((t) => (t.card.id === id ? flip(t) : t)));
+  };
+
+
+  const handleTranslateAll = () => {
+    setTerms((prev) => prev.map(flip));
+    //onTranslateTerms();
+  };
+
   return (
     <div className="practice-screen">
       <header className="practice-header">
-        <strong className="practice-title">Practice</strong>
+        <h1>Practice</h1>
         <button onClick={onLogout}>LOGOUT ⏻</button>
       </header>
-      <aside className="practice-actions">
-        <button onClick={onTranslateTerms}>Translate Terms</button>
-        <button onClick={onReroll}>Reroll</button>
-      </aside>
-      <section className="practice-terms-box">
-        {exampleTerms.map((term) => (
-          <Term card={term} 
-          onTermClicked={function (termShown: string): void {
-            throw new Error("Function not implemented.");
-          } } 
-          termShown={term.term}/>
-        ))}
-      </section>
+      <p>Type a sentence including <b>at least</b>...</p>
+      <div className="practice-screen-center">
+        <section className="practice-terms-box">
+          {terms.map((term) => (
+            <Term
+              key={term.card.id} 
+              card={term.card} 
+              onTermClicked={() => handleTranslateTerm(term.card.id)} 
+              termShown={term.termShown}/>
+          ))}
+        </section>
+        <aside className="practice-actions">
+          <button onClick={handleTranslateAll}>Translate Terms</button>
+          <button onClick={onReroll}>Reroll</button>
+        </aside>
+      </div>
       <section className="practice-text-box">
-        <p>
-          Type a sentence including <b>at least</b>...
-        </p>
+        <input type="text"/>
       </section>
       <footer className="practice-footer">
-        <button onClick={onBackArrow}>←</button>
-        <button onClick={onTutorial}>?</button>
+        <button className="back-arrow" onClick={onBackArrow}>←</button>
+        <button className="tutorial" onClick={onTutorial}>?</button>
       </footer>
     </div>
   );
