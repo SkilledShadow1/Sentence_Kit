@@ -1,0 +1,320 @@
+/* custom cards screen */
+.custom-cards-screen {
+  min-height: 100vh;
+  padding: 24px 32px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  color: black;
+}
+
+/* header */
+.custom-cards-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.custom-cards-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.custom-cards-title h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+.custom-cards-title button,
+.custom-cards-add-button {
+  padding: 12px 20px;
+  background: white;
+  border: 2px solid #333;
+  border-radius: 4px;
+  height: 48px;
+  cursor: pointer;
+  color: black;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.back-arrow {
+    font-size: 20px;
+    line-height: 1;
+}
+
+/* search */
+.custom-cards-search {
+  margin-bottom: 20px;
+}
+
+.custom-cards-search input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 2px solid #333;
+  border-radius: 4px;
+  height: 48px;
+  background: white;
+  color: black;
+  font-size: 16px;
+}
+
+/* component filter */
+.custom-cards-filter {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.custom-cards-filter label {
+  font-weight: bold;
+}
+
+.custom-cards-filter select {
+  padding: 9px 12px;
+  border: 1px solid #333;
+  border-radius: 4px;
+  background: white;
+  color: black;
+  font-size: 14px;
+}
+
+/* card list */
+.custom-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* individual card */
+.custom-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 16px;
+  border: 2px solid #333;
+  border-radius: 4px;
+  background-color: white;
+  text-align: left;
+}
+
+.custom-card-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.custom-card-content h2 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  text-align: left;
+}
+
+.custom-card-content p {
+  margin: 0;
+  font-size: 15px;
+  color: #555;
+  text-align: left;
+}
+
+/* associated components */
+.custom-card-components {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 12px;
+  text-align: left;
+}
+
+.custom-card-components strong {
+  font-size: 13px;
+}
+
+.custom-card-component-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.custom-card-component-tags span {
+  padding: 6px 10px;
+  background-color: #95c6ec;
+  border: 1px solid #333;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+/* edit and delete buttons */
+.custom-card-actions {
+  display: flex;
+  gap: 8px;
+  align-self: flex-start;
+  flex-shrink: 0;
+}
+
+.custom-card-actions button {
+  width: 35px;
+  height: 35px;
+  background: white;
+  border: 1px solid #333;
+  border-radius: 4px;
+  color: black;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* empty state */
+.custom-cards-empty {
+  padding: 60px 20px;
+  text-align: center;
+  border: 2px dashed #999;
+  border-radius: 4px;
+  color: #555;
+}
+
+.custom-cards-empty h2 {
+  color: black;
+}
+
+/* add cards popup overlay */
+.add-card-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* add cards popup */
+.add-card-popup {
+  position: relative;
+  width: 100%;
+  max-width: 550px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: white;
+  border: 2px solid #333;
+  border-radius: 5px;
+  padding: 25px;
+  box-sizing: border-box;
+  color: black;
+}
+
+/* popup header */
+.add-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.add-card-header h2 {
+  margin: 0;
+  font-size: 26px;
+}
+
+/* close button */
+.add-card-close {
+  width: 38px;
+  height: 38px;
+  background-color: #dfdfdf;
+  border: 1px solid #333;
+  border-radius: 4px;
+  font-size: 18px;
+  cursor: pointer;
+  color: black;
+}
+
+/* input fields */
+.add-card-field {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.add-card-field > label {
+  font-size: 14px;
+  color: #555;
+  text-align: left;
+}
+
+.add-card-field input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #333;
+  border-radius: 3px;
+  background-color: white;
+  color: black;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+/* component selection list */
+.add-card-components-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 180px;
+  overflow-y: auto;
+  padding: 12px;
+  border: 1px solid #333;
+  border-radius: 3px;
+  background-color: white;
+}
+
+.add-card-component-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: black;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.add-card-component-option input {
+  width: 16px;
+  height: 16px;
+  accent-color: #95c6ec;
+  cursor: pointer;
+}
+
+.add-card-no-components {
+  margin: 0;
+  color: #777;
+  font-size: 14px;
+}
+
+/* save button */
+.add-card-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+}
+
+.add-card-footer button {
+  padding: 10px 35px;
+  background-color: #dfdfdf;
+  border: 1px solid #333;
+  border-radius: 4px;
+  color: black;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.add-card-footer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

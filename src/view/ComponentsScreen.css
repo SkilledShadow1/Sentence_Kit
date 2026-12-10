@@ -143,13 +143,15 @@
 }
 
 .components-screen-header button {
-  padding: 12px 20px;
+  padding: 12px 15px;
   background: white;
   border: 2px solid #333;
   border-radius: 4px;
+  height: 48px;
   cursor: pointer;
   color: black;
   font-weight: bold;
+  font-size: 15px;
 }
 
 .components-screen-grid {
@@ -180,8 +182,8 @@
 }
 
 .components-screen-footer button {
-  padding: 15px 150px;
-  font-size: 20px;
+  padding: 12px 150px;
+  font-size: 22px;
   background: white;
   border: 2px solid #333;
   border-radius: 4px;
