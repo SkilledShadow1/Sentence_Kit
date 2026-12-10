@@ -89,6 +89,12 @@ export interface ModelActions {
   deleteComponent(compUID: string): void;
 
   /**
+   * Set the number of cards to draw for a component.
+   * @out false if the component does not exist or the quantity is invalid.
+   */
+  setComponentCount(id: string, quantity: number): boolean;
+
+  /**
    * Create a custom card.
    * @note Give this only the details required for sentencekit to properly use this, in the card format specified by AnkiPack.
    */
@@ -215,6 +221,7 @@ export function useDesign(): SentenceKitController {
     createComponent: handleCreateComponent,
     editComponent: handleEditComponent,
     deleteComponent: handleDeleteComponent,
+    setComponentCount: handleSetComponentCount,
     createCustomCard: handleCreateCustomCard,
     deleteCustomCard: handleDeleteCustomCard,
     createCustomTag: handleCreateCustomTag,
@@ -239,24 +246,39 @@ export function useDesign(): SentenceKitController {
   const [CurrentComponents, setCurrentComponents] = 
   useState<Map<string, [number, Component]>>(() => new Map());
 
-  let RandomCards: Map<string, TypedCard> = new Map();
+  const [RandomCards, setRandomCards] =
+  useState<Map<string, TypedCard>>(() => new Map());
+
+  /**
+   * Apply a change to a copy of CurrentComponents and save the copy as the new state.
+   * Always use this instead of mutating CurrentComponents directly
+   */
+  function updateComponents(
+    change: (components: Map<string, [number, Component]>) => void,
+  ): void {
+    setCurrentComponents((previous) => {
+      const next = new Map(previous);
+      change(next);
+      return next;
+    });
+  }
+
+  //let RandomCards: Map<string, TypedCard> = new Map();
 
   function handleRollCards(): void {
-    RandomCards = new Map();
+    const rolled = new Map<string, TypedCard>();
     for (const comp of CurrentComponents) {
-      let cardCandidates : TypedCard[] = comp[1][1].getListOfFlashcards(CurrentAnkiFile)
-      var cardstoadd = comp[1][0]
+      const cardCandidates : TypedCard[] = comp[1][1].getListOfFlashcards(CurrentAnkiFile)
+      let cardstoadd = comp[1][0];
       while(cardstoadd > 0 && cardCandidates.length > 0) {
-        //cards[Math.floor(Math.random() * cards.length)]
-        var index = Math.floor(Math.random() * cardCandidates.length)
+        const index = Math.floor(Math.random() * cardCandidates.length)
         const candidate = cardCandidates[index]
-        cardCandidates = cardCandidates.splice(index, 1)
-        RandomCards.set(candidate.id, candidate)
+        cardCandidates.splice(index, 1) // removes the drawn card so it can't be picked twice
+        rolled.set(candidate.id, candidate);
         cardstoadd -= 1
-        // this is a little bit silly, but i can't imagine we're going to need more than ~3 cards per thingy.
-        // I'm counting this efficient enough.
       }
     }
+    setRandomCards(rolled);
   }
 
   
@@ -307,9 +329,9 @@ export function useDesign(): SentenceKitController {
     type: "Grammar" | "Word",
   ): void {
     const component = new Component(name, tags, type);
-    setCurrentComponents((previous) =>
-    new Map(previous).set(component.id, [1, component]),
-  );
+    updateComponents((components) => {
+      components.set(component.id, [1, component]);
+    });
   }
 
   function handleEditComponent(
@@ -319,11 +341,31 @@ export function useDesign(): SentenceKitController {
     type: "Grammar" | "Word",
   ): void {
     const newComponent = new Component(name, tags, type);
-    CurrentComponents.set(compUID, [1, newComponent]);
+    updateComponents((components) => {
+      const count = components.get(compUID)?.[0] ?? 1;
+      components.set(compUID, [count, newComponent]);
+    });
+  }
+
+  function handleSetComponentCount(id: string, quantity: number): boolean {
+    if (!Number.isInteger(quantity) || quantity < 0 || !CurrentComponents.has(id)) {
+      return false;
+    }
+
+    updateComponents((components) => {
+      const componentEntry = components.get(id);
+      if (componentEntry) {
+        components.set(id, [quantity, componentEntry[1]]);
+      }
+    });
+
+    return true;
   }
 
   function handleDeleteComponent(compUID: string): void {
-    CurrentComponents.delete(compUID);
+    updateComponents((components) => {
+      components.delete(compUID);
+    });
   }
 
   function handleCreateCustomCard(
