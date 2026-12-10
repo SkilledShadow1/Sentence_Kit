@@ -67,7 +67,7 @@ export interface ModelActions {
   /**
    * Create component.
    */
-  createComponent(tags: string[], name: string, type: "Grammar" | "Word"): void;
+  createComponent(tags: string[], name: string, type: "grammar" | "word"): void;
 
   /**
    * Edit a component. Tags and name are completely replaced by the ones given by this method.
@@ -78,7 +78,7 @@ export interface ModelActions {
     compUID: string,
     tags: string[],
     name: string,
-    type: "Grammar" | "Word",
+    type: "grammar" | "word",
   ): void;
 
   /**
@@ -326,7 +326,7 @@ export function useDesign(): SentenceKitController {
   function handleCreateComponent(
     tags: string[],
     name: string,
-    type: "Grammar" | "Word",
+    type: "grammar" | "word",
   ): void {
     const component = new Component(name, tags, type);
     updateComponents((components) => {
@@ -338,9 +338,9 @@ export function useDesign(): SentenceKitController {
     compUID: string,
     tags: string[],
     name: string,
-    type: "Grammar" | "Word",
+    type: "grammar" | "word",
   ): void {
-    const newComponent = new Component(name, tags, type);
+    const newComponent = new Component(name, tags, type, compUID);
     updateComponents((components) => {
       const count = components.get(compUID)?.[0] ?? 1;
       components.set(compUID, [count, newComponent]);

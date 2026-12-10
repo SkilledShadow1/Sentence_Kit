@@ -7,6 +7,9 @@ import EditComponentsScreen, {
 import CustomCardsScreen, {
   type CustomCardData,
 } from "./CustomCardsScreen";
+import { useSentenceKitContext } from "../controller/useDesign";
+
+
 
 interface ComponentsScreenProps {
   onLogout: () => void;
@@ -14,71 +17,51 @@ interface ComponentsScreenProps {
   onTutorial: () => void;
 }
 
-interface ComponentData extends NewComponentData {
-  id: number;
-  color: string;
-}
+const colorFor = (index: number) => `hsl(${(index * 137.508) % 360}, 65%, 85%)`;
 
 export default function ComponentsScreen({
   onLogout,
   onGenerate,
   onTutorial,
 }: ComponentsScreenProps) {
-  const [components, setComponents] = useState<ComponentData[]>([]);
+  const { CurrentComponents, actions } = useSentenceKitContext();
 
   const [customCards, setCustomCards] = useState<CustomCardData[]>([]);
 
   const [showCustomCards, setShowCustomCards] = useState(false);
 
-  const [quantities, setQuantities] = useState<Record<number, number>>({});
-
   const [isPopupOpen, setIsPopupOpen] = useState(false);
 
-  const [editComponentId, setEditingComponentId] = useState<number | null>(null);
+  const [editComponentId, setEditingComponentId] = useState<string | null>(null);
 
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const [apkgFile, setApkgFile] = useState<File | null>(null);
 
-  const handleQuantityChange = (id: number, newQuantity: number) => {
-    setQuantities((previous) => ({
-      ...previous,
-      [id]: newQuantity,
-    }));
-  };
-
   const handleAddComponent = (newComponent: NewComponentData) => {
-    const newId = Date.now();
-
-    const hue = (components.length * 137.508) % 360;
-    const color = `hsl(${hue}, 65%, 85%)`;
-
-    const componentWithId: ComponentData = {
-      id: newId,
-      ...newComponent,
-      color: color,
-    };
-
-    setComponents((previous) => [...previous, componentWithId]);
-
-    setQuantities((previous) => ({
-      ...previous,
-      [newId]: 1,
-    }));
-
+    actions.createComponent(newComponent.tags, newComponent.name, newComponent.type);
     setIsPopupOpen(false);
   };
 
-  const handleEditComponent = (updatedComponent: NewComponentData) => {
-    setComponents((previous) =>
-        previous.map((component) =>
-            component.id === editComponentId ? {...component, ...updatedComponent } : component
-        )
-    );
-
+  const handleEditComponent = (updated: NewComponentData) => {
+    if (editComponentId !== null) {
+      actions.editComponent(editComponentId, updated.tags, updated.name, updated.type);
+    }
     setIsPopupOpen(false);
     setEditingComponentId(null);
   };
+
+  //flatten the controller's map into a plain array the JSX can render
+  const componentList = [...CurrentComponents.entries()].map(
+    ([id, [count, component]], index) => ({
+      id,
+      count,
+      name: component.name,
+      type: component.type,
+      tags: [...component.tags.keys()],
+      color: colorFor(index),
+    }),
+  );
 
   const handleDeleteCard = (id: number) => {
     setCustomCards((previous) =>
@@ -91,7 +74,7 @@ export default function ComponentsScreen({
       {showCustomCards ? (
         <CustomCardsScreen
           cards={customCards}
-          componentOptions={components.map((component) => ({
+          componentOptions={componentList.map((component) => ({
             id: component.id,
             name: component.name,
             color: component.color,
@@ -150,16 +133,16 @@ export default function ComponentsScreen({
           </header>
 
           <main className="components-screen-grid">
-            {components.map((component) => (
+            {componentList.map((component) => (
               <Component
                 key={component.id}
                 name={component.name}
                 tags={component.tags}
                 type={component.type}
-                quantity={quantities[component.id]}
+                quantity={component.count}
                 color={component.color}
                 onQuantityChange={(newQuantity) =>
-                  handleQuantityChange(component.id, newQuantity)
+                  actions.setComponentCount(component.id, newQuantity)
                 }
                 onEdit={() => {
                     setEditingComponentId(component.id);
@@ -201,7 +184,7 @@ export default function ComponentsScreen({
               initialData={
                 editComponentId !== null
                 ? (() => {
-                        const component = components.find(
+                        const component = componentList.find(
                             (component) => component.id === editComponentId
                         );
 

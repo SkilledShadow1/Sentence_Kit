@@ -25,7 +25,7 @@ export function Term({card, onTermClicked, termShown}: TermProps) {
         }
         aria-label="Flipped term"
       >
-        <span className="term-type">{card.type === "Word" ? "W" : "G"}</span>
+        <span className="term-type">{card.type === "word" ? "W" : "G"}</span>
         <div className="term-shown">{termShown}</div>
       </button>
     </div>
@@ -46,7 +46,7 @@ export function Term(card: TypedCard, onTermClicked: (termShown: string) => void
         }
         aria-label="Flipped term"
       ></button>
-      <span className="term-type">{card.type === "Word" ? "W" : "G"}</span>
+      <span className="term-type">{card.type === "word" ? "W" : "G"}</span>
       <div className="term-shown">{termShown}</div>
     </div>
   );

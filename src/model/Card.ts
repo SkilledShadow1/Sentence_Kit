@@ -113,5 +113,5 @@ export class Card {
  *  My general rule of thumb is to use the plain Card type for model purpouses, but use TypedCard when interfacing with the view.
  */
 export class TypedCard extends Card {
-  public type: "Word" | "Grammar" = "Word"
+  public type: "word" | "grammar" = "word"
 }

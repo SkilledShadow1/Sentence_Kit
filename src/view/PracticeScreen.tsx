@@ -50,11 +50,11 @@ const card5 = new TypedCard(
     definition: "you (informal)"
   })
 )
-card1.type = "Word"
-card2.type = "Word"
-card3.type = "Grammar"
-card4.type = "Word"
-card5.type = "Word"
+card1.type = "word"
+card2.type = "word"
+card3.type = "grammar"
+card4.type = "word"
+card5.type = "word"
 
 const exampleTerms : TermData[] = [card1, card2, card3, card4, card5].map((card) => ({ card, termShown: card.term }),);
 

@@ -7,14 +7,20 @@ import type { SKCollection } from "./SKCollection";
 export class Component {
   public name: string;
   public readonly tags: Map<string, boolean> = new Map();
-  public type: "Word" | "Grammar";
+  public type: "word" | "grammar";
 
   // Used for editing. Should be generated when this component is created!
   public readonly id: string;
 
-  constructor(name: string, tags: string[], type: "Word" | "Grammar") {
+  // Pass an existing id when replacing a component (e.g. editing) so it keeps its identity.
+  constructor(
+    name: string,
+    tags: string[],
+    type: "word" | "grammar",
+    id: string = crypto.randomUUID(),
+  ) {
     this.name = name;
-    this.id = crypto.randomUUID();
+    this.id = id;
     for (const i of tags) {
       this.tags.set(i, true);
     }

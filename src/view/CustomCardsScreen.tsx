@@ -8,13 +8,13 @@ export interface CustomCardData {
     id: number;
     term: string;
     translation: string;
-    componentIds: number[];
+    componentIds: string[];
 }
 
 interface CustomCardsScreenProps {
     cards: CustomCardData[];
     componentOptions: {
-        id: number;
+        id: string;
         name: string;
         color: string;
     }[];
@@ -42,7 +42,7 @@ export default function CustomCardsScreen({
 
     const filteredCards = cards.filter((card) => {
         const matchesComponent =
-            selectedComponentId === "all" || card.componentIds.includes(Number(selectedComponentId));
+            selectedComponentId === "all" || card.componentIds.includes(selectedComponentId);
 
         const search = searchText.toLowerCase().trim();
 

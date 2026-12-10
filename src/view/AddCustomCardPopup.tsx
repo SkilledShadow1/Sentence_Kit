@@ -4,12 +4,12 @@ import "./CustomCardsScreen.css";
 export interface NewCustomCardData {
     term: string;
     translation: string;
-    componentIds: number[];
+    componentIds: string[];
 }
 
 interface AddCustomCardPopupProps {
     componentOptions: {
-        id: number;
+        id: string;
         name: string;
     }[];
     onClose: () => void;
@@ -27,9 +27,9 @@ export default function AddCustomCardPopup({
     
     const [translation, setTranslation] = useState(initialData?.translation ?? "");
 
-    const [selectedComponents, setSelectedComponents] = useState<number[]>(initialData?.componentIds ?? []);
+    const [selectedComponents, setSelectedComponents] = useState<string[]>(initialData?.componentIds ?? []);
 
-    const handleComponentToggle = (id: number) => {
+    const handleComponentToggle = (id: string) => {
         setSelectedComponents((previous) =>
             previous.includes(id) ? previous.filter((componentId) => componentId !== id)
         : [...previous, id]
