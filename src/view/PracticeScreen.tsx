@@ -7,11 +7,9 @@ import { Term } from "./Term";
 export interface PracticeScreenProps {
   /** Called when the "LOGOUT" button is clicked. */
   onLogout: () => void;
-  /** Called when the "Translate Terms" button is clicked. */
-  //onTranslateTerms: () => void;
   /** Called when the "Reroll" button is clicked. */
   onReroll: () => void;
-  /** Called when the "<-" button is clicked. */
+  /** Called when the "⬅︎" button is clicked. */
   onBackArrow: () => void;
   /** Called when the "?" button is clicked. */
   onTutorial: () => void;
@@ -72,15 +70,12 @@ export function PracticeScreen({
     termShown: t.termShown === t.card.term ? t.card.definition : t.card.term,
   });
 
-
   const handleTranslateTerm = (id: string) => {
     setTerms((prev) => prev.map((t) => (t.card.id === id ? flip(t) : t)));
   };
 
-
   const handleTranslateAll = () => {
     setTerms((prev) => prev.map(flip));
-    //onTranslateTerms();
   };
 
   return (
@@ -94,9 +89,10 @@ export function PracticeScreen({
         <section className="practice-terms-box">
           {terms.map((term) => (
             <Term
-              key={term.card.id} 
-              card={term.card} 
-              onTermClicked={() => handleTranslateTerm(term.card.id)} 
+              key={term.card.id}
+              card={term.card}
+              onTermClicked={() => handleTranslateTerm(term.card.id)}
+              translated={term.termShown === term.card.definition}
               termShown={term.termShown}/>
           ))}
         </section>
@@ -109,7 +105,7 @@ export function PracticeScreen({
         <input type="text"/>
       </section>
       <footer className="practice-footer">
-        <button className="back-arrow" onClick={onBackArrow}>←</button>
+        <button className="back-arrow" onClick={onBackArrow}>⬅︎</button>
         <button className="tutorial" onClick={onTutorial}>?</button>
       </footer>
     </div>

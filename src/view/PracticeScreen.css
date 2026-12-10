@@ -38,6 +38,12 @@
   left: -18px;
 } 
 
+.translated {
+    color: gray;
+    font-style: italic;
+    margin: -7%;
+}
+
 .practice-screen {
     min-height: 100vh;
     padding: 24px 32px;
