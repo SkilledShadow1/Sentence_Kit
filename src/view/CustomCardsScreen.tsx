@@ -8,16 +8,12 @@ export interface CustomCardData {
     id: number;
     term: string;
     translation: string;
-    componentIds: string[];
+    tags: string[];
 }
 
 interface CustomCardsScreenProps {
     cards: CustomCardData[];
-    componentOptions: {
-        id: string;
-        name: string;
-        color: string;
-    }[];
+    tagOptions: string[];
     onBack: () => void;
     onAddCard: (card: NewCustomCardData) => void;
     onDeleteCard: (id: number) => void;
@@ -26,7 +22,7 @@ interface CustomCardsScreenProps {
 
 export default function CustomCardsScreen({
     cards,
-    componentOptions,
+    tagOptions,
     onBack,
     onAddCard,
     onDeleteCard,
@@ -36,13 +32,13 @@ export default function CustomCardsScreen({
 
     const [editingCardId, setEditingCardId] = useState<number | null>(null);
 
-    const [selectedComponentId, setSelectedComponentId] = useState("all");
+    const [selectedTag, setSelectedTags] = useState("all");
 
     const [searchText, setSearchText] = useState("");
 
     const filteredCards = cards.filter((card) => {
-        const matchesComponent =
-            selectedComponentId === "all" || card.componentIds.includes(selectedComponentId);
+        const matchesTag =
+            selectedTag === "all" || card.tags.includes(selectedTag);
 
         const search = searchText.toLowerCase().trim();
 
@@ -50,15 +46,19 @@ export default function CustomCardsScreen({
             card.term.toLowerCase().includes(search) ||
             card.translation.toLowerCase().includes(search);
 
-        return matchesComponent && matchesSearch;
+        return matchesTag && matchesSearch;
     });
 
     return (
         <div className="custom-cards-screen">
             <header className="custom-cards-header">
                 <div className="custom-cards-title">
-                    <button onClick={onBack} aria-label="Back to Components Screen">
-                        <span className="back-arrow">⬅︎</span>
+                    <button
+                        className="custom-cards-back-button"
+                        onClick={onBack}
+                        aria-label="Back to Components Screen"
+                    >
+                        ⬅︎
                     </button>
                     <h1>Custom Cards</h1>
                 </div>
@@ -84,18 +84,16 @@ export default function CustomCardsScreen({
             </div>
 
             <div className="custom-cards-filter">
-                <label htmlFor="component-filter">
-                    Filter by component
-                </label>
-                <select 
-                    id="component-filter"
-                    value={selectedComponentId}
-                    onChange={(event) => setSelectedComponentId(event.target.value)}
+                <label htmlFor="tag-filter">Filter by tag</label>
+                <select
+                    id="tag-filter"
+                    value={selectedTag}
+                    onChange={(event) => setSelectedTags(event.target.value)}
                 >
-                    <option value="all">All Components</option>
-                    {componentOptions.map((component) => (
-                        <option key={component.id} value={component.id}>
-                            {component.name}
+                    <option value="all">All Tags</option>
+                    {tagOptions.map((tag) => (
+                        <option key={tag} value={tag}>
+                            {tag}
                         </option>
                     ))}
                 </select>
@@ -115,19 +113,11 @@ export default function CustomCardsScreen({
                                 <p>{card.translation}</p>
 
                                 <div className="custom-card-components">
-                                    <strong>Components</strong>
+                                    <strong>Tags</strong>
                                     <div className="custom-card-component-tags">
-                                        {card.componentIds.map((id) => {
-                                            const component = componentOptions.find(
-                                                (option) => option.id === id
-                                            );
-                                            return component ? (
-                                                <span 
-                                                    key={id}
-                                                    style={{backgroundColor: component.color}}
-                                                >{component.name}</span>
-                                            ) : null;
-                                        })}
+                                        {card.tags.map((tagName) => (
+                                            <span key={tagName}>{tagName}</span>
+                                        ))}
                                     </div>
                                 </div>
                             </div>
@@ -153,7 +143,7 @@ export default function CustomCardsScreen({
 
             {(isAddPopupOpen || editingCardId !== null) && (
                 <AddCustomCardPopup
-                    componentOptions={componentOptions}
+                    tagOptions={tagOptions}
                     initialData={
                         editingCardId !== null
                         ? cards.find((card) => card.id === editingCardId)

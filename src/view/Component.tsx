@@ -25,7 +25,8 @@ export function Component({
         <h3 className="component-name">{name}</h3>
 
         <div className="component-quantity">
-          <button
+          <div className="component-quantity-controls">
+            <button
             onClick={(event) => {
                 event.stopPropagation();
                 onQuantityChange(quantity + 1);
@@ -46,6 +47,9 @@ export function Component({
           >
             -
           </button>
+          </div>
+
+          <small>{quantity === 1 ? "term added" : "terms added"}</small>
         </div>
       </div>
 

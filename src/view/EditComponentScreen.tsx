@@ -77,7 +77,7 @@ export default function EditComponentsScreen({onClose, onDone, initialData,}: Ed
                 </div>
 
                 {/* component name */}
-                <div className="edit-component-field">
+                <div className="edit-component-field edit-component-name-field">
                     <label htmlFor="component-name-input">
                         Component Name
                     </label>
@@ -116,7 +116,7 @@ export default function EditComponentsScreen({onClose, onDone, initialData,}: Ed
                 </div>
 
                 {/* tags */}
-                <div className="edit-component-field">
+                <div className="edit-component-field edit-component-tags-field">
                     <label htmlFor="component-tags-input">
                         Associated Tags
                     </label>

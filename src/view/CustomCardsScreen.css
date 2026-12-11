@@ -1,3 +1,4 @@
+
 /* custom cards screen */
 .custom-cards-screen {
   min-height: 100vh;
@@ -15,7 +16,7 @@
 .custom-cards-screen p,
 .custom-cards-screen label,
 .custom-cards-screen strong {
-    color: #000000;
+  color: #000000;
 }
 
 /* header */
@@ -37,7 +38,7 @@
   margin: 0;
 }
 
-.custom-cards-title button,
+/* add cards button */
 .custom-cards-add-button {
   padding: 12px 20px;
   background: white;
@@ -50,9 +51,29 @@
   font-size: 16px;
 }
 
+/* back button */
+.custom-cards-back-button {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  background: white;
+  border: 2px solid #333;
+  border-radius: 4px;
+  cursor: pointer;
+  color: black;
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  line-height: 1;
+}
+
 .back-arrow {
-    font-size: 20px;
-    line-height: 1;
+  font-size: 20px;
+  line-height: 1;
 }
 
 /* search */
@@ -72,7 +93,7 @@
   font-size: 16px;
 }
 
-/* component filter */
+/* tag filter */
 .custom-cards-filter {
   display: flex;
   align-items: center;
@@ -131,7 +152,7 @@
   text-align: left;
 }
 
-/* associated components */
+/* associated tags on cards */
 .custom-card-components {
   display: flex;
   flex-direction: column;
@@ -152,11 +173,12 @@
 }
 
 .custom-card-component-tags span {
-  padding: 6px 10px;
-  background-color: #95c6ec;
-  border: 1px solid #333;
+  padding: 2px 8px;
+  background-color: #e5e5e5;
+  border: 1px solid #bbb;
   border-radius: 4px;
-  font-size: 13px;
+  font-size: 12px;
+  color: black;
 }
 
 /* edit and delete buttons */
@@ -225,7 +247,7 @@
 .add-card-popup p,
 .add-card-popup label,
 .add-card-popup strong {
-    color: #000000;
+  color: #000000;
 }
 
 /* popup header */
@@ -280,10 +302,11 @@
   font-size: 15px;
 }
 
-/* component selection list */
+/* selectable tag chips in popup */
 .add-card-components-list {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
+  align-content: flex-start;
   gap: 10px;
   max-height: 180px;
   overflow-y: auto;
@@ -293,20 +316,34 @@
   background-color: white;
 }
 
-.add-card-component-option {
-  display: flex;
+.add-card-tag-chip {
+  display: inline-flex;
   align-items: center;
-  gap: 10px;
+  padding: 7px 12px;
+  border: 1px solid #bbb;
+  border-radius: 20px;
+  background-color: #e5e5e5;
   color: black;
-  font-size: 15px;
+  font-size: 14px;
   cursor: pointer;
+  transition: background-color 0.15s ease;
 }
 
-.add-card-component-option input {
-  width: 16px;
-  height: 16px;
-  accent-color: #95c6ec;
-  cursor: pointer;
+.add-card-tag-chip.selected {
+  background-color: #95c6ec;
+  border-color: #5b9bc9;
+}
+
+.add-card-tag-chip input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.add-card-tag-chip:focus-within {
+  outline: 2px solid #333;
+  outline-offset: 2px;
 }
 
 .add-card-no-components {

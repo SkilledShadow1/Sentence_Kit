@@ -4,7 +4,7 @@
   border: 2px solid #333;
   border-radius: 4px;
   padding: 16px;
-  min-height: 160px;
+  height: 195px;
   box-sizing: border-box;
 }
 
@@ -41,33 +41,50 @@
   font-weight: bold;
   margin: 0;
   overflow-wrap: anywhere;
+  transform: translateY(-5px);
 }
 
-/* component vertical quantity selector */
+/* component horizontal quantity selector */
 .component-quantity {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 3px;
+  gap: 1px;
+  flex-shrink: 0;
+  transform: translateY(10px);
 }
 
-.component-quantity button {
-  width: 28px;
-  height: 26px;
+.component-quantity-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.component-quantity-controls button {
+  width: 25px;
+  height: 25px;
   background-color: white;
   border: none;
-  border-radius: 6px;
+  border-radius: 5px;
   color: black;
-  font-size: 18px;
+  font-size: 17px;
   font-weight: bold;
   cursor: pointer;
   line-height: 1;
 }
 
-.component-quantity span {
+.component-quantity-controls span {
   font-weight: bold;
   font-size: 16px;
+  min-width: 14px;
+  text-align: center;
+}
+
+.component-quantity small {
+  font-size: 13px;
+  font-style: italic;
+  color: #333;
 }
 
 /* component tags section */
@@ -75,7 +92,8 @@
   display: flex;
   flex-direction: column;
   gap: 5px;
-  margin-top: 12px;
+  margin-top: 0;
+  transform: translateY(5px);
 }
 
 .component-tags strong {
@@ -88,10 +106,7 @@
   background-color: white;
   border: 1px solid #333;
   border-radius: 3px;
-  height: 55px;
-  min-height: 0;
-  max-height: 55px;
-  flex: 0 0 55px;
+  flex: 0 0 70px;
   padding: 8px;
   color: black;
   width: 100%;
@@ -111,7 +126,7 @@
 /* individual tag boxes */
 .component-tag {
   display: inline-block;
-  padding: 4px 8px;
+  padding: 2px 8px;
   background-color: #e5e5e5;
   border: 1px solid #bbb;
   border-radius: 4px;
@@ -309,7 +324,6 @@
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 8px;
   margin-bottom: 22px;
 }
 
@@ -318,14 +332,19 @@
   color: #555;
   text-align: left;
   align-self: flex-start;
+  margin: 0;
 }
 
 /* name input */
-.edit-component-field > input {
+.edit-component-name-field {
+  gap: 4px;
+}
+
+.edit-component-name-field > input {
   width: 100%;
-  height: 10%;
+  height: 38px;
   box-sizing: border-box;
-  padding: 10px;
+  padding: 5px 10px;
   border: 1px solid #333;
   border-radius: 3px;
   background-color: white;
@@ -337,12 +356,16 @@
 /* tag input area */
 .edit-component-tags-input {
   width: 100%;
-  min-height: 70px;
+  min-height: 40px;
   padding: 8px;
   border: 1px solid #333;
   border-radius: 3px;
   background-color: white;
   box-sizing: border-box;
+}
+
+.edit-component-tags-field {
+  gap: 6px;
 }
 
 /* container holding the tags */

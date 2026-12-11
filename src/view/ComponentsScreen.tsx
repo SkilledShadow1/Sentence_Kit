@@ -9,8 +9,6 @@ import CustomCardsScreen, {
 } from "./CustomCardsScreen";
 import { useSentenceKitContext } from "../controller/useDesign";
 
-
-
 interface ComponentsScreenProps {
   onLogout: () => void;
   onGenerate: () => void;
@@ -63,6 +61,10 @@ export default function ComponentsScreen({
     }),
   );
 
+  const tagOptions = [
+    ...new Set(componentList.flatMap((component) => component.tags)),
+  ];
+
   const handleDeleteCard = (id: number) => {
     setCustomCards((previous) =>
       previous.filter((card) => card.id != id)
@@ -74,11 +76,7 @@ export default function ComponentsScreen({
       {showCustomCards ? (
         <CustomCardsScreen
           cards={customCards}
-          componentOptions={componentList.map((component) => ({
-            id: component.id,
-            name: component.name,
-            color: component.color,
-          }))}
+          tagOptions={tagOptions}
           onBack={() => setShowCustomCards(false)}
           onAddCard={(newCard) => {
             setCustomCards((previous) => [
