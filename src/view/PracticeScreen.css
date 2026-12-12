@@ -113,6 +113,7 @@
     border: 2px solid black;
     padding: 3%;
     width: 75%;
+    min-height: 227px;
     margin-top: 1%;
     border-radius: 4px;
 }

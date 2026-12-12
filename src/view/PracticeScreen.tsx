@@ -2,6 +2,7 @@ import { Card, TypedCard } from "../model/Card";
 import { useState } from "react";
 import "./PracticeScreen.css";
 import { Term } from "./Term";
+import { useSentenceKitContext } from "../controller/useDesign";
 
 /** Props for {@link Toolbar}. */
 export interface PracticeScreenProps {
@@ -20,7 +21,7 @@ interface TermData {
   termShown: string;
 }
 
-/** sample terms for now */
+/**
 const card1 = new TypedCard(
   new Card({
   term: "rojo",
@@ -55,15 +56,24 @@ card4.type = "word"
 card5.type = "word"
 
 const exampleTerms : TermData[] = [card1, card2, card3, card4, card5].map((card) => ({ card, termShown: card.term }),);
+*/
 
 export function PracticeScreen({
   onLogout,
-  onReroll,
+  //onReroll,
   onBackArrow,
   onTutorial,
 }: PracticeScreenProps) {
+  
+  const { RandomCards, actions } = useSentenceKitContext();
 
-  const [terms, setTerms] = useState<TermData[]>(exampleTerms);
+  const termCards = [...RandomCards.values()].map((card) => ({
+      card: card,
+      termShown: card.term,
+    }),
+  );
+
+  const [terms, setTerms] = useState<TermData[]>(termCards);  
 
   const flip = (t: TermData): TermData => ({
     ...t,
@@ -77,6 +87,10 @@ export function PracticeScreen({
   const handleTranslateAll = () => {
     setTerms((prev) => prev.map(flip));
   };
+
+  const handleReroll = () => {
+    actions.rollCards();
+  }
 
   return (
     <div className="practice-screen">
@@ -98,7 +112,7 @@ export function PracticeScreen({
         </section>
         <aside className="practice-actions">
           <button onClick={handleTranslateAll}>Translate Terms</button>
-          <button onClick={onReroll}>Reroll</button>
+          <button onClick={handleReroll}>Reroll</button>
         </aside>
       </div>
       <section className="practice-text-box">
