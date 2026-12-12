@@ -25,7 +25,7 @@ export default function ComponentsScreen({
   tutorialStep,
   onTutorialStepChange,
 }: ComponentsScreenProps) {
-  const { CurrentComponents, actions } = useSentenceKitContext();
+  const { CurrentComponents, actions, ImportedFileName } = useSentenceKitContext();
 
   const [customCards, setCustomCards] = useState<CustomCardData[]>([]);
 
@@ -38,8 +38,6 @@ export default function ComponentsScreen({
   );
 
   const fileInputRef = useRef<HTMLInputElement>(null);
-
-  const [apkgFile, setApkgFile] = useState<File | null>(null);
 
   const handleAddComponent = (newComponent: NewComponentData) => {
     actions.createComponent(
@@ -127,8 +125,8 @@ export default function ComponentsScreen({
                 onClick={() => fileInputRef.current?.click()}
               >
                 Import File
-                {apkgFile && (
-                  <span className="file-selected-icon" title={apkgFile.name}>
+                {ImportedFileName && (
+                  <span className="file-selected-icon" title={ImportedFileName}>
                     ✓
                   </span>
                 )}
@@ -142,7 +140,7 @@ export default function ComponentsScreen({
                 onChange={(event) => {
                   const file = event.target.files?.[0];
                   if (file) {
-                    setApkgFile(file);
+                    actions.addAnkiAPIFilepath(file);
                   }
                 }}
               />

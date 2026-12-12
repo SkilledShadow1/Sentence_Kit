@@ -176,6 +176,12 @@ export interface SentenceKitController {
   CurrentAnkiFileExists: boolean;
 
   /**
+   * Name of the last .apkg file that was successfully imported, or null if none has been.
+   * Lives here (not in a screen) so it survives switching between screens.
+   */
+  ImportedFileName: string | null;
+
+  /**
    * The current components being created by the user.
    * Hashmap connecting the component UID to a tuple consisting of [Component count, Component object]
    */
@@ -249,6 +255,8 @@ export function useDesign(): SentenceKitController {
   const [RandomCards, setRandomCards] =
   useState<Map<string, TypedCard>>(() => new Map());
 
+  const [ImportedFileName, setImportedFileName] = useState<string | null>(null);
+
   /**
    * Apply a change to a copy of CurrentComponents and save the copy as the new state.
    * Always use this instead of mutating CurrentComponents directly
@@ -315,6 +323,7 @@ export function useDesign(): SentenceKitController {
       (value) => {
         CurrentAnkiFile = value;
         CurrentAnkiFileExists = true;
+        setImportedFileName(APIFile.name);
       },
       () => {
         // The anki file could not be read for some reason, panic.
@@ -411,6 +420,7 @@ export function useDesign(): SentenceKitController {
     CurrentAnkiFile,
     CurrentAnkiFileExists,
     CurrentComponents,
-    RandomCards
+    RandomCards,
+    ImportedFileName,
   };
 }

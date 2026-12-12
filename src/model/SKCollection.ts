@@ -53,7 +53,7 @@ export class SKCollection {
 
   public deckSearch(tags: string[]): Card[] {
     return this.cards.filter((card) =>
-      tags.every((t) => card.tags.includes(t)),
+      tags.some((t) => card.tags.includes(t)),
     );
   }
 

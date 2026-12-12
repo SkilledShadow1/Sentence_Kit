@@ -11,15 +11,6 @@ import { PracticeScreen } from "./PracticeScreen";
 import { Tutorial, type TutorialStepId } from "./Tutorial";
 
 /**
- * Rather silly way to force the main app to update.
- * Find a better way to do this later!
- */
-function useForceUpdate() {
-  const [value, setValue] = useState(0);
-  return () => setValue(value => value + 1);
-}
-
-/**
  * Renders the main screen.
  * Utilizes the setState function to switch screens... so use that.
  * Ideally, a lot of the heavy lifting codewise will be done in the actual viewfiles themselves, so try to set it up such that way.
@@ -32,8 +23,6 @@ function renderMain(
   tutorialStep: TutorialStepId,
   onTutorialStepChange: (step: TutorialStepId) => void
 ): React.JSX.Element {
-  const forceUpdate = useForceUpdate();
-  
   switch (state) {
     case "Login": {
       return <Login />;
@@ -42,7 +31,11 @@ function renderMain(
       return (
         <ComponentsScreen
           onLogout={() => alert("Logout button clicked!")}
-          onGenerate={() => setState("Practice")}
+          onGenerate={() => {
+            //roll cards and then go to practice screen
+            context.actions.rollCards();
+            setState("Practice")
+          }}
           onTutorial={onTutorial}
           tutorialStep={tutorialStep}
           onTutorialStepChange={onTutorialStepChange}
@@ -54,11 +47,7 @@ function renderMain(
         <PracticeScreen
           onLogout={() => alert("Logout button clicked!")}
           onBackArrow={() => setState("Components")}
-          onReroll={() =>  {
-            context.actions.rollCards();
-            forceUpdate()
-          }
-          }
+          onReroll={() => context.actions.rollCards()}
           onTutorial={onTutorial}
         />
       );

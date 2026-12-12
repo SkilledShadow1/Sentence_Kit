@@ -1,4 +1,4 @@
-import { Card, TypedCard } from "../model/Card";
+import { TypedCard } from "../model/Card";
 import { useState } from "react";
 import "./PracticeScreen.css";
 import { Term } from "./Term";
@@ -60,37 +60,41 @@ const exampleTerms : TermData[] = [card1, card2, card3, card4, card5].map((card)
 
 export function PracticeScreen({
   onLogout,
-  //onReroll,
+  onReroll,
   onBackArrow,
   onTutorial,
 }: PracticeScreenProps) {
   
-  const { RandomCards, actions } = useSentenceKitContext();
+  const { RandomCards } = useSentenceKitContext();
+  const [flipped, setFlipped] = useState<Set<string>>(new Set());
 
-  const termCards = [...RandomCards.values()].map((card) => ({
-      card: card,
-      termShown: card.term,
-    }),
-  );
+  const terms: TermData[] = [...RandomCards.values()].map((card) => ({
+    card,
+    termShown: flipped.has(card.id) ? card.definition : card.term,
+  }));
 
-  const [terms, setTerms] = useState<TermData[]>(termCards);  
 
-  const flip = (t: TermData): TermData => ({
-    ...t,
-    termShown: t.termShown === t.card.term ? t.card.definition : t.card.term,
+const handleTranslateTerm = (id: string) =>
+  setFlipped((prev) => {
+    const next = new Set(prev);
+    if (next.has(id)) {
+      next.delete(id);
+    } else {
+      next.add(id);
+    }
+    return next;
   });
 
-  const handleTranslateTerm = (id: string) => {
-    setTerms((prev) => prev.map((t) => (t.card.id === id ? flip(t) : t)));
-  };
+const handleTranslateAll = () =>
+  setFlipped((prev) =>
+    new Set(terms.filter((t) => !prev.has(t.card.id)).map((t) => t.card.id)),
+  );
 
-  const handleTranslateAll = () => {
-    setTerms((prev) => prev.map(flip));
-  };
+const handleReroll = () => {
+  onReroll();
+  setFlipped(new Set());
+};
 
-  const handleReroll = () => {
-    actions.rollCards();
-  }
 
   return (
     <div className="practice-screen">
