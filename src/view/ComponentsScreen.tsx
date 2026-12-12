@@ -25,9 +25,16 @@ export default function ComponentsScreen({
   tutorialStep,
   onTutorialStepChange,
 }: ComponentsScreenProps) {
-  const { CurrentComponents, actions, ImportedFileName } = useSentenceKitContext();
+  const { CurrentComponents, actions, ImportedFileName, CustomCards } =
+    useSentenceKitContext();
 
-  const [customCards, setCustomCards] = useState<CustomCardData[]>([]);
+  // Convert the controller's Card objects into the shape CustomCardsScreen displays.
+  const customCards: CustomCardData[] = CustomCards.map((card) => ({
+    id: card.id,
+    term: card.term,
+    definition: card.definition,
+    tags: card.tags,
+  }));
 
   const [showCustomCards, setShowCustomCards] = useState(false);
 
@@ -80,9 +87,6 @@ export default function ComponentsScreen({
     ...new Set(componentList.flatMap((component) => component.tags)),
   ];
 
-  const handleDeleteCard = (id: number) => {
-    setCustomCards((previous) => previous.filter((card) => card.id != id));
-  };
 
   return (
     <>
@@ -91,23 +95,22 @@ export default function ComponentsScreen({
           cards={customCards}
           tagOptions={tagOptions}
           onBack={() => setShowCustomCards(false)}
-          onAddCard={(newCard) => {
-            setCustomCards((previous) => [
-              ...previous,
-              {
-                id: Date.now(),
-                ...newCard,
-              },
-            ]);
-          }}
-          onDeleteCard={handleDeleteCard}
-          onUpdateCard={(id, updatedCard) => {
-            setCustomCards((previous) =>
-              previous.map((card) =>
-                card.id === id ? { ...card, ...updatedCard } : card,
-              ),
-            );
-          }}
+          onAddCard={(newCard) =>
+            actions.createCustomCard(
+              newCard.term,
+              newCard.definition,
+              newCard.tags,
+            )
+          }
+          onDeleteCard={(id) => actions.deleteCustomCard(id)}
+          onUpdateCard={(id, updatedCard) =>
+            actions.editCustomCard(
+              id,
+              updatedCard.term,
+              updatedCard.definition,
+              updatedCard.tags,
+            )
+          }
         />
       ) : (
         <div className="components-screen">

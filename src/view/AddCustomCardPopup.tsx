@@ -4,7 +4,7 @@ import "./CustomCardsScreen.css";
 
 export interface NewCustomCardData {
     term: string;
-    translation: string;
+    definition: string;
     tags: string[];
 }
 
@@ -22,7 +22,7 @@ export default function AddCustomCardPopup({
     initialData,
 }: AddCustomCardPopupProps) {
     const [term, setTerm] = useState(initialData?.term ?? "");
-    const [translation, setTranslation] = useState(initialData?.translation ?? "");
+    const [definition, setDefinition] = useState(initialData?.definition ?? "");
     const [selectedTags, setSelectedTags] = useState<string[]>(
         initialData?.tags ?? []
     );
@@ -36,13 +36,13 @@ export default function AddCustomCardPopup({
     };
 
     const handleDone = () => {
-        if (term.trim() === "" || translation.trim() === "") {
+        if (term.trim() === "" || definition.trim() === "") {
             return;
         }
 
         onDone({
             term: term.trim(),
-            translation: translation.trim(),
+            definition: definition.trim(),
             tags: selectedTags,
         });
     };
@@ -80,12 +80,12 @@ export default function AddCustomCardPopup({
                 </div>
 
                 <div className="add-card-field">
-                    <label htmlFor="card-translation">English Translation</label>
+                    <label htmlFor="card-definition">English Translation</label>
                     <input
-                        id="card-translation"
+                        id="card-definition"
                         type="text"
-                        value={translation}
-                        onChange={(event) => setTranslation(event.target.value)}
+                        value={definition}
+                        onChange={(event) => setDefinition(event.target.value)}
                         placeholder="Enter the English translation"
                     />
                 </div>
@@ -120,7 +120,7 @@ export default function AddCustomCardPopup({
                 <div className="add-card-footer">
                     <button
                         onClick={handleDone}
-                        disabled={term.trim() === "" || translation.trim() === ""}
+                        disabled={term.trim() === "" || definition.trim() === ""}
                     >
                         {initialData ? "Save Changes" : "Done"}
                     </button>

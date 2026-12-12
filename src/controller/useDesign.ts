@@ -101,9 +101,17 @@ export interface ModelActions {
   createCustomCard(term: string, definition: string, tags: string[]): void;
 
   /**
+   * Edit a custom card. Term, definition and tags are completely replaced; the card keeps its ID.
+   */
+  editCustomCard(
+    cardUID: string,
+    term: string,
+    definition: string,
+    tags: string[],
+  ): void;
+
+  /**
    * Delete a custom card.
-   * @out true - success.
-   * @out string - delete failed, error message.
    */
   deleteCustomCard(cardUID: string): void;
 
@@ -182,6 +190,11 @@ export interface SentenceKitController {
   ImportedFileName: string | null;
 
   /**
+   * The user's custom cards. Also stored in the SKCollection so components can draw them.
+   */
+  CustomCards: Card[];
+
+  /**
    * The current components being created by the user.
    * Hashmap connecting the component UID to a tuple consisting of [Component count, Component object]
    */
@@ -229,6 +242,7 @@ export function useDesign(): SentenceKitController {
     deleteComponent: handleDeleteComponent,
     setComponentCount: handleSetComponentCount,
     createCustomCard: handleCreateCustomCard,
+    editCustomCard: handleEditCustomCard,
     deleteCustomCard: handleDeleteCustomCard,
     createCustomTag: handleCreateCustomTag,
     deleteCustomTag: handleDeleteCustomTag,
@@ -256,6 +270,8 @@ export function useDesign(): SentenceKitController {
   useState<Map<string, TypedCard>>(() => new Map());
 
   const [ImportedFileName, setImportedFileName] = useState<string | null>(null);
+
+  const [CustomCards, setCustomCards] = useState<Card[]>([]);
 
   /**
    * Apply a change to a copy of CurrentComponents and save the copy as the new state.
@@ -383,11 +399,30 @@ export function useDesign(): SentenceKitController {
     tags: string[]
   ): void {
     const newCard = new Card({term, definition, tags, isCustom: true});
-    CurrentAnkiFile.addCard(newCard);
+    if (CurrentAnkiFile.addCard(newCard).status === "added") {
+      setCustomCards((previous) => [...previous, newCard]);
+    }
   }
 
-  function handleDeleteCustomCard(cardUID: string): string | true {
-    throw new Error("Function not implemented.");
+  function handleEditCustomCard(
+    cardUID: string,
+    term: string,
+    definition: string,
+    tags: string[],
+  ): void {
+    //build a replacement card that keeps the same ID.
+    const updated = Card.fromRecord({ id: cardUID, term, definition, tags });
+    updated.isCustom = true;
+    CurrentAnkiFile.removeCard(cardUID);
+    CurrentAnkiFile.addCard(updated);
+    setCustomCards((previous) =>
+      previous.map((card) => (card.id === cardUID ? updated : card)),
+    );
+  }
+
+  function handleDeleteCustomCard(cardUID: string): void {
+    CurrentAnkiFile.removeCard(cardUID);
+    setCustomCards((previous) => previous.filter((card) => card.id !== cardUID));
   }
 
   function handleCreateCustomTag(a: any): void {
@@ -422,5 +457,6 @@ export function useDesign(): SentenceKitController {
     CurrentComponents,
     RandomCards,
     ImportedFileName,
+    CustomCards,
   };
 }

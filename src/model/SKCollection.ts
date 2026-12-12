@@ -31,6 +31,14 @@ export class SKCollection {
     return { status: "added", card };
   }
 
+  // Removes the card with the given ID. Returns false if no such card exists.
+  public removeCard(id: string): boolean {
+    const index = this.cards.findIndex((card) => card.id === id);
+    if (index === -1) return false;
+    this.cards.splice(index, 1);
+    return true;
+  }
+
   // Adds each card and returns a result for each input card.
   public addCards(cards: Card[]): AddCardResult[] {
     return cards.map((card) => this.addCard(card));

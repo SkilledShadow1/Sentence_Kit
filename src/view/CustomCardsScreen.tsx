@@ -5,9 +5,9 @@ import AddCustomCardPopup, {
 } from "./AddCustomCardPopup";
 
 export interface CustomCardData {
-    id: number;
+    id: string;
     term: string;
-    translation: string;
+    definition: string;
     tags: string[];
 }
 
@@ -16,8 +16,8 @@ interface CustomCardsScreenProps {
     tagOptions: string[];
     onBack: () => void;
     onAddCard: (card: NewCustomCardData) => void;
-    onDeleteCard: (id: number) => void;
-    onUpdateCard: (id: number, card: NewCustomCardData) => void;
+    onDeleteCard: (id: string) => void;
+    onUpdateCard: (id: string, card: NewCustomCardData) => void;
 }
 
 export default function CustomCardsScreen({
@@ -30,7 +30,7 @@ export default function CustomCardsScreen({
 }: CustomCardsScreenProps) {
     const [isAddPopupOpen, setIsAddPopupOpen] = useState(false);
 
-    const [editingCardId, setEditingCardId] = useState<number | null>(null);
+    const [editingCardId, setEditingCardId] = useState<string | null>(null);
 
     const [selectedTag, setSelectedTags] = useState("all");
 
@@ -44,7 +44,7 @@ export default function CustomCardsScreen({
 
         const matchesSearch =
             card.term.toLowerCase().includes(search) ||
-            card.translation.toLowerCase().includes(search);
+            card.definition.toLowerCase().includes(search);
 
         return matchesTag && matchesSearch;
     });
@@ -110,7 +110,7 @@ export default function CustomCardsScreen({
                         <div className="custom-card" key={card.id}>
                             <div className="custom-card-content">
                                 <h2>{card.term}</h2>
-                                <p>{card.translation}</p>
+                                <p>{card.definition}</p>
 
                                 <div className="custom-card-components">
                                     <strong>Tags</strong>
