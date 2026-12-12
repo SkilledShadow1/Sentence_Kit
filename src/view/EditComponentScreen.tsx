@@ -58,6 +58,7 @@ export default function EditComponentsScreen({onClose, onDone, initialData,}: Ed
         <div className="edit-component-overlay">
             <div
                 className="edit-component-popup"
+                data-tour="component-popup"
                 role="dialog"
                 aria-modal="true"
                 aria-labelledby="edit-component-title"
@@ -121,7 +122,9 @@ export default function EditComponentsScreen({onClose, onDone, initialData,}: Ed
                         Associated Tags
                     </label>
 
-                    <div className="edit-component-tags-input">
+                    <div 
+                        className="edit-component-tags-input"
+                    >
                         <div className="edit-component-tags">
                             {tagsText.map((tag) => (
                                 <span className="edit-component-tag" key={tag}>

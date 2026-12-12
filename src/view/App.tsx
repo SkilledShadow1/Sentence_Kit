@@ -8,7 +8,7 @@ import {
 import ComponentsScreen from "./ComponentsScreen";
 import Login from "./Login";
 import { PracticeScreen } from "./PracticeScreen";
-
+import { Tutorial, type TutorialStepId } from "./Tutorial";
 
 /**
  * Rather silly way to force the main app to update.
@@ -24,11 +24,15 @@ function useForceUpdate() {
  * Utilizes the setState function to switch screens... so use that.
  * Ideally, a lot of the heavy lifting codewise will be done in the actual viewfiles themselves, so try to set it up such that way.
  */
-function renderMain(context: SentenceKitController, state: ScreenState, setState: (arg0: ScreenState) => void, tutorialActive: boolean, setTutorialActive: (arg0: boolean) => void): React.JSX.Element {
+function renderMain(
+  context: SentenceKitController,
+  state: ScreenState,
+  setState: (arg0: ScreenState) => void,
+  onTutorial: () => void,
+  tutorialStep: TutorialStepId,
+  onTutorialStepChange: (step: TutorialStepId) => void
+): React.JSX.Element {
   const forceUpdate = useForceUpdate();
-  if(tutorialActive) {
-    // Render the tutorial popup atop the main layer. Change based on the main state object.
-  }
   
   switch (state) {
     case "Login": {
@@ -39,7 +43,9 @@ function renderMain(context: SentenceKitController, state: ScreenState, setState
         <ComponentsScreen
           onLogout={() => alert("Logout button clicked!")}
           onGenerate={() => setState("Practice")}
-          onTutorial={() => setTutorialActive(true)}
+          onTutorial={onTutorial}
+          tutorialStep={tutorialStep}
+          onTutorialStepChange={onTutorialStepChange}
         />
       );
     }
@@ -53,7 +59,7 @@ function renderMain(context: SentenceKitController, state: ScreenState, setState
             forceUpdate()
           }
           }
-          onTutorial={() => setTutorialActive(true)}
+          onTutorial={onTutorial}
         />
       );
     }
@@ -61,23 +67,41 @@ function renderMain(context: SentenceKitController, state: ScreenState, setState
 }
 
 export default function App() {
-  // The contoller.
   const controller = useDesign();
-  //const { actions } = controller;
+
   const [state, setState] = useState("Components" as ScreenState)
+
   const [tutorialActive, setTutorialActive] = useState(false)
 
-  // Look in the GUI builder assignment as to how this should be laid out.
-  // It seems like this file itself should be very small.
+  const [tutorialStep, setTutorialStep] =
+    useState<TutorialStepId>("welcome");
 
-  // The sentencekitcontext provider bit gives the view access to the controller.
+  const openTutorial = () => {
+    setTutorialStep("welcome");
+    setTutorialActive(true);
+  };
 
-  // Maybe create a different file for the 'main view' window to keep a consistent style and to keep this file small.
-
-  // update: changed this temporarily just to test the components screen layout
   return (
     <SentenceKitContext.Provider value={controller}>
-      {renderMain(controller, state, setState, tutorialActive, setTutorialActive)}
+      <>
+        {renderMain(
+          controller,
+          state,
+          setState,
+          openTutorial,
+          tutorialStep,
+          setTutorialStep
+        )}
+
+        {tutorialActive && (
+          <Tutorial
+            screen={state}
+            step={tutorialStep}
+            onStepChange={setTutorialStep}
+            onClose={() => setTutorialActive(false)}
+          />
+        )}
+      </>
     </SentenceKitContext.Provider>
   );
 }

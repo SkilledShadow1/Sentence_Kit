@@ -209,6 +209,11 @@
   box-sizing: border-box;
 }
 
+.component-tour-target {
+  min-width: 0;
+  width: 100%;
+}
+
 /* add component (+) button */
 .add-component-button {
   min-height: 160px;

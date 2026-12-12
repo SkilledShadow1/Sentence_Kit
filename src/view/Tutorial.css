@@ -1,0 +1,191 @@
+/* tutorial background */
+.tutorial-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: transparent;
+  /* must sit above popups */
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.tutorial-overlay::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: 150;
+  pointer-events: none;
+}
+
+/* skip extra dim for popups */
+body:has(.edit-component-overlay) .tutorial-overlay::before {
+  display: none;
+}
+
+/* tutorial information box */
+.tutorial-panel {
+  position: fixed;
+  left: 50%;
+  bottom: 30px;
+  transform: translateX(-50%);
+  width: min(650px, calc(100% - 40px));
+  background-color: white;
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 24px;
+  box-sizing: border-box;
+  z-index: 1002;
+  color: black;
+  pointer-events: auto;
+}
+
+/* parrot pointing outside the tutorial popup */
+.tutorial-pointing-mascot {
+  position: fixed;
+  width: 240px;
+  height: 240px;
+  z-index: 1003;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tutorial-pointing-mascot img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* move the panel to the top when the highlighted feature is near the bottom */
+.tutorial-panel-top {
+  top: 30px;
+  bottom: auto;
+}
+
+/* close X */
+.tutorial-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border: none;
+  background: transparent;
+  color: black;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* mascot and text layout */
+.tutorial-panel-content {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-right: 20px;
+}
+
+/* mascot image */
+.tutorial-mascot {
+  flex: 0 0 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tutorial-mascot img {
+  width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+}
+
+/* text area */
+.tutorial-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.tutorial-step-count {
+  margin: 0 0 6px;
+  color: #528bc5;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.tutorial-text h2 {
+  margin: 0 0 10px;
+  color: black;
+  font-size: 23px;
+}
+
+.tutorial-text > p:not(.tutorial-step-count) {
+  margin: 0;
+  color: #444;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.tutorial-text > p:not(.tutorial-step-count) + p {
+  margin-top: 8px;
+}
+
+/* back and next buttons */
+.tutorial-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 22px;
+}
+
+.tutorial-navigation button {
+  min-width: 90px;
+  padding: 9px 20px;
+  border: 1px solid #333;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.tutorial-back {
+  background-color: white;
+  color: black;
+}
+
+.tutorial-back:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.tutorial-next {
+  background-color: #95c6ec;
+  color: black;
+}
+
+/* disabled while the user must click the highlighted feature first */
+.tutorial-next:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* smaller screens */
+@media (max-width: 600px) {
+  .tutorial-panel-content {
+    flex-direction: column;
+    gap: 12px;
+    padding-right: 0;
+  }
+
+  .tutorial-mascot {
+    flex-basis: auto;
+  }
+
+  .tutorial-mascot img {
+    max-height: 110px;
+  }
+
+  .tutorial-text h2 {
+    font-size: 20px;
+  }
+}

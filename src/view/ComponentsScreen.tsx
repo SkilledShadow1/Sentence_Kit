@@ -4,15 +4,16 @@ import "./ComponentsScreen.css";
 import EditComponentsScreen, {
   type NewComponentData,
 } from "./EditComponentScreen";
-import CustomCardsScreen, {
-  type CustomCardData,
-} from "./CustomCardsScreen";
+import CustomCardsScreen, { type CustomCardData } from "./CustomCardsScreen";
 import { useSentenceKitContext } from "../controller/useDesign";
+import type { TutorialStepId } from "./Tutorial";
 
 interface ComponentsScreenProps {
   onLogout: () => void;
   onGenerate: () => void;
   onTutorial: () => void;
+  tutorialStep: TutorialStepId;
+  onTutorialStepChange: (step: TutorialStepId) => void;
 }
 
 const colorFor = (index: number) => `hsl(${(index * 137.508) % 360}, 65%, 85%)`;
@@ -21,6 +22,8 @@ export default function ComponentsScreen({
   onLogout,
   onGenerate,
   onTutorial,
+  tutorialStep,
+  onTutorialStepChange,
 }: ComponentsScreenProps) {
   const { CurrentComponents, actions } = useSentenceKitContext();
 
@@ -30,20 +33,34 @@ export default function ComponentsScreen({
 
   const [isPopupOpen, setIsPopupOpen] = useState(false);
 
-  const [editComponentId, setEditingComponentId] = useState<string | null>(null);
+  const [editComponentId, setEditingComponentId] = useState<string | null>(
+    null,
+  );
 
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const [apkgFile, setApkgFile] = useState<File | null>(null);
 
   const handleAddComponent = (newComponent: NewComponentData) => {
-    actions.createComponent(newComponent.tags, newComponent.name, newComponent.type);
+    actions.createComponent(
+      newComponent.tags,
+      newComponent.name,
+      newComponent.type,
+    );
     setIsPopupOpen(false);
+    if (tutorialStep === "component-popup") {
+      onTutorialStepChange("component-cards");
+    }
   };
 
   const handleEditComponent = (updated: NewComponentData) => {
     if (editComponentId !== null) {
-      actions.editComponent(editComponentId, updated.tags, updated.name, updated.type);
+      actions.editComponent(
+        editComponentId,
+        updated.tags,
+        updated.name,
+        updated.type,
+      );
     }
     setIsPopupOpen(false);
     setEditingComponentId(null);
@@ -66,9 +83,7 @@ export default function ComponentsScreen({
   ];
 
   const handleDeleteCard = (id: number) => {
-    setCustomCards((previous) =>
-      previous.filter((card) => card.id != id)
-    );
+    setCustomCards((previous) => previous.filter((card) => card.id != id));
   };
 
   return (
@@ -90,68 +105,85 @@ export default function ComponentsScreen({
           onDeleteCard={handleDeleteCard}
           onUpdateCard={(id, updatedCard) => {
             setCustomCards((previous) =>
-             previous.map((card) =>
-                card.id === id
-                    ? { ...card, ...updatedCard }
-                    : card
-              )
+              previous.map((card) =>
+                card.id === id ? { ...card, ...updatedCard } : card,
+              ),
             );
-         }}
+          }}
         />
       ) : (
         <div className="components-screen">
           <header className="components-screen-header">
             <h1>Components</h1>
             <div className="components-screen-header-buttons">
-                <button onClick={() => setShowCustomCards(true)}> 
-                  Custom Cards...
-                </button>
-                <button onClick={() => fileInputRef.current?.click()}>
-                  Import File
-                  {apkgFile && (
-                    <span className="file-selected-icon" title={apkgFile.name}>
-                      ✓
-                    </span>
-                  )}
-                </button>
-                <button onClick={onLogout}>Logout ⏻</button>
-                <input
-                  type="file"
-                  accept=".apkg"
-                  ref={fileInputRef}
-                  style={{ display: "none" }}
-                  onChange={(event) => {
-                    const file = event.target.files?.[0];
-                    if (file) {
-                      setApkgFile(file);
-                    }
-                  }}
-                />
+              <button
+                data-tour="custom-cards"
+                onClick={() => setShowCustomCards(true)}
+              >
+                Custom Cards...
+              </button>
+              <button
+                data-tour="import-file"
+                onClick={() => fileInputRef.current?.click()}
+              >
+                Import File
+                {apkgFile && (
+                  <span className="file-selected-icon" title={apkgFile.name}>
+                    ✓
+                  </span>
+                )}
+              </button>
+              <button onClick={onLogout}>Logout ⏻</button>
+              <input
+                type="file"
+                accept=".apkg"
+                ref={fileInputRef}
+                style={{ display: "none" }}
+                onChange={(event) => {
+                  const file = event.target.files?.[0];
+                  if (file) {
+                    setApkgFile(file);
+                  }
+                }}
+              />
             </div>
           </header>
 
           <main className="components-screen-grid">
             {componentList.map((component) => (
-              <Component
+              <div
                 key={component.id}
-                name={component.name}
-                tags={component.tags}
-                type={component.type}
-                quantity={component.count}
-                color={component.color}
-                onQuantityChange={(newQuantity) =>
-                  actions.setComponentCount(component.id, newQuantity)
-                }
-                onEdit={() => {
+                data-tour="component-card"
+                className="component-tour-target"
+              >
+                <Component
+                  name={component.name}
+                  tags={component.tags}
+                  type={component.type}
+                  quantity={component.count}
+                  color={component.color}
+                  onQuantityChange={(newQuantity) =>
+                    actions.setComponentCount(component.id, newQuantity)
+                  }
+                  onEdit={() => {
                     setEditingComponentId(component.id);
                     setIsPopupOpen(true);
-                }}
-              />
+                  }}
+                />
+              </div>
             ))}
 
             <button
               className="add-component-button"
-              onClick={() => setIsPopupOpen(true)}
+              data-tour="add-component"
+              onClick={() => {
+                setEditingComponentId(null);
+                setIsPopupOpen(true);
+
+                if (tutorialStep === "add-component") {
+                  onTutorialStepChange("component-popup");
+                }
+              }}
               aria-label="Add component"
             >
               +
@@ -159,7 +191,9 @@ export default function ComponentsScreen({
           </main>
 
           <footer className="components-screen-footer">
-            <button onClick={onGenerate}>Generate</button>
+            <button data-tour="generate" onClick={onGenerate}>
+              Generate
+            </button>
           </footer>
 
           <button
@@ -175,26 +209,32 @@ export default function ComponentsScreen({
               onClose={() => {
                 setIsPopupOpen(false);
                 setEditingComponentId(null);
+
+                if (tutorialStep === "component-popup") {
+                  onTutorialStepChange("add-component");
+                }
               }}
               onDone={
-                editComponentId !== null ? handleEditComponent : handleAddComponent
+                editComponentId !== null
+                  ? handleEditComponent
+                  : handleAddComponent
               }
               initialData={
                 editComponentId !== null
-                ? (() => {
-                        const component = componentList.find(
-                            (component) => component.id === editComponentId
-                        );
+                  ? (() => {
+                      const component = componentList.find(
+                        (component) => component.id === editComponentId,
+                      );
 
-                        if (!component) return undefined;
+                      if (!component) return undefined;
 
-                        return {
-                            name: component.name,
-                            type: component.type,
-                            tags: component.tags,
-                        };
-                })()
-                : undefined
+                      return {
+                        name: component.name,
+                        type: component.type,
+                        tags: component.tags,
+                      };
+                    })()
+                  : undefined
               }
             />
           )}
