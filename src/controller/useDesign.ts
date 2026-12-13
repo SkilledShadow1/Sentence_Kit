@@ -18,12 +18,11 @@
  * Feel free to edit any of these signatures/respective methods if you need some more functionality from them.
  */
 
-import { createContext, useContext } from "react";
+import { createContext, useContext, useState } from "react";
 import { Card, TypedCard } from "../model/Card";
 import { Component } from "../model/Component";
 import { SKCollection } from "../model/SKCollection";
 import { AnkiFileReader } from "../repository/AnkiPackConnector";
-import {useState} from "react";
 
 export const SCREEN_STATES = ["Login", "Components", "Practice"] as const;
 export type ScreenState = (typeof SCREEN_STATES)[number];
@@ -53,11 +52,7 @@ export interface ModelActions {
    * @out true - Account creation succeeded.
    * @out string - Account creation failed, with message as to why.
    */
-  createAccount(
-    email: string,
-    password: string,
-    confirmpassword: string,
-  ): true | string;
+  createAccount(email: string, password: string, confirmpassword: string): true | string;
 
   /**
    * Add Anki API path.
@@ -74,12 +69,7 @@ export interface ModelActions {
    * @param tagUID - UID of the component to edit.
    * @note
    */
-  editComponent(
-    compUID: string,
-    tags: string[],
-    name: string,
-    type: "grammar" | "word",
-  ): void;
+  editComponent(compUID: string, tags: string[], name: string, type: "grammar" | "word"): void;
 
   /**
    * Delete a component.
@@ -103,12 +93,7 @@ export interface ModelActions {
   /**
    * Edit a custom card. Term, definition and tags are completely replaced; the card keeps its ID.
    */
-  editCustomCard(
-    cardUID: string,
-    term: string,
-    definition: string,
-    tags: string[],
-  ): void;
+  editCustomCard(cardUID: string, term: string, definition: string, tags: string[]): void;
 
   /**
    * Delete a custom card.
@@ -141,7 +126,6 @@ export interface ModelActions {
    * Reset the user's password. Called once the user has recieved an email reset token from their email.
    */
   resetPassword(email: string, username: string, forgotpasstoken: any): void;
-
 
   /**
    * Roll all cards, drawing random terms from the selected components.
@@ -209,9 +193,7 @@ export interface SentenceKitController {
   //
 }
 
-export const SentenceKitContext = createContext<SentenceKitController | null>(
-  null,
-);
+export const SentenceKitContext = createContext<SentenceKitController | null>(null);
 
 /**
  * I'm going to be honest, this was mostly copy-pasted from GUIBuilder.
@@ -220,9 +202,7 @@ export const SentenceKitContext = createContext<SentenceKitController | null>(
 export function useSentenceKitContext(): SentenceKitController {
   const controller = useContext(SentenceKitContext);
   if (!controller) {
-    throw new Error(
-      "useSentenceKitContext must be used within a <SentenceKitContext.Provider>",
-    );
+    throw new Error("useSentenceKitContext must be used within a <SentenceKitContext.Provider>");
   }
   return controller;
 }
@@ -231,7 +211,6 @@ export function useSentenceKitContext(): SentenceKitController {
   
  */
 export function useDesign(): SentenceKitController {
-
   const actions: ModelActions = {
     login: handleLogin,
     logout: handleLogout,
@@ -263,11 +242,11 @@ export function useDesign(): SentenceKitController {
   let CurrentAnkiFileExists = true;
   //const CurrentComponents: Map<string, [number, Component]> = new Map();
 
-  const [CurrentComponents, setCurrentComponents] = 
-  useState<Map<string, [number, Component]>>(() => new Map());
+  const [CurrentComponents, setCurrentComponents] = useState<Map<string, [number, Component]>>(
+    () => new Map(),
+  );
 
-  const [RandomCards, setRandomCards] =
-  useState<Map<string, TypedCard>>(() => new Map());
+  const [RandomCards, setRandomCards] = useState<Map<string, TypedCard>>(() => new Map());
 
   const [ImportedFileName, setImportedFileName] = useState<string | null>(null);
 
@@ -277,9 +256,7 @@ export function useDesign(): SentenceKitController {
    * Apply a change to a copy of CurrentComponents and save the copy as the new state.
    * Always use this instead of mutating CurrentComponents directly
    */
-  function updateComponents(
-    change: (components: Map<string, [number, Component]>) => void,
-  ): void {
+  function updateComponents(change: (components: Map<string, [number, Component]>) => void): void {
     setCurrentComponents((previous) => {
       const next = new Map(previous);
       change(next);
@@ -292,25 +269,20 @@ export function useDesign(): SentenceKitController {
   function handleRollCards(): void {
     const rolled = new Map<string, TypedCard>();
     for (const comp of CurrentComponents) {
-      const cardCandidates : TypedCard[] = comp[1][1].getListOfFlashcards(CurrentAnkiFile)
+      const cardCandidates: TypedCard[] = comp[1][1].getListOfFlashcards(CurrentAnkiFile);
       let cardstoadd = comp[1][0];
-      while(cardstoadd > 0 && cardCandidates.length > 0) {
-        const index = Math.floor(Math.random() * cardCandidates.length)
-        const candidate = cardCandidates[index]
-        cardCandidates.splice(index, 1) // removes the drawn card so it can't be picked twice
+      while (cardstoadd > 0 && cardCandidates.length > 0) {
+        const index = Math.floor(Math.random() * cardCandidates.length);
+        const candidate = cardCandidates[index];
+        cardCandidates.splice(index, 1); // removes the drawn card so it can't be picked twice
         rolled.set(candidate.id, candidate);
-        cardstoadd -= 1
+        cardstoadd -= 1;
       }
     }
     setRandomCards(rolled);
   }
 
-  
-
-  function getComponentData(
-    id: string,
-    datapoint: number,
-  ): number | Component | false {
+  function getComponentData(id: string, datapoint: number): number | Component | false {
     if (CurrentComponents.has(id)) {
       return CurrentComponents.get(id)![datapoint];
     }
@@ -348,11 +320,7 @@ export function useDesign(): SentenceKitController {
     );
   }
 
-  function handleCreateComponent(
-    tags: string[],
-    name: string,
-    type: "grammar" | "word",
-  ): void {
+  function handleCreateComponent(tags: string[], name: string, type: "grammar" | "word"): void {
     const component = new Component(name, tags, type);
     updateComponents((components) => {
       components.set(component.id, [1, component]);
@@ -393,15 +361,9 @@ export function useDesign(): SentenceKitController {
     });
   }
 
-  function handleCreateCustomCard(
-    term: string, 
-    definition: string, 
-    tags: string[]
-  ): void {
-    const newCard = new Card({term, definition, tags, isCustom: true});
-    if (CurrentAnkiFile.addCard(newCard).status === "added") {
-      setCustomCards((previous) => [...previous, newCard]);
-    }
+  function handleCreateCustomCard(term: string, definition: string, tags: string[]): void {
+    const newCard = new Card({ term, definition, tags });
+    CurrentAnkiFile.addCard(newCard);
   }
 
   function handleEditCustomCard(
@@ -412,12 +374,9 @@ export function useDesign(): SentenceKitController {
   ): void {
     //build a replacement card that keeps the same ID.
     const updated = Card.fromRecord({ id: cardUID, term, definition, tags });
-    updated.isCustom = true;
     CurrentAnkiFile.removeCard(cardUID);
     CurrentAnkiFile.addCard(updated);
-    setCustomCards((previous) =>
-      previous.map((card) => (card.id === cardUID ? updated : card)),
-    );
+    setCustomCards((previous) => previous.map((card) => (card.id === cardUID ? updated : card)));
   }
 
   function handleDeleteCustomCard(cardUID: string): void {
@@ -441,11 +400,7 @@ export function useDesign(): SentenceKitController {
     throw new Error("Function not implemented.");
   }
 
-  function handleResetPassword(
-    email: string,
-    username: string,
-    forgotpasstoken: any,
-  ): void {
+  function handleResetPassword(email: string, username: string, forgotpasstoken: any): void {
     throw new Error("Function not implemented.");
   }
 

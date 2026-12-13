@@ -1,7 +1,7 @@
 //Values used to create an in-house card, independent of any Anki package format.
 
 import type { CollectionNote } from "ankipack";
-import { Term } from "../view/Term"
+// import { Term } from "../view/Term"
 
 //Tags are optional; new cards always receive an ID automatically.
 export interface CardInput {
@@ -11,8 +11,8 @@ export interface CardInput {
   definition: string;
   //Tags used to group cards into components
   tags?: readonly string[];
-  // If a card is custom or not
-  isCustom?: boolean;
+  // If a card is from an Anki package or not
+  ankiPackage?: string;
 }
 
 // Serializable card data used when saving and restoring cards.
@@ -21,9 +21,8 @@ export interface CardRecord {
   term: string;
   definition: string;
   tags: string[];
+  ankiPackage?: string;
 }
-
-
 
 // A normalized card used by custom cards and imported Anki notes alike.
 export class Card {
@@ -32,7 +31,7 @@ export class Card {
   public term: string;
   public definition: string;
   public tags: string[];
-  public isCustom: boolean = false;
+  public ankiPackage: string | undefined;
 
   //Expose the card ID without allowing callers to replace it.
   public get id(): string {
@@ -44,7 +43,7 @@ export class Card {
    * @param input Card fields; a new card ID is generated automatically.
    * @throws Error if the term or definition contains only whitespace.
    */
-  constructor({ term, definition, tags = [], isCustom = false }: CardInput) {
+  constructor({ term, definition, tags = [], ankiPackage = undefined }: CardInput) {
     // Reject empty prompts and answers, but allow surrounding whitespace in input.
     if (!term.trim()) {
       throw new Error("A card term cannot be empty.");
@@ -58,7 +57,7 @@ export class Card {
     this._id = crypto.randomUUID();
     this.term = term.trim();
     this.definition = (definition.split("<br>")[0] ?? "").trim();
-    this.isCustom = isCustom;
+    this.ankiPackage = ankiPackage;
 
     // Keep tags unique and non-empty, and store a new array owned by this card.
     this.tags = [...new Set(tags.map((tag) => tag.trim()).filter(Boolean))];
@@ -77,17 +76,27 @@ export class Card {
       term: record.term,
       definition: record.definition,
       tags: record.tags,
+      ankiPackage: record.ankiPackage,
     });
     card._id = record.id;
     return card;
   }
 
-  public static fromAKPGCard(notecard: CollectionNote): Card {
+  public static fromAKPGCard(notecard: CollectionNote, ankiPackage: string): Card {
     return new Card({
       term: notecard.fields[0] || "Placeholder",
       definition: notecard.fields[1] || "Placeholder",
       tags: notecard.tags,
+      ankiPackage: ankiPackage,
     });
+  }
+
+  public Equals(otherCard: Card): boolean {
+    return (
+      this.term === otherCard.term &&
+      this.definition === otherCard.definition &&
+      this.tags.every((tag) => otherCard.tags.includes(tag))
+    );
   }
 
   /** Create a plain serializable copy of this card for persistence. */
@@ -97,6 +106,7 @@ export class Card {
       term: this.term,
       definition: this.definition,
       tags: [...this.tags],
+      ankiPackage: this.ankiPackage,
     };
   }
 
@@ -105,13 +115,11 @@ export class Card {
   }
 }
 
-
-
 /**
  *  Used when exporting the card to a view from a given component.
  *  The view needs to know what type of card this is {@link Term}, but no part of the model needs it.
  *  My general rule of thumb is to use the plain Card type for model purpouses, but use TypedCard when interfacing with the view.
  */
 export class TypedCard extends Card {
-  public type: "word" | "grammar" = "word"
+  public type: "word" | "grammar" = "word";
 }

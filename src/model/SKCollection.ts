@@ -1,8 +1,6 @@
 import { Card } from "./Card.ts";
 
-export type AddCardResult =
-  | { status: "added"; card: Card }
-  | { status: "duplicate"; card: Card };
+export type AddCardResult = { status: "added"; card: Card } | { status: "duplicate"; card: Card };
 
 //A user's persistent collection of Cards, whether they came from importing Anki
 //data or from custom cards
@@ -54,18 +52,15 @@ export class SKCollection {
 
   public getTagsDetails(): string[] {
     return this.getTags().map(
-      (tag) =>
-        `${tag} (${this.cards.filter((card) => card.tags.includes(tag)).length})`,
+      (tag) => `${tag} (${this.cards.filter((card) => card.tags.includes(tag)).length})`,
     );
   }
 
   public deckSearch(tags: string[]): Card[] {
-    return this.cards.filter((card) =>
-      tags.some((t) => card.tags.includes(t)),
-    );
+    return this.cards.filter((card) => tags.some((t) => card.tags.includes(t)));
   }
 
   public getCustomCards() {
-    return this.cards.filter((card) => card.isCustom);
+    return this.cards.filter((card) => card.ankiPackage === undefined);
   }
 }
