@@ -16,8 +16,6 @@ interface ComponentsScreenProps {
   onTutorialStepChange: (step: TutorialStepId) => void;
 }
 
-const colorFor = (index: number) => `hsl(${(index * 137.508) % 360}, 65%, 85%)`;
-
 export default function ComponentsScreen({
   onLogout,
   onGenerate,
@@ -73,13 +71,13 @@ export default function ComponentsScreen({
 
   //flatten the controller's map into a plain array the JSX can render
   const componentList = [...CurrentComponents.entries()].map(
-    ([id, [count, component]], index) => ({
+    ([id, [count, component]]) => ({
       id,
       count,
       name: component.name,
       type: component.type,
       tags: [...component.tags.keys()],
-      color: colorFor(index),
+      color: actions.colorFor(component.id),
     }),
   );
 

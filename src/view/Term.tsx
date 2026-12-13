@@ -4,12 +4,13 @@ interface TermProps {
   card: TypedCard,
   onTermClicked: (termShown: string) => void,
   translated: boolean,
-  termShown: string
+  termShown: string,
+  color: string
 }
 
-export function Term({card, onTermClicked, termShown, translated}: TermProps) {
+export function Term({card, onTermClicked, termShown, translated, color}: TermProps) {
   return (
-    <div className="term">
+    <div className="term" style={{ backgroundColor: color }}>
       <button
         onClick={
           () => {onTermClicked(termShown === card.term ? card.definition : card.term)}

@@ -142,6 +142,9 @@ export interface ModelActions {
    * Get a count of a given component object by its ID.
    */
   getComponentCount(ID: string): number | false;
+
+  colorFor(ID: string): string;
+
 }
 
 /**
@@ -235,6 +238,7 @@ export function useDesign(): SentenceKitController {
       return getComponentData(id, 0) as number | false;
     },
     rollCards: handleRollCards,
+    colorFor: handleColorFor,
   };
 
   //let TutorialActive: boolean = false;
@@ -281,6 +285,15 @@ export function useDesign(): SentenceKitController {
     }
     setRandomCards(rolled);
   }
+
+  function handleColorFor(id: string): string {
+    let hash = 0;
+    for (const ch of id) {
+      hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
+    }
+    return `hsl(${(hash * 137.508) % 360}, 65%, 85%)`
+  }
+
 
   function getComponentData(id: string, datapoint: number): number | Component | false {
     if (CurrentComponents.has(id)) {

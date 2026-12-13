@@ -117,9 +117,11 @@ export class Card {
 
 /**
  *  Used when exporting the card to a view from a given component.
- *  The view needs to know what type of card this is {@link Term}, but no part of the model needs it.
- *  My general rule of thumb is to use the plain Card type for model purpouses, but use TypedCard when interfacing with the view.
+ *  The view needs to know what type of card this is and the componentId it came from for the background color {@link Term},
+ *  but no part of the model needs it. My general rule of thumb is to use the plain Card type for model purpouses, but use
+ *  TypedCard when interfacing with the view.
  */
 export class TypedCard extends Card {
-  public type: "word" | "grammar" = "word";
+  public type: "word" | "grammar" = "word"
+  public componentId: string = ""
 }

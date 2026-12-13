@@ -49,9 +49,10 @@ export class Component {
     this.tags.forEach((v, k) => (v ? tagList.push(k) : null));
     const cards: Card[] = collection.deckSearch(tagList);
     const returnval : TypedCard[] = []
-    for(var card of cards) {
+    for(const card of cards) {
       const typedCard = new TypedCard(card)
       typedCard.type = this.type
+      typedCard.componentId = this.id
       returnval.push(typedCard)
     }
     return returnval

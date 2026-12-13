@@ -19,44 +19,9 @@ export interface PracticeScreenProps {
 interface TermData {
   card: TypedCard;
   termShown: string;
+  componentId: string;
+  color: string;
 }
-
-/**
-const card1 = new TypedCard(
-  new Card({
-  term: "rojo",
-  definition: "red"
-}))
-const card2 = new TypedCard(
-  new Card({
-    term: "mesa",
-    definition: "table"
-}))
-const card3 = new TypedCard(
-  new Card({
-    term: "pretérito",
-    definition: "preterite"
-  }))
-const card4 = new TypedCard(
-  new Card({
-    term: "hablar",
-    definition: "to speak"
-  })
-)
-const card5 = new TypedCard(
-  new Card({
-    term: "tú",
-    definition: "you (informal)"
-  })
-)
-card1.type = "word"
-card2.type = "word"
-card3.type = "grammar"
-card4.type = "word"
-card5.type = "word"
-
-const exampleTerms : TermData[] = [card1, card2, card3, card4, card5].map((card) => ({ card, termShown: card.term }),);
-*/
 
 export function PracticeScreen({
   onLogout,
@@ -65,12 +30,14 @@ export function PracticeScreen({
   onTutorial,
 }: PracticeScreenProps) {
   
-  const { RandomCards } = useSentenceKitContext();
+  const { RandomCards, actions } = useSentenceKitContext();
   const [flipped, setFlipped] = useState<Set<string>>(new Set());
 
   const terms: TermData[] = [...RandomCards.values()].map((card) => ({
     card,
     termShown: flipped.has(card.id) ? card.definition : card.term,
+    color: actions.colorFor(card.componentId),
+    componentId: card.componentId,
   }));
 
 
@@ -100,7 +67,7 @@ const handleReroll = () => {
     <div className="practice-screen">
       <header className="practice-header">
         <h1>Practice</h1>
-        <button onClick={onLogout}>LOGOUT ⏻</button>
+        <button onClick={onLogout}>Logout ⏻</button>
       </header>
       <p>Type a sentence including <b>at least</b>...</p>
       <div className="practice-screen-center">
@@ -111,7 +78,8 @@ const handleReroll = () => {
               card={term.card}
               onTermClicked={() => handleTranslateTerm(term.card.id)}
               translated={term.termShown === term.card.definition}
-              termShown={term.termShown}/>
+              termShown={term.termShown}
+              color={term.color}/>
           ))}
         </section>
         <aside className="practice-actions">
