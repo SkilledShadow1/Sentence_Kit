@@ -26,8 +26,6 @@ export default function ComponentsScreen({
   const { CurrentComponents, actions, ImportedFileName, CustomCards } =
     useSentenceKitContext();
 
-  // Tags may come back from the controller as a Map (tag -> data), a Set, or
-  // an array; always turn them into a plain array of tag names for the view.
   const toTagNames = (tags: unknown): string[] => {
     if (tags instanceof Map) return [...tags.keys()].map(String);
     if (tags instanceof Set) return [...tags].map(String);
@@ -39,12 +37,7 @@ export default function ComponentsScreen({
     return [];
   };
 
-  // Convert the controller's Card objects into the shape CustomCardsScreen displays.
-  const cardValues: any[] =
-    CustomCards instanceof Map
-      ? [...CustomCards.values()]
-      : [...(CustomCards as Iterable<any>)];
-  const customCards: CustomCardData[] = cardValues.map((card) => ({
+  const customCards: CustomCardData[] = CustomCards.map((card) => ({
     id: card.id,
     term: card.term,
     definition: card.definition,
@@ -86,7 +79,6 @@ export default function ComponentsScreen({
     setEditingComponentId(null);
   };
 
-  //flatten the controller's map into a plain array the JSX can render
   const componentList = [...CurrentComponents.entries()].map(
     ([id, [count, component]]) => ({
       id,
@@ -102,7 +94,6 @@ export default function ComponentsScreen({
     ...new Set(componentList.flatMap((component) => component.tags)),
   ];
 
-  // for the custom cards filter: component tags plus any tags used on cards
   const filterTagOptions = [
     ...new Set([...tagOptions, ...customCards.flatMap((card) => card.tags)]),
   ];

@@ -138,7 +138,6 @@ export function Tutorial({
 
   const [measuredRect, setTargetRect] = useState<DOMRect | null>(null);
 
-  // steps without a target never show a highlight, whatever was measured last
   const targetRect = current.target ? measuredRect : null;
 
   useEffect(() => {
