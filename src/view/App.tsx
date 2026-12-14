@@ -21,7 +21,8 @@ function renderMain(
   setState: (arg0: ScreenState) => void,
   onTutorial: () => void,
   tutorialStep: TutorialStepId,
-  onTutorialStepChange: (step: TutorialStepId) => void
+  onTutorialStepChange: (step: TutorialStepId) => void,
+  onCloseTutorial: () => void
 ): React.JSX.Element {
   switch (state) {
     case "Login": {
@@ -35,6 +36,10 @@ function renderMain(
             //roll cards and then go to practice screen
             context.actions.rollCards();
             setState("Practice")
+            // if the tutorial is waiting on Generate, continue it on the practice screen
+            if (tutorialStep === "generate") {
+              onTutorialStepChange("practice-terms");
+            }
           }}
           onTutorial={onTutorial}
           tutorialStep={tutorialStep}
@@ -46,7 +51,10 @@ function renderMain(
       return (
         <PracticeScreen
           onLogout={() => alert("Logout button clicked!")}
-          onBackArrow={() => setState("Components")}
+          onBackArrow={() => {
+            setState("Components");
+            onCloseTutorial();
+          }}
           onReroll={() => context.actions.rollCards()}
           onTutorial={onTutorial}
         />
@@ -66,7 +74,8 @@ export default function App() {
     useState<TutorialStepId>("welcome");
 
   const openTutorial = () => {
-    setTutorialStep("welcome");
+    // on the practice screen, the tutorial picks up after the components steps
+    setTutorialStep(state === "Practice" ? "practice-terms" : "welcome");
     setTutorialActive(true);
   };
 
@@ -79,7 +88,8 @@ export default function App() {
           setState,
           openTutorial,
           tutorialStep,
-          setTutorialStep
+          setTutorialStep,
+          () => setTutorialActive(false)
         )}
 
         {tutorialActive && (

@@ -71,7 +71,7 @@ const handleReroll = () => {
       </header>
       <p>Type a sentence including <b>at least</b>...</p>
       <div className="practice-screen-center">
-        <section className="practice-terms-box">
+        <section className="practice-terms-box" data-tour="practice-terms">
           {terms.map((term) => (
             <Term
               key={term.card.id}
@@ -82,13 +82,13 @@ const handleReroll = () => {
               color={term.color}/>
           ))}
         </section>
-        <aside className="practice-actions">
+        <aside className="practice-actions" data-tour="practice-actions">
           <button onClick={handleTranslateAll}>Translate Terms</button>
           <button onClick={handleReroll}>Reroll</button>
         </aside>
       </div>
-      <section className="practice-text-box">
-        <input type="text"/>
+      <section className="practice-text-box" data-tour="practice-input">
+        <input type="text" placeholder="Practice writing your sentence here" />
       </section>
       <footer className="practice-footer">
         <button className="back-arrow" onClick={onBackArrow}>⬅︎</button>

@@ -26,12 +26,29 @@ export default function ComponentsScreen({
   const { CurrentComponents, actions, ImportedFileName, CustomCards } =
     useSentenceKitContext();
 
+  // Tags may come back from the controller as a Map (tag -> data), a Set, or
+  // an array; always turn them into a plain array of tag names for the view.
+  const toTagNames = (tags: unknown): string[] => {
+    if (tags instanceof Map) return [...tags.keys()].map(String);
+    if (tags instanceof Set) return [...tags].map(String);
+    if (Array.isArray(tags)) {
+      return tags.map((tag) =>
+        typeof tag === "string" ? tag : String(tag?.name ?? tag),
+      );
+    }
+    return [];
+  };
+
   // Convert the controller's Card objects into the shape CustomCardsScreen displays.
-  const customCards: CustomCardData[] = CustomCards.map((card) => ({
+  const cardValues: any[] =
+    CustomCards instanceof Map
+      ? [...CustomCards.values()]
+      : [...(CustomCards as Iterable<any>)];
+  const customCards: CustomCardData[] = cardValues.map((card) => ({
     id: card.id,
     term: card.term,
     definition: card.definition,
-    tags: card.tags,
+    tags: toTagNames(card.tags),
   }));
 
   const [showCustomCards, setShowCustomCards] = useState(false);
@@ -85,6 +102,11 @@ export default function ComponentsScreen({
     ...new Set(componentList.flatMap((component) => component.tags)),
   ];
 
+  // for the custom cards filter: component tags plus any tags used on cards
+  const filterTagOptions = [
+    ...new Set([...tagOptions, ...customCards.flatMap((card) => card.tags)]),
+  ];
+
 
   return (
     <>
@@ -92,6 +114,7 @@ export default function ComponentsScreen({
         <CustomCardsScreen
           cards={customCards}
           tagOptions={tagOptions}
+          filterTagOptions={filterTagOptions}
           onBack={() => setShowCustomCards(false)}
           onAddCard={(newCard) =>
             actions.createCustomCard(

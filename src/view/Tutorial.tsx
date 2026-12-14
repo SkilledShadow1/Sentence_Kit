@@ -9,7 +9,11 @@ export type TutorialStepId =
   | "component-popup"
   | "component-cards"
   | "custom-cards"
-  | "generate";
+  | "generate"
+  | "practice-terms"
+  | "practice-input"
+  | "practice-actions"
+  | "finish";
 
 interface TutorialProps {
   screen: ScreenState;
@@ -66,7 +70,7 @@ const componentSteps: TutorialStep[] = [
     id: "component-cards",
     title: "Your Components",
     description:
-      "Each component has its own quantity controls, you can choose how many randomized terms you want to generate to add when practicing sentence creation.\nYou may also edit your components by clicking on its name.",
+      "Each component has its own quantity controls, you can choose how many randomized terms you want to generate to add when practicing sentence creation.",
     target: '[data-tour="component-card"]',
     mascot: "point",
   },
@@ -74,7 +78,7 @@ const componentSteps: TutorialStep[] = [
     id: "custom-cards",
     title: "Custom Cards",
     description:
-      "You can also create your own custom cards! You can add a term, its translation, and the tags that you want to associate with it. Remember: you must have created tags before associating them with your custom cards.",
+      "You can also create your own custom cards! You can add a term, its translation, and the tags that you want to associate with it. You can simply click on previously created tags, or add your new ones by typing them in the field and hitting Enter.",
     target: '[data-tour="custom-cards"]',
     mascot: "point",
   },
@@ -82,9 +86,42 @@ const componentSteps: TutorialStep[] = [
     id: "generate",
     title: "Ready to Practice?",
     description:
-      "That's it! Once your components and quantities are set, click Generate to create a practice session. You're ready to get started!\nAnd if you ever need help again, just hit the ? button, and I'll be right back!",
+      "That's it! Once your components and quantities are set, click Generate to create a practice session.",
     target: '[data-tour="generate"]',
     mascot: "point",
+    waitForAction: true,
+  },
+  {
+    id: "practice-terms",
+    title: "Your Terms",
+    description:
+      "These are your randomly generated terms, chosen from your components based on the quantities you set. You may click a term to see its translation.",
+    target: '[data-tour="practice-terms"]',
+    mascot: "point",
+  },
+  {
+    id: "practice-input",
+    title: "Write Your Sentence",
+    description:
+      "You may type your practice sentence in this text box, and don't forget to try to include at least all of the terms and modifiers above!\nYou may also simply practice with your own materials. Sentence Kit is a tool made to assist you, but you determine the flow of your learning!",
+    target: '[data-tour="practice-input"]',
+    mascot: "point",
+  },
+  {
+    id: "practice-actions",
+    title: "Translate and Reroll",
+    description:
+      "The Translate Terms button flips all of your terms to their translations, and the Reroll button generates a fresh set of random terms to practice with.",
+    target: '[data-tour="practice-actions"]',
+    mascot: "point",
+  },
+  {
+    id: "finish",
+    title: "You're All Set!",
+    description:
+      "Now you're officially ready to start! And if you ever need help again, just hit the ? button, and I'll be right back!",
+    target: null,
+    mascot: "welcome",
   },
 ];
 
@@ -99,11 +136,13 @@ export function Tutorial({
 
   const current = componentSteps[stepIndex] ?? componentSteps[0];
 
-  const [targetRect, setTargetRect] = useState<DOMRect | null>(null);
+  const [measuredRect, setTargetRect] = useState<DOMRect | null>(null);
+
+  // steps without a target never show a highlight, whatever was measured last
+  const targetRect = current.target ? measuredRect : null;
 
   useEffect(() => {
     if (!current.target) {
-      setTargetRect(null);
       return;
     }
 
@@ -233,7 +272,7 @@ export function Tutorial({
               <button
                 className="tutorial-back"
                 onClick={handleBack}
-                disabled={stepIndex === 0}
+                disabled={stepIndex === 0 || current.id === "practice-terms"}
               >
                 Back
               </button>

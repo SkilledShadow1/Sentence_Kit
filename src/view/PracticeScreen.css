@@ -148,11 +148,15 @@
     top: 60%;
 }
 
-.tutorial {
+.practice-footer .tutorial {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    left: auto;
+    top: auto;
     border-radius: 50%;
     font-weight: bold;
     z-index: 100;
-    right: -510px;
 }
 
 p {
@@ -160,6 +164,8 @@ p {
 }
 
 input {
+    border: 2px solid black;
+    border-radius: 4px;
     color: black;
     background-color: white;
     width: 99%;
@@ -167,6 +173,11 @@ input {
     margin-top: 4%;
     padding: .5%;
     font-size: large;
+}
+
+input::placeholder {
+    font-size: 15px;
+    font-family: inherit;
 }
 
 button:hover {

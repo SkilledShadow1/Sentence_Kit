@@ -387,8 +387,7 @@
   align-items: center;
   gap: 6px;
   padding: 5px 9px;
-  background-color: #e5e5e5;
-  border: 1px solid #e5e0e0;
+  background-color: #9dc5f0;
   border-radius: 4px;
   font-size: 13px;
   color: black;
@@ -407,11 +406,12 @@
 /* text input inside tag area */
 .edit-component-tags-input input {
   width: 100%;
-  border: none;
-  outline: none;
-  padding: 5px 2px;
-  font-size: 14px;
-  background: transparent;
+  border: 1px solid #333;
+  border-radius: 3px;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 15px;
+  background-color: white;
   color: black;
   box-sizing: border-box;
 }
@@ -441,7 +441,7 @@
   padding: 0;
   border: none;
   border-radius: 20px;
-  background-color: #94bae3;
+  background-color: #9dc5f0;
   cursor: pointer;
   flex-shrink: 0;
   transition: background-color 0.2s ease;

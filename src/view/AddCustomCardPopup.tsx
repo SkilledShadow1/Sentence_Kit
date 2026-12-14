@@ -1,5 +1,5 @@
 
-import { useState } from "react";
+import { useState, type KeyboardEvent } from "react";
 import "./CustomCardsScreen.css";
 
 export interface NewCustomCardData {
@@ -34,6 +34,37 @@ export default function AddCustomCardPopup({
                 : [...previous, tagName]
         );
     };
+
+    const [tagInput, setTagInput] = useState("");
+
+    const handleAddTag = () => {
+        const newTag = tagInput.trim();
+        if (
+            newTag !== "" &&
+            !selectedTags.some(
+                (tag) => tag.toLowerCase() === newTag.toLowerCase()
+            )
+        ) {
+            // reuse the existing spelling if this tag already exists
+            const existing = tagOptions.find(
+                (tag) => tag.toLowerCase() === newTag.toLowerCase()
+            );
+            setSelectedTags((previous) => [...previous, existing ?? newTag]);
+        }
+        setTagInput("");
+    };
+
+    const handleTagKeyDown = (event: KeyboardEvent<HTMLInputElement>) => {
+        if (event.key === "Enter") {
+            event.preventDefault();
+            handleAddTag();
+        }
+    };
+
+    // existing tags that haven't been picked yet
+    const availableTags = tagOptions.filter(
+        (tag) => !selectedTags.includes(tag)
+    );
 
     const handleDone = () => {
         if (term.trim() === "" || definition.trim() === "") {
@@ -91,28 +122,48 @@ export default function AddCustomCardPopup({
                 </div>
 
                 <div className="add-card-field">
-                    <label>Associated Tags</label>
-                    <div className="add-card-components-list">
-                        {tagOptions.length === 0 ? (
-                            <p className="add-card-no-components">
-                                You haven't created any tags yet.
-                            </p>
-                        ) : (
-                            tagOptions.map((tag) => (
-                                <label
-                                    className={`add-card-tag-chip ${
-                                        selectedTags.includes(tag) ? "selected" : ""
-                                    }`}
-                                    key={tag}
-                                >
-                                    <input
-                                        type="checkbox"
-                                        checked={selectedTags.includes(tag)}
-                                        onChange={() => handleTagToggle(tag)}
-                                    />
-                                    <span>{tag}</span>
-                                </label>
-                            ))
+                    <label htmlFor="card-tags-input">Associated Tags</label>
+
+                    {/* one field: selected tags, typing, and existing tags to click */}
+                    <div className="add-card-tags-input">
+                        {selectedTags.length > 0 && (
+                            <div className="add-card-selected-tags">
+                                {selectedTags.map((tag) => (
+                                    <span className="add-card-selected-tag" key={tag}>
+                                        {tag}
+                                        <button
+                                            type="button"
+                                            onClick={() => handleTagToggle(tag)}
+                                            aria-label={`Remove ${tag} tag`}
+                                        >
+                                            ×
+                                        </button>
+                                    </span>
+                                ))}
+                            </div>
+                        )}
+                        <input
+                            id="card-tags-input"
+                            type="text"
+                            value={tagInput}
+                            onChange={(event) => setTagInput(event.target.value)}
+                            onKeyDown={handleTagKeyDown}
+                            placeholder="Type a tag and press Enter, or click one below"
+                        />
+
+                        {availableTags.length > 0 && (
+                            <div className="add-card-suggested-tags">
+                                {availableTags.map((tag) => (
+                                    <button
+                                        type="button"
+                                        className="add-card-suggested-tag"
+                                        key={tag}
+                                        onClick={() => handleTagToggle(tag)}
+                                    >
+                                        {tag}
+                                    </button>
+                                ))}
+                            </div>
                         )}
                     </div>
                 </div>
