@@ -67,7 +67,7 @@ const handleReroll = () => {
     <div className="practice-screen">
       <header className="practice-header">
         <h1>Practice</h1>
-        <button onClick={onLogout}>Logout ⏻</button>
+        <button onClick={onLogout} disabled={true} style={{ opacity: 0.5, cursor: 'not-allowed' }}>Logout ⏻</button>
       </header>
       <p>Type a sentence including <b>at least</b>...</p>
       <div className="practice-screen-center">

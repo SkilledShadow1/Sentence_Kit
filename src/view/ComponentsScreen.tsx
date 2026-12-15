@@ -110,7 +110,7 @@ export default function ComponentsScreen({
                   </span>
                 )}
               </button>
-              <button onClick={onLogout}>Logout ⏻</button>
+                <button onClick={onLogout} disabled={true} style={{ opacity: 0.5, cursor: 'not-allowed' }}>Logout ⏻</button>
               <input
                 type="file"
                 accept=".apkg,.json"
