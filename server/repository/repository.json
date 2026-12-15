@@ -1,1621 +1,1877 @@
 [
   {
-    "id": "0da88568-61c6-426d-80e9-0aa030d7025c",
-    "term": "RESUME",
+    "id": "5a385dd6-1250-4273-bf58-f5d2abf5379e",
+    "term": "To enter",
+    "definition": "入る部屋に入ります。",
+    "tags": [
+      "verb"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "2195315c-ffc8-4ec8-bcd1-d46468a92e1b",
+    "term": "to memorize by picking something up",
+    "definition": "覚える",
+    "tags": [
+      "verb"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "5bc8166d-b7ce-4b0a-ac12-5ddc0ede1f6e",
+    "term": "casual form of あげる",
+    "definition": "-やる",
+    "tags": [
+      "grammar"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "0f04ae0b-ec3e-42d2-bd6c-cb763a5d9fee",
+    "term": "to get started on",
+    "definition": "手をつける",
+    "tags": [
+      "verb"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "da1211e9-c7bc-47b4-84d7-6245b1e8b525",
+    "term": "likewise",
+    "definition": "こちらこそ",
+    "tags": [
+      "expression"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "7c8bf4cb-f7ad-4e9e-b275-fac488924c62",
+    "term": "cardboard",
+    "definition": "ダンボール",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "0cd4bc4e-50c3-49d7-9b46-cabaf8fd87dc",
+    "term": "telephone pole",
+    "definition": "電柱",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "a6233f2b-491d-41b9-be82-1dcc752966a5",
+    "term": "daughter",
+    "definition": "娘",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "b3ac378e-6a09-474e-b48a-a9e14fa672e4",
+    "term": "something/someone like that",
+    "definition": "それらしい",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "2550d1c2-02d8-4767-ba60-2bd3908b93f4",
+    "term": "Guy, person",
+    "definition": "奴",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "30c8ff9c-7c2c-438a-b6af-a52e78b937de",
+    "term": "Area, vicinity",
+    "definition": "辺",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "237460d8-84d8-472a-b9a3-9d8c14fafeb9",
+    "term": "(spoken) line",
+    "definition": "台詞",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "fae7f191-0fda-4b56-a7a4-20238c64763f",
+    "term": "素直(な) すなお(な)",
+    "definition": "obedient, honest, upfront",
+    "tags": [
+      "adjective"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "fa4e774c-05c3-4dea-b602-0ea76745a275",
+    "term": "気持ち",
+    "definition": "feeling, mood, state of mind",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "34319e31-cab3-406f-a06e-c39e79c3615e",
+    "term": "答える",
+    "definition": "to answer",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "360c66bc-0aba-4ed6-80e9-2405a7827582",
+    "term": "用意",
+    "definition": "preparation, arrangements",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "3531e9e8-e363-4a4c-9f6e-cbd78cae8c08",
+    "term": "真っ暗",
+    "definition": "pitch black",
+    "tags": [
+      "adjective"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "89828cbd-4e67-409c-8348-e4591a70f063",
+    "term": "閉じ込める",
+    "definition": "to lock up, imprison",
+    "tags": [
+      "verb"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "3a385218-49e5-47a4-882c-87f25d2418e9",
+    "term": "うれしい",
+    "definition": "happy from something sudden",
+    "tags": [
+      "adjective"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "375cac66-5912-44f9-8ba4-7455fa1c2c15",
+    "term": "どうやら",
+    "definition": "possibly, apparently, seemingly",
+    "tags": [
+      "adverb"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "813d54eb-ee67-4688-862a-6b9c09e2c2b6",
+    "term": "おだやか (な)",
+    "definition": "calm, quiet, peaceful",
+    "tags": [
+      "adjective"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "606f054d-ad41-43e8-8f36-23e7689a9187",
+    "term": "気持ちいい",
+    "definition": "feeling good",
+    "tags": [
+      "adjective"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "4ae61553-fa29-4c35-bbef-dcec375919cb",
+    "term": "たしかに",
+    "definition": "certainly, that’s true (agreement)",
+    "tags": [
+      "expression"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "5c2dd42c-4cd7-484c-a81a-eb3df852bb82",
+    "term": "このまま",
+    "definition": "at this rate",
+    "tags": [
+      "expression"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "b40ca925-cd1f-4e1c-bd80-f9fc7b3b6498",
+    "term": "持ち物",
+    "definition": "one’s belongings (bag menu)",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "afbb4f8f-63db-4bfc-89cb-fbabf6748bfa",
+    "term": "道具",
+    "definition": "item, tool",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "21f548a7-67a5-4ef2-9926-19a9d48e60e8",
+    "term": "わざ",
+    "definition": "move (an attack, skill)",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "8b87ad23-4ede-40ac-bb59-02fcade0c1ef",
+    "term": "冒険",
+    "definition": "adventure",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "23c2dde2-7aaf-48b1-b560-69795e861718",
+    "term": "再開する",
     "definition": "to resume",
     "tags": [
       "verb"
-    ]
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "dd1d4121-0c33-45a4-b27e-71c8b7eab737",
+    "id": "87673e61-c0af-4198-a6a5-ecd9ec7a4c3b",
     "term": "足元",
     "definition": "underfoot, at one’s feet",
-    "tags": []
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4d256941-9655-4cb9-b635-46626e2d703c",
+    "id": "e7724317-081f-4162-9ce8-687ae367e5f3",
     "term": "状態 じょうたい",
     "definition": "status condition",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ad333030-5156-437e-ad78-4dc7d2843ed2",
+    "id": "f4d7adee-2c1b-446b-b13c-5e0a5a15e153",
     "term": "(が) 倒れる",
     "definition": "to fall, to be defeated",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "33fb490b-3167-44ca-a133-96c4b27684d3",
+    "id": "2746507a-16b6-47b8-a3e9-26e7d87153a0",
     "term": "先に進みますか?",
     "definition": "Do you want to proceed?",
     "tags": [
       "sentence"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8580dde3-4a36-417d-bb7e-c440509885c4",
+    "id": "6ff47f9f-8023-4999-9c35-5673768b637e",
     "term": "歌手",
     "definition": "singer",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9ddc077b-78e3-455e-ba74-986252b2e5f2",
+    "id": "940f3a7a-6caf-4a43-9476-b76766806d67",
     "term": "地割れ　じわれ",
     "definition": "cracks or fissures in the ground",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "57318fcd-fee0-4726-a745-7ca1212218b9",
+    "id": "4d978515-68cc-4c64-95dd-e0015d58eb52",
     "term": "照れる",
     "definition": "to be shy; to be bashful",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a750fcdd-69a5-4855-aac1-af2b5d847fad",
+    "id": "84ca248f-10c3-425b-997a-d0ca5f22958d",
     "term": "キラキラ",
     "definition": "sparkling",
     "tags": [
       "onomatopoeia"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "75c353a1-d6d5-4121-b54a-d66dd742c199",
+    "id": "8f3764f3-8743-4adc-ae63-27781658a9e8",
     "term": "ほんの少し",
     "definition": "just a little",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "92d5122a-2f66-4d0a-a2ac-cbb3566efeb1",
+    "id": "7c385742-9217-4c8f-96ca-2126fbffd9ad",
     "term": "プチふっかつタネ",
     "definition": "small reviver seed",
     "tags": [
       "game",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7b4178a6-f4e0-46ad-86ec-3ce268c8685e",
+    "id": "23f4afd8-9d78-43bb-b2d2-9cce64b186e0",
     "term": "モモンのみ",
     "definition": "pecha berry",
     "tags": [
       "game",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "40a285b2-a26b-456d-be4b-31df510c7e2a",
+    "id": "6b58e727-8de1-42e8-a7e2-7441feb8a199",
     "term": "見直し",
     "definition": "review; reconsideration",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a6306f21-614a-40cc-a490-43b39708b39e",
+    "id": "71e4c52e-ae8c-43a6-ba8e-2039671d0743",
     "term": "ちゃった",
-    "definition": "casual form of てしまった<div>- unintentional action / regret</div><div>- completion of action</div>",
+    "definition": "casual form of てしまった- unintentional action / regret- completion of action",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "42557006-eb76-4ab5-bc9a-3450d08a65e5",
+    "id": "ac0c48c9-0a5f-4e27-96af-777963fcd0c9",
     "term": "喜ぶ　よろこぶ",
     "definition": "to be delighted (reaction to good news or event)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ca03787c-d683-4a9a-a6c8-cdbbccb2f020",
+    "id": "d7c10e3d-0984-4944-88f1-e94064651fc1",
     "term": "急に",
     "definition": "suddenly, swiftly",
     "tags": [
       "adverb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "be3895f2-bf8a-4783-8bff-4004003aec6e",
+    "id": "fba063d3-7a3d-4f23-8cf2-4161ffe14052",
     "term": "起きる",
     "definition": "to occur (for unfortunate events)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "486551e5-12cf-42b0-ae23-08fdf6875172",
+    "id": "42131ab6-4e2a-424b-b1aa-8308346e289d",
     "term": "おならする",
     "definition": "to fart",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2ac06ee9-6f19-41b3-9116-f8a96cab5696",
+    "id": "30c25601-35c0-4f48-88c4-a8ed75677733",
     "term": "お尻",
     "definition": "butt",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "38e06f4a-900f-4e86-bee2-871f42c5b8d0",
+    "id": "4406e5c4-18bf-4dfa-9ce3-1faa5609012c",
     "term": "似合う",
     "definition": "to suit one well",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "396a7ca2-aa96-402a-95a4-7762a6d68067",
+    "id": "55d561bc-1af5-4fd1-ad6b-885482c289b6",
     "term": "身が引きしまる",
     "definition": "to snap to attention",
     "tags": [
       "expression",
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "040b36e9-c585-4f1d-abfd-95ddd10f37a8",
+    "id": "23f91248-de0a-4e31-b58d-6d0bb818c1fa",
     "term": "生活",
     "definition": "livelihood, (one’s) living",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bb03945f-26a8-455e-bb62-d9ada7a58d30",
+    "id": "2a5dae3c-67a9-4a94-b0c0-501446c434ae",
     "term": "しまった",
     "definition": "darn it",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bf2146fa-cccd-48b3-9547-d2b5fc98cc3c",
+    "id": "cf65e8b6-08e3-43b3-8988-d67170b065d0",
     "term": "わくわく",
     "definition": "being excited, thrilled",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6a1fa369-86d1-4bab-9832-f9a07e73d53d",
+    "id": "8ab24ffb-3f6f-4297-917c-9c1e138231ba",
     "term": "明け方",
     "definition": "dawn",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "46b114a0-ba46-4165-b94e-478991e98115",
+    "id": "73f464c3-d8a7-48bb-95b8-dc35a06ce297",
     "term": "つい",
     "definition": "unintentionally, subconsciously",
     "tags": [
       "adverb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "053ee844-ebc6-4b75-b96a-54b55c935bfd",
+    "id": "841dd200-0a25-42eb-a842-9720b42781bb",
     "term": "開始",
     "definition": "start, commencement",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6b38e33e-08cf-42da-88c4-760b7e02ee0d",
+    "id": "56513f09-4ba6-471f-b0d8-93b5c8b8d0f9",
     "term": "と言っても",
     "definition": "although, one might say (x)",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "30c0aed7-cdaa-411a-969e-f119e1dbd84f",
+    "id": "3a2588b2-3d54-4c52-9c65-84d25c3f0fbd",
     "term": "必ず",
     "definition": "without exception, always",
     "tags": [
       "adverb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b00c2a07-0b98-4ff3-951c-513003da6d1b",
+    "id": "d45f486e-4227-4447-a89c-24c70fbeeb04",
     "term": "証",
     "definition": "proof, testament (to something)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1a1c99b0-f153-49e0-9a1e-7685fdc27f1f",
+    "id": "f1ed1901-1596-458f-9865-b4348c65f126",
     "term": "役立つ　やすだつ",
     "definition": "to be useful (verb)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "559494c2-78e2-4660-9ee7-2fa67b7aa833",
+    "id": "17821335-93a2-4ce2-8a07-333837b0a92a",
     "term": "(~た) ばかり",
     "definition": "just (verbed)",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e18822d3-9dfb-4a24-9e58-875510ce54ac",
+    "id": "b06c1c5b-1d6f-49b9-8c8e-509cbe88ac47",
     "term": "おや (exclamation)",
     "definition": "oh my!",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "abac16c2-3028-4ac0-823b-524217553a9b",
+    "id": "28e91075-1a65-4075-9822-7214c8c3cc27",
     "term": "軌跡　きせき",
     "definition": "trail (of a person or thing)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "774f3ce8-44f0-41f8-84f1-bda47285be30",
+    "id": "c80fd954-ed42-4195-b177-20ca2893c4be",
     "term": "黎明　れいめい",
     "definition": "daybreak; beginning of a new era",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "eaf7cbe7-ea6f-41ff-965f-5dcf7895ad0b",
+    "id": "5655c658-b086-4f65-bbba-5380b4a779c5",
     "term": "奇跡　きせき",
     "definition": "miracle",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7e74c096-b32d-4b0d-883f-911461cfaaaa",
+    "id": "304f2b8a-c2ec-4a47-8c30-973c8476fed0",
     "term": "お兄さん",
     "definition": "big brother (more formal)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ba953462-361b-454b-a86c-c76da6237e18",
+    "id": "f59de0e0-dd59-4aca-bc57-7e411adb85c8",
     "term": "兄",
     "definition": "big brother (casual)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "80e795c7-7645-4379-8332-179a2d706eaf",
+    "id": "0b0ab6b9-6814-4517-b526-fcdee312822b",
     "term": "蚊",
     "definition": "mosquito",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "28bc64e0-4a46-4bfa-adf6-628d39a4e035",
+    "id": "fb9c4619-911a-4337-a0ea-919067ffb627",
     "term": "頭が痛い",
     "definition": "my head hurts / I have a headache",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "78dd99f1-15a5-4049-b5cf-94aebfaa53ad",
+    "id": "e5e1cf7f-c989-418f-83c7-3d118e91812b",
     "term": "ばっちり",
     "definition": "spot on, perfectly",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4013aa33-25b6-4292-9c11-e948fe3e1623",
+    "id": "5e50d6be-b11b-4bbd-9052-43f9770986a8",
     "term": "それとも",
     "definition": "or maybe (xyz)",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e93e8710-d2f0-4583-97b8-dd3dd48dc38b",
+    "id": "effba715-cd4c-48e7-8734-cd46a68db4c9",
     "term": "授業料",
     "definition": "tuition",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "37a0e8da-934f-4dcd-bc27-8591b0b8ebec",
+    "id": "a147afd0-9121-4a61-97b9-034ebc9d00ac",
     "term": "道をまっすぐいって",
     "definition": "Go straight down (this) road",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d7d3ebf8-c880-442f-ae8e-c2fb26b7730b",
+    "id": "4305078e-aa4d-4b83-8927-aaeb3858397e",
     "term": "会議",
-    "definition": "formal meeting; conference&nbsp;",
+    "definition": "formal meeting; conference",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1235a683-e831-4624-adba-d43dd5d9f7db",
+    "id": "007c3cf9-187f-44b2-9e22-553d2f3d224a",
     "term": "社会",
     "definition": "society",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "fbdb6ef6-608e-4016-8220-845a95ab2d19",
+    "id": "8e3ceff4-93b1-4e29-b102-fb124eedf7a7",
     "term": "動詞",
     "definition": "verb",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "53145874-8e86-4bb8-a776-0b6b5c80e646",
+    "id": "f0049e3c-7c81-4d42-ac3a-6c332ff3d5e4",
     "term": "行動",
     "definition": "action",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6d6672ce-6426-4775-9ab1-ab2284b2ed72",
+    "id": "f33408ea-9a2f-4bf3-a6c4-b78c3fdea63b",
     "term": "(N の) / (V) たびに",
     "definition": "every time (x),",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b0e0c780-dfdd-4110-a527-7f068d25e1fb",
+    "id": "6d9d05af-ae32-46c5-a121-2629b0b3d7f7",
     "term": "減る",
     "definition": "to decrease",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "864fc548-1044-4d3d-a266-4e323169c6cf",
+    "id": "a1231e4e-3ec7-4cbe-a8f3-1be0599dbd48",
     "term": "回復する",
     "definition": "to restore, recover",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0fcd416c-cf5b-41f4-b309-a294778f19c7",
+    "id": "7a09c55e-7916-42f3-91db-6c25f15502ad",
     "term": "満腹　まんぷく",
-    "definition": "VERY DELIGHTFULLY full (after eating)&nbsp;",
+    "definition": "VERY DELIGHTFULLY full (after eating)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "72402d2f-7cec-47cb-9651-0f01bf444eac",
+    "id": "e2825806-f4b0-4799-b086-ec7e71553c24",
     "term": "ちょい",
     "definition": "a bit / briefly (contracted ちょうと)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2ba5751b-0271-48a1-8df3-0bad47d45b70",
+    "id": "b62d7f6f-db94-48ae-a4d2-0fec01103c18",
     "term": "(V) ても",
     "definition": "even if (V),",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8593bd80-e864-4d8e-9168-256023d57eba",
+    "id": "e8cbc980-e365-440e-b19f-2c44a389cc3d",
     "term": "最大値",
     "definition": "maximum value",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1a0404b0-a93c-4771-88ae-044268dd3cab",
+    "id": "c365f138-016c-4c73-b6c8-267d4c59c8e4",
     "term": "増える　ふえる",
     "definition": "to increase",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "56918d3c-7a44-425d-918d-0f8c2725826f",
+    "id": "986bf2ff-a14d-4355-a670-ce33c3013d88",
     "term": "交代する",
-    "definition": "to substitute; to swap out&nbsp;",
+    "definition": "to substitute; to swap out",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e5e38158-caec-43dc-81c9-305a88b83e39",
+    "id": "418988b5-e57b-4648-ab6a-4c69f5a6e0a1",
     "term": "普通　ふつう",
     "definition": "normal",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "39dc05eb-3881-42fd-b176-f19e93cda0c1",
+    "id": "984e6c54-a4d1-4c08-a778-fe4be79ad1b8",
     "term": "基本　きほん",
     "definition": "basics, fundamentals",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d0d55345-f0fe-46a4-8531-73eb034f22c9",
+    "id": "21809be2-f1c5-4a78-85db-1f86db4f7af5",
     "term": "ふりむく",
     "definition": "to turn around (to)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6cd0724b-c75c-4d3f-a661-a9d07a883184",
+    "id": "ca8353e9-ccde-4cc1-b635-8f302f9929cf",
     "term": "都合が悪い",
     "definition": "to be inconvenient",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5a05fdcc-a581-48d5-9154-781100f34b98",
+    "id": "6655a8e9-621b-44b9-b7cb-bc7991ab1c7a",
     "term": "都合がいい",
     "definition": "to be convenient (date, time, etc)",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6f453fca-db71-4215-afa8-64646aa9e9a0",
+    "id": "e65eb290-0b21-4b11-bd5d-237b51dd2938",
     "term": "雪がつもり",
     "definition": "snow piles up",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2dd48c19-d683-4bd5-a024-5f8f4d394675",
+    "id": "fa660bb1-bfbb-47e4-a7ba-f84f7d3c9790",
     "term": "安全",
     "definition": "safety (physically)",
     "tags": [
       "adjective",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "dc7c9e61-848b-47b4-8be0-0b7af08d93cb",
+    "id": "5be20569-bcc0-4fcc-96c0-64b97a8039dc",
     "term": "不便",
     "definition": "inconvenient",
     "tags": [
       "adjective",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "49cb9446-44c0-47d4-a1ba-4d09fa97feb0",
+    "id": "34b0efe9-41d7-498f-b75c-064b6e2f7f5c",
     "term": "歯医者",
     "definition": "dentist",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4576d62b-f52a-4a79-ad3f-3d77b755ed0c",
+    "id": "c018d0ac-4e77-4635-b285-51c302764d98",
     "term": "通う",
     "definition": "to attend (school, work, etc); to commute",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "700feb6d-a551-4edd-b58c-706ee883f54d",
+    "id": "a0dbc429-d90a-4c38-8972-0ab00d8a91ff",
     "term": "間に合う",
     "definition": "to make it in time (for に)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6712ef3e-7094-4af9-9599-30c6ae9b75df",
+    "id": "428da5c5-b1db-4af7-890c-afdc4604a373",
     "term": "守る",
     "definition": "to protect",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "459b78d2-c88f-4d3e-ad1a-c4cbf4b97d38",
+    "id": "9a8a95fc-af37-4c13-bab5-281524826d21",
     "term": "ルールを守る",
     "definition": "to stick to rules",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "556cd89a-99ba-44a5-84a0-9862ff318ff4",
+    "id": "011b56e5-8209-4365-91c2-f3083ddaf898",
     "term": "時間を守る",
     "definition": "to be punctual",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d723634d-71b8-4ed8-a765-f1efd58ecf04",
+    "id": "b999e5ce-2eb6-4044-9611-dc944a9de13c",
     "term": "地球",
     "definition": "(planet) earth",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "48635c93-7c31-42fe-b62d-403fd4091f76",
+    "id": "3016feec-c254-4996-9ffd-03a419baf029",
     "term": "先輩　せんぱい",
     "definition": "upperclassman, senior member",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6bd5a088-51b7-4b49-91b2-fc67ef4bc343",
+    "id": "2fbae148-aaf8-4f03-9890-ee14ece66ec1",
     "term": "後輩　こうはい",
     "definition": "junior member",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e34faf90-8fe4-4f0f-9937-21bd2c1c8959",
+    "id": "7fb122c7-8589-4195-9280-8e45a33b4a9c",
     "term": "文句を言う",
     "definition": "to complain",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2f537d52-1413-4e76-8846-0ea3be126156",
+    "id": "7230d4f8-f04b-437d-a7b6-edf056113df8",
     "term": "応援する　おうえんする",
     "definition": "to root for",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7dea513f-e298-4534-8b8b-974c89a144f4",
+    "id": "e4e08a50-7dbc-4895-9b2d-9673ac32b17b",
     "term": "空いている",
     "definition": "to not be crowded",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "827dac3b-4032-4a89-b6a8-5907c16dfb69",
+    "id": "3c291e17-39cb-436e-bd32-e6a11aff7da4",
     "term": "不安",
     "definition": "anxiety",
     "tags": [
       "adjective",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d28c693e-3546-4f0e-b717-e68ca0d523b5",
+    "id": "fb465c08-3b29-4df6-b136-41e7995af400",
     "term": "悩みがある　なやみがある",
     "definition": "to have worries",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a60e00bd-cd68-4e62-b578-c3e1016e5e86",
+    "id": "9d8f3359-dacb-41eb-bd87-5dd00f0c163d",
     "term": "考え",
     "definition": "idea; thought",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4654a55e-c934-448d-a5c8-e784e32a8029",
+    "id": "23fa297a-e2d6-42cc-82d4-075c4710b248",
     "term": "入院する",
     "definition": "to get hospitalized",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ea4f28c7-c61b-4155-aef6-48f89bdd2c92",
+    "id": "cc359c6d-ec7a-428d-80a0-e8b7efe8dd5c",
     "term": "交通",
     "definition": "traffic",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f66099da-08f2-4c90-934f-2064a0ed4793",
+    "id": "ee753bce-d058-49fa-af0f-1acd3991d2b2",
     "term": "通学する",
     "definition": "to commute to school",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "21d63f2a-4df1-4a9d-b88e-c4be5902829e",
+    "id": "83ba080f-d0e0-4b15-b6d4-1bada92bc0ab",
     "term": "通勤する",
     "definition": "to commute to work",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "990b535a-8490-45aa-8885-0f1f756ee814",
+    "id": "236769bd-49ca-400e-8a21-d0c13607c284",
     "term": "留守番電話",
     "definition": "voicemail",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0704d14d-5821-4769-9825-d049d00f7251",
+    "id": "917abf6b-da69-4569-b7d0-e4260e65a40b",
     "term": "体重",
     "definition": "body weight",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "98d54bd8-4b12-4311-86b6-dbef62b2c9ff",
+    "id": "c1be921c-7205-4cfe-864d-7ddd9e68b9d6",
     "term": "重い",
     "definition": "heavy (weight)",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ac0bfe3f-1e05-478e-82a8-eb9823333390",
+    "id": "1d343678-dca9-48e3-9ef9-82ee0e0424de",
     "term": "重ねる",
     "definition": "to pile up; to layer",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7da0f727-06ea-490e-ac3a-045a0f862cd0",
+    "id": "7ade31d3-d2ec-4210-881b-29165c21b6cb",
     "term": "便",
     "definition": "flight (airplane)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d88ebdd9-306b-4c69-8502-77ce87a3d855",
+    "id": "b515007b-bb8f-4657-a37e-2eed5d9e256d",
     "term": "左利き",
     "definition": "left-handed",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ecf92d3e-84c0-4a93-8794-5a94b8828911",
+    "id": "1c3d37f6-1925-4616-8ee1-24c7c28327c2",
     "term": "右利き",
     "definition": "right-handed",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0277af7b-5f0d-4671-9f70-dbb9e689b7a8",
+    "id": "fa75e0d3-cf77-4d80-837d-b5e5b54d411f",
     "term": "不可能",
     "definition": "impossible (objectively)",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "67552a7d-3190-45c1-abf3-c0a850d48438",
+    "id": "fd7c032e-4465-4510-a7e5-646ddccd3aaa",
     "term": "不幸",
     "definition": "unhappy",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "447e16eb-2597-4eb2-b425-c79e1db77a88",
+    "id": "54fd33ea-5515-4023-8cf1-6304dd0b9aa8",
     "term": "弱者",
     "definition": "the vulnerable; the weak",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3753afe9-d75b-4be4-8066-203ab0a93f44",
+    "id": "2974888e-e0d5-46dd-b985-0ec334a4bd75",
     "term": "弱点",
     "definition": "weak point",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5d415380-7573-4679-a48a-d62dc060acae",
+    "id": "bdfd6bdb-82c3-4dad-954c-645445fba8ad",
     "term": "活用する",
-    "definition": "to make good use (of); to conjugate&nbsp;",
+    "definition": "to make good use (of); to conjugate",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5fb62b97-937f-4faf-8669-7bb8574e9cc6",
+    "id": "ccaf81e7-f4ec-4140-bcf8-aeb34f3040be",
     "term": "使用する",
     "definition": "to use or employ something (for its intended purpose)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3e1f3e5b-bcab-4ed0-b531-d13cda0141cd",
+    "id": "d74cba2c-99a0-451a-850d-8d6aed0538be",
     "term": "生活用品",
     "definition": "daily necessities",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8b0d357a-a925-4ea2-8dfb-2f3148e27df6",
+    "id": "570de329-32d8-44c8-bde6-044ffeef9eee",
     "term": "地図",
     "definition": "map",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "45b06371-62e3-4917-b6d3-4e3549a38194",
+    "id": "5a188e31-482b-47e0-b059-402a3628aa09",
     "term": "地理",
     "definition": "geography",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "cdcfc9d3-af83-4ead-b8f0-ff1ec7fd4f38",
+    "id": "7780f9e3-562f-4a67-9fbf-afeb382e7f37",
     "term": "気球",
     "definition": "hot-air balloon",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "cae56fe6-b877-4c5c-92f4-0d1e69a7cab1",
+    "id": "0c65f4dc-0fef-49a0-9b5f-cfb464155e62",
     "term": "分野",
     "definition": "field; area (of research)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d4a4202f-1eed-4a57-b134-e8349d97b9eb",
+    "id": "7cadc2d4-53d9-442b-877c-33a337109ce7",
     "term": "長野県",
-    "definition": "Nagano-ken&nbsp;",
+    "definition": "Nagano-ken",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "19be0220-ad48-42cd-9743-3f473d6e2081",
+    "id": "0a64e20f-4ecf-4741-a359-5684a3e27dd1",
     "term": "空港",
     "definition": "airport",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7746cd47-a155-4827-9bfe-1ee11caa0b89",
+    "id": "6f342f04-8af0-45fc-834e-fc0bb93238f6",
     "term": "空気",
     "definition": "air",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8080c8ed-731e-43fd-8d37-3ef172dc87c4",
+    "id": "ff26f852-424d-445b-a757-3fe351ccfd60",
     "term": "空気を読む",
     "definition": "to ‘read the air’ (to gauge the situation)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9a2e7a06-df98-40c7-9036-d6b0924ce520",
+    "id": "7a5acd74-0410-4546-9594-5b7c94e720d7",
     "term": "港",
     "definition": "harbor; port",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0b5e3394-331c-4337-92da-b39a54e632eb",
+    "id": "71ab7c7f-0f2f-4e4c-9350-f3167c4cdaf9",
     "term": "合意する",
-    "definition": "to come to consensus&nbsp;",
+    "definition": "to come to consensus",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "c6a7b158-81b5-4df4-9fcf-aa5df51e4263",
+    "id": "f3492828-56f6-4355-8d5e-0fc60241873f",
     "term": "こう言う",
     "definition": "this sort of…",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bcb68416-73c6-460f-afca-8ffd8e5386cd",
+    "id": "99d4be96-a03e-47ca-b2ef-bbe6e4e1b469",
     "term": "どう言う意味",
     "definition": "what do you mean?",
     "tags": [
       "phrase"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a0b4aac9-ae5a-470c-91f5-e487a88af3b8",
+    "id": "b281ff40-08eb-4cb9-8adf-7c5045fc5e1e",
     "term": "N を通して",
     "definition": "via / by means of N",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "113c6e2d-2e1c-4a59-aa1f-f21a47d05f52",
+    "id": "9b45439c-1215-4a22-8edc-904995596efb",
     "term": "団体",
     "definition": "organization; group",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0f3b19f8-ad1d-4cd0-9142-786dcd31b77b",
+    "id": "682195d7-e336-4eff-8fea-1d15efa58145",
     "term": "同意する",
     "definition": "to approve (on a form, etc)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a96e3be1-d6a9-4773-b3a9-5348dea08270",
+    "id": "92805863-a1fc-4745-96a9-c87af20045a7",
     "term": "~以上",
     "definition": "…and above",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5314bf44-4421-48ab-b968-894c5653ba26",
+    "id": "d5ff7e9d-fc90-43f8-baa2-4365265f9f3b",
     "term": "~となると, / ~となれば、",
     "definition": "when it comes to (X),",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b76208e1-ca9c-4f81-a9d6-b030a2d4759a",
+    "id": "53dd0022-1e7a-4039-8f2c-e1ecba4f91fe",
     "term": "(N) に関して、",
     "definition": "regarding (N),",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "39070de5-b7ac-422e-aafe-efd2145d5f32",
+    "id": "509192f4-f3f8-42c7-98bc-b9288422ef1a",
     "term": "照らす",
     "definition": "to illuminate",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bfa4fc22-5f2a-4027-907a-a50c248e799a",
+    "id": "01b76dc6-cf51-496d-a922-d9d0f25e0abb",
     "term": "天照",
-    "definition": "The sun goddess in shintoism&nbsp;",
+    "definition": "The sun goddess in shintoism",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e135ba5c-5a6e-49ba-99c0-e815b8bec3cc",
+    "id": "384278b1-71ea-4a02-b5de-9526359cc968",
     "term": "照る",
     "definition": "to shine",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bdc04052-a920-4593-a9b1-b3d805386801",
+    "id": "ba19c00d-d663-4038-ba88-9ca391ef168c",
     "term": "別に",
     "definition": "not particularly",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7bf00591-fa0d-4410-ac73-7c7ddcfd1f77",
+    "id": "e656bf68-a3e5-47d0-b301-756b8a9c5cc3",
     "term": "主に",
     "definition": "mainly",
     "tags": [
       "adverb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4f02f31e-ea36-46cb-8597-339d64d74907",
+    "id": "af9a5c53-4132-4dc6-bd84-a57a4d88bffe",
     "term": "おじゃましました",
     "definition": "saying when leaving someone’s home",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ad8867ea-c5d2-4c60-9f1c-de5ef50a3734",
+    "id": "a7ec686e-9159-4004-b83f-71aa0e12dd43",
     "term": "そろそろ　しつれいします",
     "definition": "saying to signal you will soon be leaving someone’s home",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b7fe0090-881f-408f-8984-353730c61a89",
+    "id": "8c11dfb4-3bec-4790-8e2e-20bc966ad2bb",
     "term": "紅茶",
     "definition": "black tea",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "c15e921a-af5d-4be3-8a1d-a41ee1a47153",
+    "id": "ee1f3256-1a7b-484c-b0c6-1715dbb23045",
     "term": "(家に) あがる",
     "definition": "to go inside someone’s home",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2ad7c384-d56a-498f-a33b-6b6929e192bc",
+    "id": "5511f667-c890-472e-aa93-21771ea03e17",
     "term": "いらっしゃい(ませ)",
     "definition": "welcome in",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "c38eb4d9-ea8a-4093-bf2f-48e2e4dba2ed",
+    "id": "8daa8c38-c5f9-4fae-a75e-03cfed58b1a9",
     "term": "おじゃまします",
     "definition": "saying when entering someone’s home",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bd17c1e4-167e-47e6-bcc7-df45a263abc3",
+    "id": "15edd50c-1fad-4076-8acf-721a64112682",
     "term": "(に) チャレンジする",
     "definition": "to take on a challenge; to try",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "13f7086f-7cfd-4c5d-b73f-25af3bea9bca",
+    "id": "ffc903f0-adea-4394-8f39-b5236a1b9238",
     "term": "いただく",
     "definition": "courteous expression for 食べる／飲む",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0899d8af-7068-4eb3-b93e-6955c58b9061",
-    "term": "おっしゃる　<div>おっしゃいます</div>",
+    "id": "ad69f5a9-b6ea-438b-97c8-87ab99e3ee8b",
+    "term": "おっしゃる　おっしゃいます",
     "definition": "honorific expression for いう",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f80dfa99-0ea7-457f-86a1-399745aae57f",
+    "id": "565a13e3-c68d-43f4-99a7-1db4a4f154f3",
     "term": "数える　かぞえる",
     "definition": "to count",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "810e8a1f-dc54-4e71-8350-a9a7396de5dd",
+    "id": "d74e5824-fed2-4ec1-94b2-15f96e54e686",
     "term": "(に) かける",
     "definition": "to sit down (not on floor)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "60daa43c-da33-4e8f-bc4d-b35b6efd7875",
+    "id": "5a1b2aa9-687f-4d43-96c2-ec188e6e0e73",
     "term": "(が) 起こる",
     "definition": "to happen; (something) happens",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "aa31854f-5850-460e-b71a-bba3cb9bcff3",
+    "id": "52e16d7a-114f-4df0-81f7-cb0134867a76",
     "term": "ゆれる",
     "definition": "to shake; to sway",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7de70717-19fe-4960-ae98-b1ef8d543080",
+    "id": "873beb1d-0e90-4a84-a64a-6b67ed23fdc5",
     "term": "吐く",
     "definition": "to vomit",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "70e0d023-abd2-4fa4-9db5-fa3bdb4f9c4a",
+    "id": "6fe64ea7-287c-43ba-8db1-37495f840e69",
     "term": "うける",
     "definition": "to undergo a medical procedure",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "91b23b5e-4428-446a-81e9-ec498637a1f4",
+    "id": "8fe2b69a-5029-4580-983c-5789ab074201",
     "term": "貸す",
     "definition": "to lend",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "de71eada-9423-4a45-9b04-079f9357bf60",
+    "id": "6248b375-1156-4d51-9fcf-b930cb5383f4",
     "term": "借りる",
     "definition": "to borrow",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "23687536-c7ad-4d02-aa2f-342c5c2bf14a",
+    "id": "0a67f69f-3669-48fa-8cfa-81faaeb80433",
     "term": "落とす",
     "definition": "to drop (something)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5d6e9b3e-413c-4576-9e31-d818c3cf8324",
+    "id": "189ec333-74bf-4965-8828-75b5d9839df2",
     "term": "落ちる",
     "definition": "(something) drops / falls",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3a8a4a0d-c39f-4e41-83ca-120239ee9e98",
+    "id": "04e9d703-f6ac-441d-b90e-2c17605782d0",
     "term": "間違える",
     "definition": "to make a mistake",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "82714f13-6961-4284-a901-8017de75b0f2",
+    "id": "3e12835d-1622-4c73-b4aa-e5d8809ccd79",
     "term": "違う",
     "definition": "to be different",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "120e2d24-7e18-4bda-b069-5e5b28936338",
+    "id": "9015c539-b578-45d9-a3f9-741e8244004d",
     "term": "風",
     "definition": "wind",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "adbbb67f-0e7c-47fd-b0de-e99ed77f2f09",
+    "id": "efe84942-d8cf-44d4-8f6f-f7d5b86cc54f",
     "term": "ちょれい",
     "definition": "morning gathering (at work)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ba541871-8fcb-4110-a9f7-903bb1158b31",
+    "id": "cfa13722-f67b-4053-a6a0-643e4b8f9c93",
     "term": "グラフ",
     "definition": "graph",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ea0bad31-5bf5-44e6-b827-ec6446a1906e",
+    "id": "44512b14-2987-4a91-91e4-b6b136203bfc",
     "term": "進捗",
     "definition": "progress",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4459cc11-8689-405c-915a-ddaa0db94b85",
+    "id": "ea4d22a3-dfbd-441c-9dea-a1c416300b55",
     "term": "助かりました",
     "definition": "It was helpful",
     "tags": [
       "phrase"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f4b9203a-6833-443d-a5c3-c31b63be2e76",
+    "id": "90b69b6b-7bce-40e0-a333-f030844949d4",
     "term": "ちょい飲み",
     "definition": "A few quick drinks",
     "tags": [
       "phrase"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "87f7c29a-e9bc-4bf8-8df2-8f72120ad577",
+    "id": "10602364-3a81-4f55-a34e-c1a46429d80a",
     "term": "(に) 反対する　はんたいする",
     "definition": "to be against; to disagree",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bd421626-1af6-4dcd-89f4-2df3fa861374",
+    "id": "ae43ba65-057c-4b94-9634-ed25e4aa9993",
     "term": "(に) 賛成する　さんせいする",
     "definition": "to agree with",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1fd895f6-edb3-48a6-9ec7-235716e25ea0",
+    "id": "f455eabb-37ce-4570-bf25-3a54cb06fbf8",
     "term": "(に) 自信を持つ",
     "definition": "to have confidence (in)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2c82d528-1200-4dce-9aae-80c03807b250",
+    "id": "34f5fc34-59f5-4485-b1f9-911dacc902b9",
     "term": "自信",
     "definition": "confidence",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e180fb1d-5efc-4971-aec9-82113013489c",
+    "id": "43194856-144e-4465-99e1-7b7bd7dacc5f",
     "term": "かぎを開ける",
     "definition": "to unlock",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "238299ed-28ca-4438-aa2f-c972ed716c07",
+    "id": "b830a114-92a6-4d5c-9ee9-e1fb3f46811e",
     "term": "感じる",
     "definition": "to feel; to sense",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d181fa29-b1a6-4128-9bfa-e539e7000901",
+    "id": "dc355a8a-0c2b-45f8-b60a-02a40e73db3e",
     "term": "殺す　ころす",
     "definition": "to kill",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "72bc2fe5-9d2c-4c00-9056-055f58b92fef",
+    "id": "4b29417e-aa9c-4e63-8370-f46aabd45df0",
     "term": "続く",
     "definition": "(something) continues",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8619e37e-57c4-4ff7-bc53-118a6fc63e05",
+    "id": "3ba1eb8a-27cd-49ff-8672-839c52dc246c",
     "term": "回る",
     "definition": "to rotate",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "93c96170-4ff1-42ff-ab54-0d2eecd35c10",
+    "id": "82b36f75-5116-47ee-96e3-a78bdbeb96d2",
     "term": "徹夜する　てつやする",
     "definition": "to stay up all night",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1049023e-3136-4f71-8eee-f7c85658a558",
+    "id": "22d861c4-c084-41ab-bcac-923d874e9ab2",
     "term": "おしゃれ",
     "definition": "stylish; fashionable",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "714957b6-20a2-4520-91e7-a3f478cd258e",
+    "id": "448a8ee1-0328-4006-ae86-6db700fb0f3a",
     "term": "宇宙人",
     "definition": "alien",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a77466f5-89d2-4257-859a-03e3d3028c36",
+    "id": "33132a75-fb92-4e1b-8122-98b6d5c22496",
     "term": "大人",
     "definition": "adult",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ecdb13a3-14ad-462a-a43a-746c0f3146e1",
+    "id": "8d3cbf32-0bab-4a4e-8123-272345ad7e69",
     "term": "歌詞",
     "definition": "lyrics",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e2f24126-e244-4d7e-8bcd-34e83d36da0c",
+    "id": "177bce93-63fd-410f-950c-2ccad5db8be6",
     "term": "内容　ないよう",
     "definition": "content(s)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "afa800ac-4ace-4eef-b97a-683b81f6f1f2",
+    "id": "46feb067-1ec5-4610-b960-e4ade3693769",
     "term": "葉っぱ",
     "definition": "leaf",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "42317ec1-4a26-4819-ba1a-c5e54cad948d",
+    "id": "1bd50899-4d8b-4694-a7a0-e5f1770b36b5",
     "term": "番組",
     "definition": "program (TV, radio, etc)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6c3dfa3b-a0bc-46c9-a2d0-54cd56902923",
+    "id": "e921eb71-e2fa-41c5-80dd-13ac2e14cd81",
     "term": "やさしく",
     "definition": "gently",
     "tags": [
       "adverb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1ba632fd-935b-46c7-99fc-529ed91a71d7",
+    "id": "1284ee06-93e0-4bf7-8174-8c6f9512bf8b",
     "term": "~末　まつ",
     "definition": "end of…",
     "tags": [
       "suffix"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8a36f9ea-d570-47b7-8b39-6959951b5b4b",
+    "id": "86aaada8-777f-4226-871e-4c22a7d7f7b3",
     "term": "果物",
     "definition": "fruit",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f5680309-cafc-4232-bc57-450dd0e330e2",
+    "id": "9c4c070a-91c1-46c7-8bd1-0f847766ffb4",
     "term": "全部",
     "definition": "all",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d7372cfc-dc7f-452e-b8d8-b9c68e0451d7",
+    "id": "d10de9e2-f5e3-461e-aa4e-1f95a85fbd38",
     "term": "全部で",
     "definition": "in total",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ac8b6ec3-8be7-48d7-aa97-f814dfda384d",
+    "id": "5491e8fd-e14f-4c87-b061-19dce425d1a7",
     "term": "銀行",
     "definition": "bank",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "80160a0d-d73f-4500-a41c-b8df853976ed",
+    "id": "46b099f5-2b47-4680-a128-10de603505f7",
     "term": "銀",
     "definition": "silver",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3734fcf8-c5f1-4b24-bff2-d3e421d3294f",
+    "id": "60302f6d-e3a6-4274-9f32-52446f9e6455",
     "term": "紙",
     "definition": "paper",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "cff4c6c6-c93b-4004-86b0-5d2750dcf6b8",
+    "id": "d7add8ea-686d-45db-a1e9-b8cca7c9f357",
     "term": "明らか",
     "definition": "evident",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f037aa84-80f8-4939-a579-0dfe9cd4d3ed",
+    "id": "b06e6092-dd6b-4c7f-9823-8f341c13e2e3",
     "term": "明らかに",
     "definition": "evidently",
     "tags": [
       "adverb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "055c1a5e-1acb-4b0f-9866-9d9ccc5ed9e7",
+    "id": "34a35ffb-c58d-4dca-b944-ae0cbd1baa3a",
     "term": "注目される",
     "definition": "to receive attention",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6fa3d652-828c-416f-a36d-83bd558b97ac",
-    "term": "失礼(な)&nbsp;",
+    "id": "44011299-9ec0-421b-95fa-aa2de20d0eac",
+    "term": "失礼(な)",
     "definition": "rude(ness)",
     "tags": [
       "adjective",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "90a1d88b-693e-4eb7-99b4-d03485d4bc31",
+    "id": "b01dcb06-a8fb-4133-abac-9e64dcbac0ef",
     "term": "無事",
     "definition": "(used to express relief at) safety, security",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e043b68f-79e4-47d3-8b96-956361a7fa88",
+    "id": "e726fbcc-7700-48f8-93ba-c86dfb214dc3",
     "term": "福井県",
     "definition": "Fukui Prefecture",
     "tags": [
       "noun",
       "prefecture"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e1c4051f-84c1-45b5-a081-470cccd8969a",
+    "id": "dac24380-bec3-43ba-8fe8-c9f7661bc9ab",
     "term": "福井市",
     "definition": "Fukui City",
     "tags": [
@@ -1623,10 +1879,10 @@
       "geography",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "961cd4b8-afdd-4077-84d9-44de5019a0e7",
+    "id": "9be127d0-6ebe-4463-9dd3-e5d9b41fcbee",
     "term": "福岡市",
     "definition": "Fukuoka City",
     "tags": [
@@ -1634,10 +1890,10 @@
       "geography",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "40465e2c-30ef-4106-8e0a-824adad45050",
+    "id": "6a331928-49e9-49b5-9b97-65f2b46ee38c",
     "term": "福岡県",
     "definition": "Fukuoka Prefecture",
     "tags": [
@@ -1645,3413 +1901,3252 @@
       "noun",
       "prefecture"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "63cc9591-c634-4700-9981-c853d5280b7e",
+    "id": "866f0db8-5816-4f2a-a030-5879b8ed6950",
     "term": "九州",
     "definition": "Kyushu",
     "tags": [
       "geography",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "833e7532-46a9-4516-8656-3aabdd44c654",
+    "id": "e213df19-b311-4fe3-b362-9646af38a1ae",
     "term": "本州",
     "definition": "Honshu",
     "tags": [
       "geography",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7e8ac6da-1b06-47a7-972e-598bd113e0bd",
+    "id": "df9bd62f-38dd-41b1-bc6c-a947520661b6",
     "term": "乗車する",
     "definition": "to board (a bus etc)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "489e4d73-de17-4e2c-bb4b-31476b56291f",
+    "id": "ab0a5764-71de-43cb-acdd-a75bebe12709",
     "term": "無料",
     "definition": "free of charge",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "33e222e6-3340-4898-8133-6fa638dbaa38",
+    "id": "bab9435d-fda4-47eb-8cf5-27fe333740f2",
     "term": "無料体験",
     "definition": "free trial",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0605be27-78d6-414e-8db0-b4ce13ca2c6d",
+    "id": "87b792ce-7805-4461-868a-b3cdc43e60eb",
     "term": "体験",
     "definition": "experience (focused on one off event)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "debe7c2a-050c-4853-bed9-d9f1a3781d63",
+    "id": "62d5273a-e340-4fbb-88db-37bde5d04933",
     "term": "野遊び",
     "definition": "excursion",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6cd1b0b6-b7b1-4285-82a8-9d49dee6870d",
+    "id": "b02bbbf9-2851-4ded-b7ef-f3833edea6d4",
     "term": "車両",
     "definition": "train car; vehicle",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "056269f7-b0b8-4cd1-a357-5918fa8517b5",
+    "id": "c2988169-553d-4004-8d08-effe06889b46",
     "term": "迎える",
     "definition": "to go out to receive, to take in (as wife, etc)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ad5aa440-8e31-4036-b1d5-d512acca6f73",
+    "id": "c6c27483-10e9-44c0-b3ed-e1af428174cb",
     "term": "館",
     "definition": "archaic word for mansion",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4ca427a0-b8f2-457f-a4fb-f662e1baf927",
+    "id": "ed8eb964-d032-488b-9a2a-c65b8a387d94",
     "term": "旅立つ",
     "definition": "to depart; embark",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f539404f-f6d7-402c-a703-07e5d76efdf3",
+    "id": "56331e2a-d3fe-498c-91f2-bc46911f8261",
     "term": "最初",
     "definition": "first (chronologically, starting point, etc)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9e4fad14-63f9-4897-af0b-568e1c40b8cb",
+    "id": "06c9eea5-6b9b-4b7b-b102-c3966581edbd",
     "term": "中心となる",
     "definition": "to play a central role",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0c6dac30-7233-4051-b10b-09bf608ebc25",
+    "id": "945a47ca-da74-4088-832b-6c672bf6e71b",
     "term": "文物",
     "definition": "products of civilization",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ad8878de-8b35-4a66-99dd-582de4c2ced8",
+    "id": "2030ee54-ea59-4bdb-8cea-b2c5a5455e65",
     "term": "都市",
     "definition": "city",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8bc1ffe9-c46d-4d26-b05b-9cdacec903ca",
+    "id": "a45a830c-be74-4d02-92e1-7e97ea9c3333",
     "term": "学問",
     "definition": "(the pursuit of) knowledge",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "46a72503-5cc6-425e-9539-e9cb92d4589f",
+    "id": "c71b3b4c-303d-40a5-b71a-0790d7325a1e",
     "term": "お上",
     "definition": "emperor",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6f28c117-2944-437d-8898-64f208d98136",
+    "id": "a063517b-0037-4747-b1c9-b7ad7d955158",
     "term": "世間",
     "definition": "the unwritten rules of Japanese culture",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f3907507-24b6-4306-a2c1-abe6d80dd66e",
+    "id": "e9c0b379-265e-4889-850f-c1a746e60028",
     "term": "指す",
     "definition": "to point to; to point out",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8cda2643-8b3a-4602-99d5-6379a6a4e4cd",
+    "id": "3e652480-1039-433b-8b70-25ba339477a5",
     "term": "(を)目指す",
     "definition": "to aim for (x)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "42a3bf01-3831-453a-86b4-4134dc31a02a",
+    "id": "e2edb60e-741b-4011-8f0e-5080efb4a36a",
     "term": "交差点",
     "definition": "intersection",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "38ff2788-908f-44e9-86bb-214e1a1fb2e7",
+    "id": "27a8bb70-8c88-4b55-9d99-c60db6bbe21e",
     "term": "横断歩道　おうだんほどう",
     "definition": "crosswalk",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "60e36616-04fa-4bc1-838a-d28dce42224a",
+    "id": "853ab653-0d44-4a5d-884d-81f6f6eff39f",
     "term": "通話",
     "definition": "phone call",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d0a3401a-cdc6-4111-ba6f-7c2c7e7fde2d",
+    "id": "cdfa150a-cbef-4c9a-875a-926ae28af3bf",
     "term": "写す",
     "definition": "to take a photo; to transcribe",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "32bb7289-d1a9-4845-b63c-f81927eeff7f",
+    "id": "da62caf7-8efe-41ca-997c-0404e2c8667e",
     "term": "写る",
-    "definition": "to be shown up in a photo&nbsp;",
+    "definition": "to be shown up in a photo",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a177dc95-f0c5-41a5-b396-828e2d525165",
+    "id": "a2b7dba3-01ba-4fa5-b6b7-996be0954594",
     "term": "進化",
     "definition": "evolution",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2c6d2110-a720-471c-b24b-9aa516bbd0ca",
+    "id": "0fd04a0a-62ed-4425-98d5-d66441135ab4",
     "term": "恐竜　きょうりゅう",
     "definition": "dinosaur",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "57bf968e-3d19-4296-88cb-5404b1159039",
+    "id": "196ff89d-1fe8-4073-9adc-a6007aabb2ee",
     "term": "花火",
     "definition": "fireworks",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "527c345b-bbdb-4eb2-93c3-d40426229101",
+    "id": "2f4ffd2c-9d4f-4f78-b098-1352c45af071",
     "term": "花火大会",
     "definition": "fireworks show",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3b4325bf-b4e7-40ad-9e6c-8430c70c7b2b",
+    "id": "c50f974d-d068-47e2-998d-0fd355e86c53",
     "term": "大会",
     "definition": "mass gathering",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "22570038-5a15-48ed-9515-0537f23d5e13",
+    "id": "901a1202-198e-4b04-a296-a9a5584b3b9c",
     "term": "社交場",
     "definition": "social meeting place",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0ba4300b-1885-44fc-80f5-055e635f0107",
+    "id": "0124afae-ebb7-4156-badf-78d825e4064b",
     "term": "会場",
     "definition": "venue",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "63211176-6a1d-4375-9e12-b8d308bc7227",
+    "id": "d60091a7-0238-4d1c-945b-d3868cf5bdca",
     "term": "作業",
     "definition": "task",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8b887a5a-0643-4300-b219-d17fc1740b73",
+    "id": "45623491-8278-4986-88b4-5541b2afe836",
     "term": "作業中",
     "definition": "work in progress",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6d59e311-979a-42f0-b4b1-6de7120b51af",
+    "id": "47db44df-7272-4c5b-8935-03a62a68a0df",
     "term": "不公平",
     "definition": "unfair",
     "tags": [
       "adjective",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1cc76307-3585-44e4-8c19-43880a7ae11a",
+    "id": "eb961600-25eb-4a8b-ad04-723bf822bebd",
     "term": "不可能",
     "definition": "impossible (objectively)",
     "tags": [
       "adjective",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "859e0fc7-b22e-48b7-8233-de57505a3f19",
+    "id": "3f4f5156-a308-48f8-98ca-c3a66e5f5091",
     "term": "合計",
     "definition": "sum total",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "289c46ba-4e17-46e6-b095-394941459f0e",
+    "id": "135321c2-7240-4441-aa2c-a06a94c46d63",
     "term": "メロンパン",
     "definition": "melonpan (fluffy dough with crispy crust)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ed2560f5-ba85-4367-bfa8-c0168bc7f430",
+    "id": "a951c154-76d4-48a0-8ef3-8098795fc01f",
     "term": "下車する",
     "definition": "to get off (bus etc)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "30ccd2c8-e4a3-4969-baee-32f78cff3165",
+    "id": "17d40224-f04b-4987-bb60-83785a04d612",
     "term": "お腹",
     "definition": "stomach",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6a554160-e8fb-4600-a22e-493c4f90ea4a",
+    "id": "90cbae1b-a262-41f5-93b0-2e642f75a8fd",
     "term": "腹",
     "definition": "stomach (rough / casual)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6f5727e9-11a0-4e97-a791-21c9b3cb86ce",
+    "id": "254354dd-a7b7-4817-ad8b-ba44262eba22",
     "term": "蜂",
     "definition": "bee",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f0e31207-48f7-4882-919a-e0f4946210d8",
+    "id": "44a96eb8-5d80-45bb-b61f-07fbee17205f",
     "term": "蜂蜜　はちみつ",
     "definition": "honey",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5b64eb3c-150f-4dd8-8b9d-fb549926d1b4",
+    "id": "f349d8de-8454-4fb9-a775-0520c805a913",
     "term": "養蜂　ようほう",
     "definition": "beekeeping",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ea4e0d2e-e9e2-4e1f-8dc0-a663e66605ed",
+    "id": "fb9e0070-fb46-49f4-aa8e-730d1f89edc4",
     "term": "外交",
     "definition": "diplomacy",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "32edc408-c45d-409d-a535-53d671cccc4e",
+    "id": "e94dd4ab-459b-4809-9b5a-4b765992c758",
     "term": "配信",
-    "definition": "livestream&nbsp;",
+    "definition": "livestream",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "eb68b0fd-b3f3-4add-b755-88551cbbe01a",
+    "id": "2e87bf22-1adc-431c-beb2-3ca22f11e2cc",
     "term": "作動する",
     "definition": "to operate (machinery etc)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e3b06bbb-134e-458f-896b-8952ec6800d1",
+    "id": "380c5568-cd89-4e28-b77c-ecdcea2bd7e4",
     "term": "活用する",
     "definition": "to conjugate",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5465c856-fff9-485c-b299-1e8a899cb579",
+    "id": "95b987f8-e1f0-423e-bbb4-c0c67afb7888",
     "term": "利用する",
     "definition": "to take advantage of",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bb4696d9-72de-4e7d-87cb-5c49249b2f2b",
+    "id": "bb9646e3-e110-4545-807c-4ea390d47177",
     "term": "夜明け",
     "definition": "daybreak",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0442c526-e79f-4ad3-b8fb-0233509c060a",
+    "id": "007da825-4d36-4680-b76b-5e550fcc5b38",
     "term": "通す",
-    "definition": "to stick through&nbsp;",
+    "definition": "to stick through",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8029bfdd-e89d-4546-a56f-a055dd04024d",
+    "id": "f9e3d92b-9849-4e0a-b56e-c74a6c06ec6f",
     "term": "お腹が一杯",
     "definition": "full (stomach)",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "db85df9d-c175-4e1e-afb7-cb996816885a",
+    "id": "d8846aae-4048-4a27-8efa-b1574fcc003e",
     "term": "-しなくてもいい",
     "definition": "you don’t have to (x) (grammar)",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3e79849e-ad2d-4d34-8e15-891e188812b2",
+    "id": "e5001f23-cb6b-4180-b730-7264417d58d4",
     "term": "いちご",
     "definition": "strawberry",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d1c9e5a1-b635-420e-ab9e-5342ea73a44b",
+    "id": "b4ae96e5-bfd0-42e4-bf31-726710ed7d60",
     "term": "-てみる",
     "definition": "to try to (x)",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bb622664-e3c7-4a20-9214-a96231dcc387",
+    "id": "1b447d66-bf49-4b4a-903d-652d2cd082ab",
     "term": "用が入った",
     "definition": "something came up",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "07ea4f03-3502-402a-b778-f1bca298cf4d",
+    "id": "5dcb05cd-05c6-4eb5-9d0f-76509f71f38f",
     "term": "まあいいか",
     "definition": "oh well",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "acd6f3fc-84ae-4a8e-96c3-953e31f3a3aa",
+    "id": "1d74d781-954a-4d0f-8fa5-95b3ae065c7b",
     "term": "低下する　ていかする",
     "definition": "to decrease in quality or ability (formal)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d2775f7a-df6a-478a-b03b-d5e283429a3f",
+    "id": "a6fca507-8028-4c84-a219-9c0551a0f0ca",
     "term": "-はいい",
     "definition": "I don’t care for (x); no thanks to (x)",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "03a5d5a6-fe9e-4381-918c-94a8aa1a85fa",
+    "id": "d51eb1d0-0950-4c60-a4fc-d09b8a7a3ff1",
     "term": "頼む (standalone phrase)",
     "definition": "I’m counting on you; I’m begging you",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4b03e059-534f-4446-9755-51277ff14549",
+    "id": "8dd94a95-9e59-4316-afad-6cf8cff30755",
     "term": "さてと",
     "definition": "well then! (Implying new movement)",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d918b448-9673-4310-b2f0-6bc21b8a13d7",
+    "id": "d8c1a669-6d59-487d-bda9-dc827a1ea3cd",
     "term": "ちなみに、",
     "definition": "by the way, (adding supplementary info)",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e8796009-6cae-4b09-821c-7c45b7eebce9",
+    "id": "d222339f-aaf6-49cc-b6fc-161a6b2031c5",
     "term": "燃えるゴミ　もえるゴミ",
     "definition": "burnable trash",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1466d3cb-5085-48fe-b793-295f05e9b830",
+    "id": "9f849a71-6dae-422c-963b-ddf6ec80a378",
     "term": "(X)他にも、",
     "definition": "In addition to X,",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "38d3d6bb-5a44-45fa-8df0-f80bc3cfc75d",
+    "id": "2078b5fe-ad69-44ff-bfbb-4059949319db",
     "term": "etc. (formal)",
     "definition": "など",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "23e7c6bf-027d-4a80-a22a-e6bf5711218e",
+    "id": "1dab4d42-e0fa-46e5-ae30-cbdb048bf7da",
     "term": "しっかりする",
     "definition": "to pull oneself together",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6135a0d4-46c7-4825-b695-60c72613bdce",
+    "id": "3a6fd6bc-c494-4871-abf4-e3da8a82cc9b",
     "term": "今でも",
     "definition": "even now",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d719f0d9-7ec8-451d-893d-71d18a45870f",
-    "term": "<div>V(plain, neg) ~くてもいい</div><div><br></div>心配しなくてもいい。",
-    "definition": "<div>you don’t have to (V)</div><div>",
+    "id": "01a9262b-ab00-4f7b-808a-440785a55c1d",
+    "term": "V(plain, neg) ~くてもいい心配しなくてもいい。",
+    "definition": "you don’t have to (V)You don’t have to worry.",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1001ec2d-de80-4049-8606-13b239a69b87",
+    "id": "435b5fdf-7d71-4466-a259-fbf8ecb9cd9d",
     "term": "会えてよかった",
     "definition": "It was nice seeing you",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b59d2fde-0766-4538-81b7-50789ca08f3e",
+    "id": "e8f1dc90-7410-4dfc-a802-3ee3e09e9908",
     "term": "お会いできてよかったです",
     "definition": "It was a pleasure meeting you",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bb55501a-9ed9-4c4e-9fc6-c39bd06b9665",
+    "id": "384c0159-e6d6-4a15-8dae-2eea66151a78",
     "term": "最高(の)",
     "definition": "(the) best",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4f9e522e-c5e7-42a9-a208-bcd2b078ed63",
+    "id": "7f8f77ca-afd6-4fd7-b754-e17d45a5f60b",
     "term": "最悪(な)",
     "definition": "(the) worst",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "61f0010b-0b80-4904-bf52-1d79b8d10e7e",
+    "id": "6d53a840-c6b6-49da-9d53-c6e868856fc7",
     "term": "ひき肉",
     "definition": "ground meat",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "22c3fa79-c50c-4d60-99f6-98f02d3ac63b",
+    "id": "f553b588-202e-4c34-aa11-d6a5a84409dd",
     "term": "大根",
     "definition": "radish",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b8117df3-f7f0-48d4-a54a-9290f150ff05",
+    "id": "e9b3a332-17ff-4396-b724-951cf1906716",
     "term": "醤油　しょうゆ",
     "definition": "soy sauce",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "73684f14-1ec2-4e87-beec-dff3100196d1",
+    "id": "f2a76970-3e2c-4d7e-82e0-d51f04fe7f83",
     "term": "まいったな",
-    "definition": "I give up /&nbsp;(you) got me there",
+    "definition": "I give up /(you) got me there",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bd9c0aa2-365c-457a-aaa3-8765ad50ab8f",
+    "id": "d9281fac-edea-447c-a982-68e93a91737d",
     "term": "手がはなせない",
-    "definition": "my hands are tied / I’m busy&nbsp;",
+    "definition": "my hands are tied / I’m busy",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2e7609d9-d42b-4b29-bdc3-e4b47c60ba6b",
+    "id": "7478d53d-64b7-4b05-99ac-278b39cbb4a7",
     "term": "お絵描きする",
     "definition": "to doodle",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "199df441-eb01-4b3a-9a0d-bbc95e6290c8",
+    "id": "16a8c0c3-a8d1-4fda-98b1-1cefc1748e76",
     "term": "ここはひとつ、",
     "definition": "just this once, …",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "59612874-5657-4abe-9727-637e0c168d7f",
+    "id": "b62b8d00-9a08-4e80-971e-00781f9fd759",
     "term": "おだてる",
     "definition": "to sweet-talk",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4d61d0d1-1d2a-4e24-b88d-7ae3acf4c491",
+    "id": "bcb7a044-c78b-4686-89b0-a0f70cd6ba68",
     "term": "ゾウ",
     "definition": "elephant",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "59836535-181e-4dce-89c0-d3fe505aa659",
+    "id": "68c75195-3b8b-4810-a29f-2f604cd470c1",
     "term": "くだらない",
     "definition": "absurd; foolish",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0d6bbe69-3870-442f-95e1-1b0f4e9429dd",
+    "id": "9ae43059-8796-4670-9dc2-381df5437fe8",
     "term": "作戦　さくせん",
     "definition": "tactics; strategy",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "82eaf927-28d8-4df3-bbd0-bacd6e2d189e",
+    "id": "69558c32-4d4e-442d-a433-1ab78bfb96ef",
     "term": "パァになる",
     "definition": "to go down the drain",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6367ee38-ab6f-4aaf-b4ff-16a051bf4f81",
+    "id": "4dc6f6ca-56fb-4000-894d-3ce6604d7ff0",
     "term": "青春",
     "definition": "youth",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "18fc16e1-6435-424a-820b-f387ada1f95e",
+    "id": "7d045ae3-f6e3-4cb9-a8d7-f73d21074bc8",
     "term": "超~",
     "definition": "super (prefix)",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6ddb8e5b-6729-46d8-a93d-e9f221045335",
+    "id": "b3302bc2-9bf9-4265-9da8-62ac1bff5258",
     "term": "正直、",
     "definition": "honestly,",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f8726761-98d5-4997-b243-32633061757d",
+    "id": "8184e23f-b8b3-4be8-b134-9a8dbbf18d78",
     "term": "退屈",
     "definition": "boring",
     "tags": [
       "adjective",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2d72d490-c768-4364-89b0-8340bdc4c25a",
+    "id": "f09f6e1a-f058-4fff-a63a-14eb241923d9",
     "term": "得意",
     "definition": "(one’s) strong point",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9adc26f8-d284-404c-88bf-f070224d59b5",
+    "id": "a1166644-1033-45e3-b432-c506be086573",
     "term": "って言い切る",
     "definition": "to say with certainty",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "60a7478f-9bb0-4c0b-be77-29d5db4b647b",
+    "id": "cfb0089b-9c77-45f5-b894-f7a6358bfeaa",
     "term": "しかも",
     "definition": "moreover,",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d5e1309b-87ff-468f-a3c9-0d636e10c6bc",
+    "id": "993969cb-4577-4ce1-82ab-6f28568f44f1",
     "term": "パチパチ",
-    "definition": "crackling, popping onomatopoeia&nbsp;",
+    "definition": "crackling, popping onomatopoeia",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d60547f2-0715-42cb-9c47-30314a724e70",
+    "id": "75fa2f5e-d643-423c-9787-0b7cf9dea4c0",
     "term": "思いつく",
     "definition": "to hit upon on idea",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9312b629-d141-4763-883a-b6eed35a64ce",
+    "id": "febec341-5ccf-42ea-82b9-92adc6885df6",
     "term": "速攻で",
     "definition": "immediately",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "038a0ebc-6b0b-46e3-84e6-a593c516be92",
+    "id": "59fe5c84-45c7-4d61-8cd7-ff57b6483bb0",
     "term": "女性",
     "definition": "(young) woman",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9d68e033-43d0-40d7-8c06-a04be35d4f65",
+    "id": "5adf2409-a304-4aa9-af95-4fbb201a8524",
     "term": "専用(する)",
     "definition": "(one’s) exclusive use",
     "tags": [
       "noun",
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1e2d48cf-f0c8-400f-90f5-9aff0bd45b9f",
+    "id": "281aff4e-c29a-4e19-9b12-87639e19bbe7",
     "term": "童貞　どうてい",
     "definition": "(a man’s) virginity; virgin",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e1aafa79-edd5-4c72-a05d-fedeae9fe72f",
+    "id": "5b4e632a-af1c-4c6d-9c41-04fc70193e12",
     "term": "紹介",
     "definition": "introduction",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "70e18f5e-7e5d-478d-bab5-8d2e47fc5fa6",
+    "id": "8e984feb-3fc8-45d8-bccf-11d6bd931df6",
     "term": "ちゃんと",
     "definition": "diligently",
     "tags": [
       "adverb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4584e0cb-1cb2-4164-9b11-2452f2254954",
+    "id": "ff5e31a3-4011-4fd0-87cf-20b2e88d26d7",
     "term": "~ばよかった",
     "definition": "(I) should have (x) (regret about past action not taken)",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "cae78efb-376b-407f-87aa-62d167af0f26",
+    "id": "bdf97794-8706-40c3-89b7-6e6615932c8f",
     "term": "そんなに",
     "definition": "that much; so (adverb)",
     "tags": [
       "adverb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2a4867a1-7d2e-4dd1-8ca0-f265f09eb05f",
+    "id": "db7ffb84-2d00-4c6f-bca0-c86bfabf7997",
     "term": "だって",
     "definition": "contraction of だと言うって",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "eee8f5b5-a8d9-4f11-91ce-835892f2ff89",
+    "id": "0ede4498-0a55-41eb-aa19-9415b810b423",
     "term": "どうせ、",
     "definition": "in any case",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "609a55ab-7aa0-4e2f-bbc3-599ef0305a5b",
+    "id": "756b5ff3-17c3-4276-9b8f-6d1b0ca16c94",
     "term": "相手",
     "definition": "the other party; partner",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "806d3fb2-f68f-43d3-a883-b202715d2331",
+    "id": "764d6b60-114e-462f-b599-8c6ede970e97",
     "term": "遠ざける　とおざける",
     "definition": "to keep at a distance; push away",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "33e898a2-1968-4065-bccc-fa9e4b7abe7a",
+    "id": "c31b59cf-71bf-4bab-ade3-b9ff81cc9304",
     "term": "まじで",
     "definition": "seriously, for real (X)",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9549c64d-363d-474e-adbe-3938f689381a",
+    "id": "dd63f044-4623-4e74-af74-c04f37c0a512",
     "term": "〜の言う通り(だ)",
     "definition": "just as ~ says",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "c58f24e1-fcce-4292-b32d-954f2fa3f987",
+    "id": "d2827e05-e057-4282-a36c-35783f628c8f",
     "term": "り~ かける",
     "definition": "on the verge of (verb)",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "43b79cb1-3fa8-4724-8f76-e74f11cbaaf3",
+    "id": "223a0e89-819a-4f58-8cbd-b21c7022dc93",
     "term": "可能",
     "definition": "possible",
     "tags": [
       "adjective",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a03efd8b-d7a8-4795-978e-7bc6e800fcdc",
+    "id": "8f98e038-a2cc-4083-b118-290b94e50228",
     "term": "中央",
     "definition": "center (geographical)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0ebbf11e-089a-49e3-8f5b-de8dab743d77",
+    "id": "e895c53f-5451-45cc-82fc-a4fc712b2ece",
     "term": "実は、",
     "definition": "as a matter of fact,",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ea5579e5-ce82-485b-a8b9-6bd210ba581e",
+    "id": "2af9053a-f574-4913-9813-d31ec725c7d2",
     "term": "場合",
-    "definition": "situation, case&nbsp;",
+    "definition": "situation, case",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6166972b-1c8c-40f4-b1f8-c8c5a85a8de6",
+    "id": "d7db1b62-40e9-40b7-964b-59226ec5bf0e",
     "term": "止まる",
     "definition": "to remain in one place",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "30d30039-b7ef-47c1-bfe0-ba4761df3f99",
+    "id": "a53ef15b-7de6-42a2-bc3e-e40be1cc6cd3",
     "term": "カエル",
     "definition": "frog",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0fded1aa-329e-4841-ad67-989b86d72667",
+    "id": "1212693f-db37-41ab-bea3-b048449c7d2b",
     "term": "ブランコ",
     "definition": "swing",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6cdef53b-a6a9-4f05-bcd7-03e5615f28b9",
+    "id": "0dc5c00e-20a3-4e59-8399-a7e293bb141c",
     "term": "空き家",
     "definition": "vacant house",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "58f3edf8-bed3-4058-8af9-62237f7adc6f",
+    "id": "935d656c-8568-448a-85f2-9c106d800f07",
     "term": "セミ",
     "definition": "cicada",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2b0360e6-bd2e-4a0e-b6c6-09ad92d37bc7",
+    "id": "3f2f95f4-9cd9-431b-aa90-3c35241cb284",
     "term": "呼ぶ",
     "definition": "to call out to",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3f3016f9-6961-4e2b-a424-7fd1925c63f5",
+    "id": "c7e4d4f6-e958-4f33-9148-f69c15db7689",
     "term": "捕まえる　つかまえる",
     "definition": "to seize; to catch",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ab0ad93c-f97a-4cb5-9a24-6e7c91b7d741",
+    "id": "98015c66-310c-4204-9b49-eae231e5e7e9",
     "term": "やっつける",
     "definition": "to attack, to finish off (an enemy)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6f062c9b-1388-4a0f-bee6-a203e533099c",
+    "id": "a265c9d6-52f3-4678-90b0-c3813704983c",
     "term": "長女",
     "definition": "eldest daughter",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0c781b0b-28c5-46e2-ad8c-b55f6ea22a05",
+    "id": "24a087e9-86cc-4280-8974-6098da994393",
     "term": "次女",
     "definition": "second daughter",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "27ec5d96-6260-4923-a8b7-41cfadac3e6b",
+    "id": "283b8977-9d99-4349-8737-359511b3b1bc",
     "term": "未子",
     "definition": "youngest child",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "dc6336a1-e603-4fc6-ad39-ea499554aa3a",
-    "term": "a long way off; far away&nbsp;",
-    "definition": "遠く(の)&nbsp;<div>とおく(の)</div>",
+    "id": "c88fa3db-4598-4fbf-becd-a01e26cd65ec",
+    "term": "a long way off; far away",
+    "definition": "遠く(の)とおく(の)",
     "tags": [
       "adjective",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "26003231-747d-4f31-aa6d-c745772321a1",
+    "id": "69fce9e2-5cb3-4688-9084-3329ec26d955",
     "term": "何にも",
     "definition": "not anything",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "aafa5bcc-ef1c-49ba-a760-4fae8b37cb82",
+    "id": "3199805d-de3b-4f05-8872-fba6f4ece081",
     "term": "気温",
     "definition": "air temperature",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a2838c15-f4d9-4406-a116-91ce107aa8e3",
+    "id": "61a2b976-a5d2-4b3e-b907-cb006a98d40a",
     "term": "返事",
     "definition": "response",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8e53052b-274f-4b38-be1f-4bef4c784d31",
+    "id": "2512bd61-1a72-446a-ba05-754e91cef191",
     "term": "真ん中",
     "definition": "middle; center",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "191bbdfd-853d-4945-a9e1-2c8c729de10c",
+    "id": "3e27f748-5fb3-4ee2-8d51-02b22e4a958c",
     "term": "追いかける",
-    "definition": "to chase after&nbsp;",
+    "definition": "to chase after",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e88e4c8d-f1e1-48b9-9c07-0b02d67e5e09",
+    "id": "181534f7-ddc6-4fd3-a9e4-8ebc575671aa",
     "term": "反動",
     "definition": "recoil; backlash",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5491804b-b0e3-4c93-87cf-cd55928e044c",
-    "term": "二度寝する<div>にどねする</div>",
+    "id": "20bf8849-bdfa-453d-a5fa-3a0f811f55a5",
+    "term": "二度寝するにどねする",
     "definition": "to go back to sleep",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4abcf91e-e516-467c-b3b1-923a8dc2d911",
+    "id": "dc6d7950-fa8c-4c5a-94a4-953bcf131776",
     "term": "つまり、",
     "definition": "in other words,",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a141735e-5e3c-4b1c-b65b-75ae7c9900d0",
-    "term": "&nbsp;そっとしておこう",
+    "id": "28493acb-2630-460c-ab06-144713be2d2a",
+    "term": "そっとしておこう",
     "definition": "let’s leave it be",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e8bdd67f-c93a-4fd5-aecd-a16cbb7414b2",
+    "id": "7fe18385-44eb-43cf-b1c1-5c89e1fc4c1e",
     "term": "出てくる",
     "definition": "to come out",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "96b4fa3d-2485-4f1c-a393-0d829ba2d73f",
+    "id": "2a44a664-83f1-40b7-991e-468da5bb1db6",
     "term": "どうかしたの？",
     "definition": "Is something wrong?",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3dbcfc1e-a885-4145-990e-d2ed425e8c39",
+    "id": "92163d1a-8c92-4b64-9b4b-50e8f1e93116",
     "term": "さっさと",
     "definition": "quickly, without dawdling",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d7650cb0-4159-4c03-9063-113a6ce1719b",
-    "term": "交換する<div>こうかんする</div>",
+    "id": "e5fa03f1-2591-4830-8e83-31b194a4f959",
+    "term": "交換するこうかんする",
     "definition": "to replace",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "46fb0902-25fc-4066-8760-914033a7512b",
+    "id": "cbff22df-b7aa-4184-b2c2-be9197c6ac60",
     "term": "~たまえ",
     "definition": "archaic command / request ending",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "266aac64-5347-458b-b86e-773fdc9eedfd",
+    "id": "fb15fa9e-70f2-4c3e-bbca-0ea4939c3286",
     "term": "戻る",
     "definition": "to turn back",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "02570e1e-d069-4da8-85c0-3e3897fcc58d",
+    "id": "2ffe61a4-c279-43c4-a9c2-98494fda55fa",
     "term": "怪しい",
     "definition": "suspicious",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "341003ae-f479-4360-8ab9-39ce2e3cc5f3",
+    "id": "73dc1621-cb70-4c5d-8cbe-b1d49c709348",
     "term": "大体わかった",
     "definition": "I get the gist",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6a506956-1440-4a33-9b43-f3bb1351d39f",
+    "id": "910ff078-3ef5-4192-bc1c-ebd860171a4d",
     "term": "つっかえる",
     "definition": "to get stuck",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9ce191e2-205d-47a8-ac64-23db6c9fa2e7",
+    "id": "f65c081c-6169-475e-a37d-8886d4d3ed25",
     "term": "嫁",
     "definition": "bride; daughter-in-law",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "06d8076e-c433-48e5-a859-f85403a9704e",
+    "id": "12028eef-a8b0-40ac-a164-e2898061acb3",
     "term": "世紀",
-    "definition": "century&nbsp;",
+    "definition": "century",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8aa071e9-04aa-47d5-bf29-c92c996d02e7",
+    "id": "cdd9c27d-de94-4ac7-9ed4-95055171ed7d",
     "term": "周辺",
     "definition": "surrounding area",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "345eff53-f953-4100-99fc-e27ec0e77a41",
+    "id": "ca886ae7-dbff-4700-b6a4-9397081bc431",
     "term": "たたかう",
     "definition": "to fight",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5cf7fd50-b48d-4606-a3b9-7d3ccfb803e8",
+    "id": "5709c363-462c-4527-84b9-b4b7c002eee5",
     "term": "呪文",
     "definition": "spell",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "c5df1fad-1cb3-42b2-ae96-5ebfa80f861c",
+    "id": "77b3bd46-df8a-4653-8610-28ec659d380c",
     "term": "都",
     "definition": "historic capital",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ca2f152a-796d-4ce2-b084-d76d53212d1a",
+    "id": "8338ca40-ebcf-4772-9425-c3eced1f5b8d",
     "term": "遥か　はるか(な)",
     "definition": "far (emphatic)",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b9272a76-e18e-4744-817e-bf3829bc235a",
+    "id": "5d219104-c53c-4ed9-be49-b546e8630ca3",
     "term": "村",
     "definition": "village",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "36ff625e-5929-4759-a35c-c7c247a4c2db",
+    "id": "e530fb15-2b68-45aa-84db-31389d0c6014",
     "term": "奇妙　きみょう",
     "definition": "bizarre; strange (more literary)",
     "tags": [
       "adjective",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4f41b2a0-5ab9-43c0-869a-72a9bd528820",
+    "id": "a0b0517a-c79b-4d33-998e-aa9e260e021e",
     "term": "幻獣　げんじゅう",
     "definition": "cryptid",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7297a6ff-a0f4-4735-b3b0-74af0119a03a",
+    "id": "859b5f3f-d32a-49fe-91b2-a7cca030c36d",
     "term": "伝説",
     "definition": "legend",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6b7d0bf5-5cf7-4cbd-9ba1-f361df815ef3",
+    "id": "501a5b2f-fbbf-4c3a-87d1-2967fb10b3c7",
     "term": "呼び起こす",
     "definition": "to awaken (something)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d9516fba-9f5c-4779-a96c-89885dcd8285",
+    "id": "2eb33bce-4f56-4277-8797-e878f76c8bf5",
     "term": "~てはならない",
     "definition": "literary formal version of ~てはいけない",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "fc70cf14-ba9e-4966-9c55-ab959341da4d",
+    "id": "df4d6218-0290-4659-a880-93b84aaa9416",
     "term": "~として",
     "definition": "as (N),",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "124ddab3-2631-4c0a-9c7c-9003ed6758b9",
+    "id": "78e1cc57-cca1-41f6-91a0-9bd6053084de",
     "term": "(を) 恐れる　おそれる",
     "definition": "to fear (X)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "16152883-951c-4f5f-b788-6b960046d300",
+    "id": "88b3ffe8-704e-43d8-a070-ee4e5230ce09",
     "term": "丁重に",
     "definition": "courteously; reverently",
     "tags": [
       "adverb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b8d3b5ca-4415-49c5-91a8-b1e57c90b202",
+    "id": "988f4a79-e071-4a60-b5d3-5489df58d0a7",
     "term": "祀る",
     "definition": "to venerate",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "c005843f-3d4c-4a9d-b4c3-35fd384114bc",
+    "id": "f7bb772a-b989-40b8-a168-3abf9f2a8c0c",
     "term": "勇者",
     "definition": "hero",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4cc16faf-167d-41b8-9519-136f4ba16b13",
+    "id": "6821dc7a-5e96-460c-9585-4864e8c1cbfd",
     "term": "魔王　まおう",
     "definition": "demon king",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8fa30bf2-0757-4814-bedc-359ead5e86e6",
+    "id": "903b0471-50fb-4e16-a6d6-55ffc1e18e66",
     "term": "引っ張る",
     "definition": "to strongly pull",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8dbfd234-9bf7-4ff4-bc4c-21243e4571c0",
+    "id": "2b3d2335-bf80-4213-8dee-1b4ec9a9350a",
     "term": "適当　てきとう",
-    "definition": "-suitable; appropriate<div>-half-hearted; sloppy</div>",
+    "definition": "-suitable; appropriate-half-hearted; sloppy",
     "tags": [
       "adjective",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2ff9c4ff-07a8-4bd5-91d4-983b979d9e7e",
+    "id": "e3d3a51b-49ea-4faa-bbab-af9ef822fcf0",
     "term": "慰める　なぐさめる",
     "definition": "to comfort; to console",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "46ff42dc-ff8b-468b-a026-04575dd341a4",
+    "id": "6e8deb47-c1a1-42d5-8f21-669276b631e3",
     "term": "ごまかす",
     "definition": "to deceive by covering up / distraction",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bad5d7f5-7138-407c-a5ae-626cd52d211f",
-    "term": "地球温暖化<div>地球おんだんか</div>",
+    "id": "982dd9b0-f89c-4eae-9c9a-f22000b05cdb",
+    "term": "地球温暖化地球おんだんか",
     "definition": "global warming",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "108bcb58-a105-4ea5-babf-ad9ff2985494",
+    "id": "01dd577e-172b-4242-adea-92fd6e87f534",
     "term": "意外いと",
-    "definition": "unexpectedly / surprisingly&nbsp;",
+    "definition": "unexpectedly / surprisingly",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8b1c6114-249e-4cfa-ae0d-400c69c58ef1",
+    "id": "e727e116-659c-4784-aa9a-21d5ea96476d",
     "term": "金",
     "definition": "gold",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bd965286-4912-45c5-acaa-4201fa37b86e",
+    "id": "7ce8c70f-8e95-4a33-b440-77357fc45c3b",
     "term": "(を) 与える",
     "definition": "to bestow",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7edc3798-9a74-43f6-bc97-a6dfb2d7267e",
+    "id": "dc40f46a-d4a5-4828-a387-6ab1ee74e97c",
     "term": "王国",
     "definition": "kingdom",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "401febae-5d9d-4f35-9c86-be71ac486c79",
+    "id": "219add6c-4401-496f-8bdc-e0a329f2f80b",
     "term": "王子",
     "definition": "prince",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "20e8c1ee-0388-4f85-b7a9-a6a6772196ce",
+    "id": "6a7eb09b-1368-4627-81ed-5e103967261d",
     "term": "AをBとする",
     "definition": "make / designate A as B",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6811519b-74f5-4aa5-ba0d-317b12499049",
+    "id": "336006d4-3c46-422a-bed4-85be8ab39e5f",
     "term": "王様",
     "definition": "king",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "87fcc4a5-2d4b-4c13-9473-57a0cdfc833e",
+    "id": "824413d5-3ca5-4070-a2cd-66ac35e0dc79",
     "term": "おふれ",
     "definition": "official notice",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ecee68e8-4af9-4f5a-8636-fa2ec02353e2",
+    "id": "5c3d8b0a-a161-4a9e-8043-eed33eae8104",
     "term": "立て札",
     "definition": "sign on a post",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d6a53863-8d12-419e-ac46-adb63e63014e",
+    "id": "5d7dba6f-d47e-40d2-9805-2f3e254e620a",
     "term": "薪　たきぎ",
     "definition": "firewood",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f2e7ca47-9866-41d6-852f-7822a2e9209f",
+    "id": "9992abe5-615e-4352-b326-d4aa9c7faeae",
     "term": "おまんま",
     "definition": "meal",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5ef65039-511a-4f8a-ab4d-756b8684f76a",
+    "id": "a50f54eb-ee77-4e67-8b55-93d952368267",
     "term": "怠ける　なまける",
     "definition": "to be lazy, idle",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "24bd192b-cddf-4709-a9fb-cea734de67f9",
+    "id": "f7e3b6b4-4e5b-4962-963b-eabf0114d06e",
     "term": "祟る　たたる",
     "definition": "to curse",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "17b85b96-6150-4ccb-9457-0c4a387c90d1",
+    "id": "6986dcf8-c9c2-49a0-9e2f-0b99f16b1100",
     "term": "迷信",
     "definition": "superstition",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5ca2fb76-b0fa-483e-b8c4-cb59a2de3750",
+    "id": "5e5c8424-64c4-45c7-8bca-40361bb6a06f",
     "term": "外れ",
     "definition": "outskirts",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "77fdccf2-2937-4082-b5e4-75ed7480e079",
+    "id": "3fa69f3d-0e40-4480-9aaf-059d25634cdc",
     "term": "相変わらず",
     "definition": "as always,",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3370dc68-11ed-496b-a0b7-dfc0531d3e37",
+    "id": "924f6609-501c-4251-8d71-26c508804eca",
     "term": "変わり者",
     "definition": "oddball",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a576f918-3e38-4125-9be7-915d51042716",
+    "id": "3a8f10b4-01a7-42b1-b1eb-a2d71e81342f",
     "term": "錆びる　さびる",
     "definition": "to rust",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "788a6cb5-0d55-4e4d-8acf-1e0187519141",
+    "id": "2bdd337c-e887-49ee-b2d2-e6dc1d08f067",
     "term": "室温",
     "definition": "temperature of a room",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "494f768c-238d-4af7-8a5b-8b8ec16ecab4",
+    "id": "d5b16dd8-1b6e-43bb-adb2-c14754099792",
     "term": "常温　じょうおん",
     "definition": "room temperature",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "538ed683-d826-45e6-a034-d219f8813d1e",
+    "id": "0739ca55-1a35-4442-98f1-82b954e76e06",
     "term": "先月",
     "definition": "last month",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "89e258ba-3643-49d4-a955-b9e55eb6ec74",
+    "id": "92d34b85-37c7-4c3d-a7de-5ad815e55080",
     "term": "(X)に来てからどのくらいになりますか?",
     "definition": "How long have you been in (X)? (Polite)",
     "tags": [
       "phrase"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a1eca02d-8456-4f62-afe1-b5e708f5c187",
+    "id": "99b5f5d6-4ec4-45c3-bc5c-90dcc9875d98",
     "term": "言語",
     "definition": "language (formal)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b473db1e-c9b4-46c4-8e27-b9c741aed5e7",
+    "id": "d0a96368-c6d9-4c9a-b44f-09dbaaff0d66",
     "term": "跳ねる　はねる",
     "definition": "to jump or bounce up and down",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b77782c9-ae84-4df1-aac4-52c40289ee8f",
+    "id": "f200c027-33fc-4295-81e4-5a583c66ec0f",
     "term": "ほんまに",
     "definition": "for real (Kansai)",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6ac99a75-127a-4206-94aa-f9c3f1517ecd",
+    "id": "37055baa-6dd8-481a-ae9f-149d471ea81a",
     "term": "頭痛",
     "definition": "headache",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "04bdd56f-3841-4fab-991b-3afd00d93cb2",
+    "id": "3033970a-4c9f-4224-90a9-2ad1c1a8f62a",
     "term": "名所",
-    "definition": "famous place; point of interest&nbsp;",
+    "definition": "famous place; point of interest",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0d243a14-b446-4b3c-a09a-7ccb18a71a5b",
+    "id": "b32167e6-d184-4ab5-8a55-f19832bd5944",
     "term": "第一課",
     "definition": "lesson one",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "18898c1a-76b4-4932-85b0-28549df5a3ae",
+    "id": "745db820-df6c-423f-91d7-46431e563c11",
     "term": "名物",
     "definition": "famous product",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "52ab2e76-2a7e-42c2-b770-065694aa8d99",
+    "id": "4ba69398-405c-4b5c-92ca-f98302ae7ace",
     "term": "通し番号",
     "definition": "running number",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e2186f92-c6d5-46f0-9c59-e54696ac853d",
+    "id": "440a31ea-032b-4c26-b608-7208fc57941b",
     "term": "品詞",
     "definition": "part of speech",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6c3bff9a-6e09-432c-bafa-5d5e2edc927b",
+    "id": "5e9622df-4a38-4788-85dc-6bb370698b0e",
     "term": "本文",
     "definition": "text (of a book, document, etc)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9a9036f3-6cd7-4221-817a-6aea8edde4f5",
+    "id": "8c3633b0-caf0-4d9c-bac2-f094b151cafe",
     "term": "出身地",
     "definition": "one’s birthplace; native place",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a22ae4d8-e337-48a0-bd37-4c2dd31f8428",
+    "id": "f1473f8b-5f15-4cf4-a907-ad32844c7a2e",
     "term": "太字",
     "definition": "bold typeface",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "93a7fd55-74e3-41b5-b271-497d1f759a59",
+    "id": "0cce3bba-d0a2-403e-a6d0-454b28c0103b",
     "term": "皆さん",
     "definition": "everyone (polite)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9b5bbaee-6dc9-496c-965f-02f9aecf679e",
+    "id": "9bc866d9-b2a5-42a6-891d-b4688fcde3a5",
     "term": "首都",
     "definition": "capital city",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "96ede76a-4ffd-4681-b43d-0669a13338eb",
+    "id": "3770c697-e815-47ab-9359-3ddc2f83ca30",
     "term": "気候　きこう",
     "definition": "climate",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "dcf6a82c-1c98-4157-86b5-338ad82ce672",
+    "id": "5a07c0a2-a894-404f-9ed9-fb75109b0d0a",
     "term": "大陸　たいりく",
     "definition": "continent",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "c1efcf4c-5287-45fa-94cb-a57ca1d5c1c3",
+    "id": "fa9098d4-523c-4ae2-be8a-8ee71e3bef4b",
     "term": "島国",
     "definition": "island country",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3c1c29d9-dcc5-475e-b81b-2dd964b48717",
+    "id": "33fce14a-8c8a-4a6c-83db-5e087e9bc9cf",
     "term": "四国",
-    "definition": "shikoku&nbsp;",
+    "definition": "shikoku",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ad1640c1-be50-4db1-9789-f869b167b567",
+    "id": "e3d15e72-da84-416d-a9e7-0d8d6e8340a0",
     "term": "島",
     "definition": "island",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "41f4ac3d-f67c-4b57-99c3-e62b6614b321",
+    "id": "4a483009-fe83-4164-827c-c9f48907cefc",
     "term": "国土",
     "definition": "national land",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d34b95de-4fa9-4488-aa27-1ab4320f173c",
+    "id": "5db2308f-985b-4a6c-b7ec-c465691265bb",
     "term": "約",
     "definition": "about (used before a number)",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ec262a1e-8d72-4022-99de-3d1a43cbb056",
+    "id": "22377837-4c8d-4abc-800f-f14a76c493f3",
     "term": "全体",
     "definition": "whole; entirety",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4a063bff-0ca9-4ac6-af09-a064f2ca5f51",
+    "id": "39ca77bb-3f2e-4537-a424-e3817922af12",
     "term": "25分の1",
     "definition": "one twenty-fifth",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7cd11875-7070-4f04-bf35-7dfc00e0b1fb",
+    "id": "0a08c1d1-d382-4149-8162-12ada569ab7f",
     "term": "戦争　せんそう",
     "definition": "war",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9dd8d8ee-6383-4156-a5e2-95b682b093db",
+    "id": "191f8e86-5403-4c59-83bf-594679a49761",
     "term": "恐ろしい　おそろしい",
     "definition": "horrifying",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7e32da2d-eb8e-47ad-8ae9-5450aa3b52fd",
+    "id": "e5ed585f-2f04-4e2a-b1fb-6e670d97beda",
     "term": "花見",
-    "definition": "cherry blossom viewing&nbsp;",
+    "definition": "cherry blossom viewing",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5c2d67c0-5d28-4dc5-b5d5-251496209b09",
+    "id": "b7bcec83-e1d5-4307-8409-fc7eeefe56c3",
     "term": "会話",
     "definition": "conversation",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0e09e2e2-1583-45e4-a80f-952aa2e69449",
+    "id": "24a8db6e-67c5-4e78-adfb-faf25628b7e1",
     "term": "糸",
     "definition": "thread",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "73c4b9b1-e15e-4e3d-89f4-de4d3bcec6c1",
+    "id": "1b1b5f1f-ffce-4e96-8d62-d2a47fde6fca",
     "term": "貝",
     "definition": "seashell",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4c343dd3-b0ea-48a7-acc8-c9f4cf98aca7",
+    "id": "80994361-26c9-4b3a-ac0e-2a7b97cb4f8d",
     "term": "石",
     "definition": "rock; pebble; stone",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bec7e087-dc20-4c17-aedc-b198cb691cf8",
+    "id": "18484de7-fdcf-4427-ae84-d9fdbf753c65",
     "term": "岩",
-    "definition": "boulder; rocky outcrop&nbsp;",
+    "definition": "boulder; rocky outcrop",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d8df6691-b4fd-4c13-9853-5d5c18c13ee5",
+    "id": "4e76276f-92f6-4a7d-aa82-fc65a1cedd42",
     "term": "門",
     "definition": "gate",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1ece75fe-9283-43b9-8f33-256a1556d12d",
+    "id": "af278c58-689c-43a1-b29b-46abb28f4033",
     "term": "馬",
     "definition": "horse",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "44c60fac-264f-4cde-a661-0a725f00ecea",
+    "id": "c5568fbc-5523-4e46-9611-4e2f35ed6c02",
     "term": "-様",
     "definition": "-sama",
     "tags": [
       "honorific"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9133d9fc-1b3e-4523-b745-27157bb141d2",
+    "id": "78cd087e-d4de-4b20-9f3f-950fbf40baf4",
     "term": "職業",
     "definition": "(one’s) profession / occupation",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "dfecca1e-7b16-4812-a9f8-6cbb49c43798",
+    "id": "5ccd07d7-f08d-41b6-b0cb-40816e6de01a",
     "term": "職場",
     "definition": "workplace",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "c93649a1-1c5b-456c-83ce-16be8ecbad81",
+    "id": "c42b0267-8ed2-4c67-b3cb-2cfd27f8d98c",
     "term": "形容詞　けいようし",
     "definition": "adjective",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "10a55048-9b76-4e17-abb3-fe53af266983",
+    "id": "ff4ab191-8100-4fd0-a09e-c38077c0b5c7",
     "term": "現在形　げんざいけい",
     "definition": "present tense",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bda951e1-02cc-419a-8b4f-06038adb301a",
+    "id": "96618fb8-c4c5-40f6-89c0-d0980c8c0f62",
     "term": "過去形",
     "definition": "past tense",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "27542be9-35d7-49ae-a787-564a64265117",
+    "id": "02367eef-1ba8-4c62-adae-9a5035af8989",
     "term": "副詞　ふくし",
     "definition": "adverb",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5f545b20-1501-48c8-9c83-bf508d54d534",
+    "id": "ab120179-7f0c-461d-a540-2156b2cfc676",
     "term": "主語",
     "definition": "subject (in grammar)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6d167cb1-d465-48fc-9fd5-6e7c30505fa4",
+    "id": "5422272d-e264-4fb4-9848-64b823c9c663",
     "term": "受身形",
     "definition": "passive form",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "24a5d74b-1bf8-4e2a-aa87-abc6cb47b6b8",
+    "id": "3d270b37-5fdd-46d5-b1b3-15fa2fa4af0f",
     "term": "使役形　しえきけい",
     "definition": "causative form",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bb2e5538-15d8-425c-9673-2256c91ee486",
+    "id": "afbafff9-d91e-4ca7-b7d5-d7769d5f98dd",
     "term": "接続詞　せつぞくし",
     "definition": "conjunction",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "40e74353-ee0c-44ff-ab71-f0db84748896",
+    "id": "140ae644-087d-42a8-b6bf-4b32d569dee2",
     "term": "修飾する　しゅうしょくする",
     "definition": "to modify",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "50bc1b43-d14b-4ff7-a7b2-cf884fa13365",
+    "id": "482cf8ae-773c-41a3-a981-1e92424bab92",
     "term": "省略する　しょうりゃくする",
     "definition": "to omit",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2e1a31b6-70df-4afc-b9fb-ce37dcbe6be4",
+    "id": "fa0758b3-362c-4983-8885-ea11b190745c",
     "term": "絹",
     "definition": "silk",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8ef2c307-0b10-428d-99f6-588f49233700",
+    "id": "4d69325e-4a2f-49e9-b117-57b672c3b8ec",
     "term": "大豆",
     "definition": "soybean",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "56380a6d-ddec-4d36-89a2-e9b5c3c5253d",
+    "id": "4b4191e5-5b95-4c73-aaff-029834724d7a",
     "term": "飛び越える　とびこえる",
     "definition": "to jump over",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a1cfe2bf-1374-4179-8959-0a87c779fc83",
+    "id": "0ef28bbd-f9aa-4d49-93a6-adfd8953100f",
     "term": "前回",
     "definition": "last time",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "909eb2dc-ebe0-4989-9a7a-7f9eefc5d9ed",
+    "id": "62c2e8f6-3634-4261-99b3-b49f072b86dc",
     "term": "一年中",
     "definition": "all year round",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "258cb28f-bbb4-432a-bb72-3447d75711d0",
+    "id": "eb4e313c-68b9-4efe-968a-bc76025dffbc",
     "term": "~階",
     "definition": "Counter for stories of a building",
     "tags": [
       "counter"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0a1e879d-06fd-4a77-9798-7d8da7d200eb",
+    "id": "ec743c46-15e6-4348-88ec-ca0959a12dfb",
     "term": "見学",
     "definition": "study by observation",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6a85eeab-dfdc-47f6-a048-4f6cd93a540e",
+    "id": "dcced9d7-73b4-4a3e-82bb-1c92470acbb6",
     "term": "都道府県",
     "definition": "prefectures (of Japan)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "63a13d2f-fea2-40c0-8ecd-7b1b6f79fa0d",
+    "id": "7831f19c-9aff-4edd-9b5a-6fc5d45123c9",
     "term": "壁　かべ",
     "definition": "wall",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0082e747-fda6-4507-a55e-ca1d1f194c5e",
+    "id": "89b7f3a7-9743-45d6-87c3-74494d40b91a",
     "term": "~度",
     "definition": "degree counter (angle, temperature, etc)",
     "tags": [
       "counter"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9dd9bf68-93c8-4870-ab2e-a865018be2f1",
+    "id": "832f2cd7-b68e-4ea9-94e5-2eda4f15551d",
     "term": "地名",
     "definition": "place name",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7e5212ac-8b83-484d-a19a-09a40db5082c",
+    "id": "65310bca-5847-4e4c-b5a2-993b4f759cb9",
     "term": "行事",
     "definition": "traditional / formal event",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "15b07089-eb90-412b-aee4-30dc1428f1ce",
-    "term": "(~を) &nbsp;行う",
+    "id": "b5cffc42-3ef7-4d03-a5c5-e034bac75b1e",
+    "term": "(~を) 行う",
     "definition": "to conduct, carry out",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ab9725a3-1173-475e-9077-b8f5b8598ec7",
+    "id": "78fe0076-2fe9-4edb-826b-d63ed9e6e979",
     "term": "特別(な)",
     "definition": "special",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "903d8b1d-b7f9-4698-80b9-1174cafa0f31",
+    "id": "3bbbccec-9543-4c9a-abd0-8330210bcaa2",
     "term": "紙芝居　かみしばい",
     "definition": "a story told through pictures",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d5754310-f2e0-43dd-8e46-896408628074",
+    "id": "e913f132-bd30-43fa-b745-d484d2332f39",
     "term": "本当の(N)",
     "definition": "real, true N",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "96dee08f-4d5f-4edb-a9c8-d1e0694f7ade",
+    "id": "7b75497d-616d-46a4-a613-91f8a0bb006d",
     "term": "聞き返す",
     "definition": "to raise a question about what has just been said",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "eaddf35d-2e55-40c7-8208-8848d844829a",
+    "id": "cd3dabbb-bf34-411d-8b4d-03fbb7fd8aa7",
     "term": "専門",
     "definition": "one’s specialization",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "920aae20-f6e5-4f8a-b7a0-bccf9a6ba75b",
+    "id": "c176f574-3ee5-4e45-8c04-f6640fed0890",
     "term": "昔話",
     "definition": "old tale",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "dfb25fe2-6145-4935-936c-b6c24c650568",
+    "id": "f731c07e-d7b8-41e1-8fb0-bcddfa071e81",
     "term": "田舎",
     "definition": "countryside; rural area",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "34662444-7d97-48a9-ab30-10972cffec86",
+    "id": "71a3bcc6-9619-464e-a36f-df9e37a1f5cc",
     "term": "関東地方",
     "definition": "the Kanto region",
     "tags": [
       "geography",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "29b0b974-89d5-4b86-9008-e6981d0b704f",
+    "id": "ef348646-acb9-4235-849c-86e5c439b83f",
     "term": "周り",
     "definition": "direct surroundings",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b31b8085-ec91-43b7-bb22-4c9ee5db576a",
-    "term": "入る<div><br><div>大学のクラブに入ります。</div></div>",
+    "id": "d0da9358-b88f-47fe-b5ef-174859854736",
+    "term": "入る大学のクラブに入ります。",
     "definition": "to join in",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b77f863c-25e7-4075-be82-6b08912b09f6",
-    "term": "入る<div><br></div>\n<div>予定が入ります。</div>",
+    "id": "de081027-a0b4-435f-a3a4-4881ebc54416",
+    "term": "入る\n予定が入ります。",
     "definition": "to be scheduled",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1e360b9c-68aa-4cb6-beaf-e87fe56f9ec0",
+    "id": "bac632bb-3442-43ec-bb87-6702fdee2a33",
     "term": "最も",
     "definition": "most; extremely",
     "tags": [
       "adverb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ae594aaa-fbc2-42ac-8da6-1adb5b6ca4e4",
+    "id": "b83f40ac-cf6f-45bd-a6cd-6243c0c0d0b9",
     "term": "(お)城　しろ",
     "definition": "castle",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "178abbb0-c818-498a-83aa-b35b0a367c50",
+    "id": "30854cbe-5174-48b9-b8d5-fcb143d83058",
     "term": "ユネスコ",
     "definition": "UNESCO",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "23852845-fdb0-4ff7-8b56-fd62f622c5bf",
+    "id": "88a4509d-3531-492e-b3d4-11493dfe2517",
     "term": "世界遺産　世界いさん",
     "definition": "world heritage site (classified by UNESCO)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3da1a11b-bcf9-44f1-8378-38537c2ff100",
+    "id": "b1200b21-f755-4f7f-b3ac-58bca3db8920",
     "term": "(が)残る",
     "definition": "to remain; to be left over",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "750f2aa5-1b6e-4d0d-b311-42cb0770efe8",
+    "id": "f210a49a-a8f4-4cde-a93d-a523b47bd52f",
     "term": "形",
     "definition": "shape; appearance",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ba39b8e4-085c-4298-b73b-34874bf40fb5",
+    "id": "20a5d2ec-a43b-4208-9033-44f7f74c55fa",
     "term": "江戸時代　えど時代",
     "definition": "The Edo period",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7886ac53-d51b-4079-811e-852573fea505",
+    "id": "87d37027-ac5a-4111-8b35-bc607a7a8e6b",
     "term": "撮影する　さつえいする",
     "definition": "to film / shoot (a movie, photograph, etc)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "dfd0ea16-88eb-470e-a276-57d0dd839c3f",
+    "id": "e720e7d5-636d-439e-a467-7dab29043d51",
     "term": "火山",
     "definition": "volcano",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1d6ccc99-81e3-4c95-b6a6-3c408d086d63",
+    "id": "bcd5c3a4-ee35-471c-95aa-1b62fec7bacf",
     "term": "リラックスする",
     "definition": "to relax",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "59181129-9d4d-4f99-8ca3-bbaa7ec6961e",
+    "id": "df0ed6be-c802-4ad5-9999-be1af3aaa35b",
     "term": "~階",
     "definition": "floor counter",
     "tags": [
       "counter"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f6d0b545-c8ba-4ea1-bbd1-8745a062312e",
+    "id": "9919a49d-0c7a-4c42-9eff-2dc049c36448",
     "term": "間",
     "definition": "space (between things, abstract)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "c12d2c58-bd0c-46f5-bd50-090fd92eb056",
+    "id": "77f767c5-c02f-4639-adf9-0f87a2cfd941",
     "term": "土産話　みやげばなし",
     "definition": "travel anecdote / story",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d393f30a-a43c-4514-8668-69631d1a73c4",
+    "id": "f29ed4a4-8c75-4dda-a7f6-a9d19462f9e1",
     "term": "特徴　とくちょう",
     "definition": "feature; trait",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "edda12e1-843f-4c4c-b598-c684a0123c90",
-    "term": "Nからできる<div><br></div><div>しょうゆは大豆からできます。</div>",
+    "id": "a799d3e2-b1e1-4d3e-8090-cfd61a245956",
+    "term": "Nからできるしょうゆは大豆からできます。",
     "definition": "(general thing) Is made from N (used when not immediately obvious)",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a76b6809-2b38-4bf7-b23b-16b87aeddc1f",
-    "term": "Nからできている<div><br></div><div>この口紅は貝からできています。</div>",
+    "id": "6d191db1-d65b-42a2-bbfa-3968d626c483",
+    "term": "Nからできているこの口紅は貝からできています。",
     "definition": "(specific thing) is made from N (used when not immediately obvious)",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f3cf6466-1817-487e-8f4c-903d4edfacef",
+    "id": "772e31b3-d4f8-45b4-a6b9-b73deb5eaf5b",
     "term": "口紅",
     "definition": "lipstick",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "206c2b62-9d35-413b-98ce-2647c2c73a82",
-    "term": "Nでできる<div><br></div><div>いすは木でできます。</div>",
+    "id": "ff39fa95-9fb4-41be-805a-a9222483a513",
+    "term": "Nでできるいすは木でできます。",
     "definition": "(something) is made from N (used when it’s obvious)",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d091c52c-408a-4f47-b2fa-2bc0626e3095",
-    "term": "Adj stem + さ<div><br></div><div>ふじさんの高さは3,776メートルです。</div>",
-    "definition": "noun form of adjective<div>",
+    "id": "ac5c02d1-6b17-4fd0-ac02-41101b5e7b03",
+    "term": "Adj stem + さふじさんの高さは3,776メートルです。",
+    "definition": "noun form of adjectiveMt. Fuji is 3,776 meters high.",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3def5e37-e6b1-48fd-b34f-a0033993cb9c",
+    "id": "0b8a2049-89dc-432a-b91c-b25e731343bb",
     "term": "京都府",
-    "definition": "Kyoto prefecture&nbsp;",
+    "definition": "Kyoto prefecture",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e8c6c1ed-9c31-401b-8ce0-a501ec4dd26f",
+    "id": "da538f03-24c8-4e9e-b178-f9d9e723653f",
     "term": "大阪府",
     "definition": "Osaka prefecture",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8dee9132-a30c-4a82-b3ee-2fb1a29539f1",
+    "id": "25f1735d-103a-4b6c-a4e7-330264fd5ca5",
     "term": "東京都",
     "definition": "Tokyo prefecture",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "103f4bfe-9886-4890-966f-a853b8937936",
+    "id": "eedc8af1-19d5-4a6c-8843-3da06c5e98b2",
     "term": "常識　じょうしき",
     "definition": "common sense",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "11c63add-41b0-4df7-84a0-52a294d19b28",
+    "id": "3060f0ff-892e-4f30-b245-a422aaaa4848",
     "term": "政府",
     "definition": "government",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0ab1db2f-498f-4cb4-9302-fd39ea28fe54",
+    "id": "738c3a35-7c3d-4bd3-8d32-9a9ac9ead42d",
     "term": "集中する",
     "definition": "to concentrate",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "e2173346-1187-489f-8867-8719a1e36224",
+    "id": "af9ee17d-97cc-445c-a85a-88d39cc803c1",
     "term": "~ずつ",
     "definition": "each",
     "tags": [
       "suffix"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a6de059a-3636-4b7c-b3a6-c7fe6145940d",
+    "id": "3002b1b7-ed4b-4d5b-a499-ee8629a2db58",
     "term": "部分",
     "definition": "part; section",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "bcac9068-f680-4702-817b-b6e0c498cc00",
+    "id": "83d0e01f-296d-47fd-973c-5aa9a10f9464",
     "term": "海外",
     "definition": "overseas",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2d8920f6-c9f0-4ef6-b9f0-4f0336534d1c",
+    "id": "60818d12-7ad6-44d9-98f8-45a58d9ad370",
     "term": "都会",
     "definition": "city (conceptual; e.g. ‘city life’)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8fe1e2d6-d0f8-40a6-b264-1d5f64e744fb",
+    "id": "dc2a210c-7375-424d-aa2e-86380d7384d8",
     "term": "湿度　しつど",
     "definition": "humidity",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f72a299d-b3f9-45f6-a497-61b69ce7d225",
+    "id": "d6f99bec-ea37-4f86-8dca-514ddfbef143",
     "term": "完璧　かんぺき(な)",
     "definition": "perfect; flawless",
     "tags": [
       "adjective",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "481c28ba-f348-4534-9f2b-f66f476f8852",
+    "id": "a2da36da-c913-4e41-bae0-0f84e89cf671",
     "term": "くだけた",
     "definition": "relaxed; informal",
     "tags": [
       "adjective",
       "irregular"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "24f45c56-136e-4d4c-9b66-e19b86a81a0d",
+    "id": "a1ce4a64-62ae-4d6c-a325-11089d6044bc",
     "term": "丁寧　ていねい(な)",
     "definition": "polite",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "43268900-983d-4a60-b884-f458ba04c731",
-    "term": "使い分ける<div>使い分け(N)</div>",
+    "id": "6ab32d88-a9a8-4f96-88e1-c4860a805420",
+    "term": "使い分ける使い分け(N)",
     "definition": "to use different things properly according to situation",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a8a929f8-2700-4d1f-a138-eb74a18efc27",
+    "id": "94a741fe-554f-4d35-84a0-04227b2ec7bd",
     "term": "スピーチレベル",
     "definition": "level of politeness in speech",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2401e7b8-ae92-4a52-8d08-0e0348668f0f",
+    "id": "5e77fab6-0e2c-4c98-b623-edf175b0e1f3",
     "term": "スピーチスタイル",
     "definition": "speech style",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2c81fe33-07d8-419f-a642-56646e322ff6",
+    "id": "c5dae4c1-6789-403e-8460-7d4c6d3a6dfe",
     "term": "文末",
     "definition": "the end of a sentence",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d80ea174-f58f-42d8-b81e-725416985213",
+    "id": "5de16bf6-acf5-420a-867a-007534bb6ff3",
     "term": "(~に/が) 表れる",
     "definition": "to appear / become evident (figuratively)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "cc2f14b0-d028-46dc-ad08-0ed6e5101f86",
+    "id": "b167bbbc-7b8d-4906-8a90-a196741047f1",
     "term": "(~に/が) 現れる",
     "definition": "to appear; to show up (physically)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7fabf295-5a7f-4ddc-892c-3248dab052cc",
+    "id": "72d0fb5f-f069-4c9c-82ed-cf56f7d7c06b",
     "term": "適切　てきせつ(な)",
     "definition": "suitable; precise",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3c60888b-74b7-4530-9ea6-f7d46a47fb71",
+    "id": "cb86fd96-81a4-4787-8f8d-7631593da2b0",
     "term": "自然に",
     "definition": "naturally",
     "tags": [
       "adverb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "fa712bfd-f57e-4d93-8ebf-0221455fab29",
+    "id": "90ca570c-8c9d-43af-bda6-724560b6d1e7",
     "term": "場面",
     "definition": "scene",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "28af359b-0f07-4abe-9afa-73134e779cbf",
+    "id": "8eae4488-ca1e-45de-91d6-23535b53b04d",
     "term": "観察する",
     "definition": "to observe",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "172c9670-a4fa-4be8-bad1-2d43dd3bdcce",
+    "id": "8bc4d656-4936-4a9b-960b-7fb219a7daee",
     "term": "年齢　ねんれい",
     "definition": "age (of a person)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8b046874-16a4-4be9-aa50-07fafcd324eb",
+    "id": "c70d5ce9-d7be-478d-a934-2ff834d296b9",
     "term": "男性",
     "definition": "young man",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5a3ce9a5-7eb4-4efd-97a3-24bd41510fbe",
+    "id": "eafab892-dfe8-4d89-b3dd-8ca848892022",
     "term": "俺",
     "definition": "I (more casual than 僕)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "cdbb5b73-8b57-4fc6-a0f6-f4d493299f3b",
+    "id": "e0a6f3d3-1011-4bed-833b-53584e00c989",
     "term": "めっちゃ",
     "definition": "very (colloquial for とても)",
     "tags": [
       "adverb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "03704a1a-4825-4eca-a2ab-8f584f3420a9",
+    "id": "3b095898-ca4b-4cbc-91a8-b3774a5de82d",
     "term": "うまいやろう",
     "definition": "Kanazawa dialect for おいしいだろう",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "8300ffd5-e6a2-4b27-b370-cf1028dd2690",
+    "id": "a733302c-3125-4647-b85f-b64acf727690",
     "term": "随分　ずいぶん",
     "definition": "a lot; very much (more than expected)",
     "tags": [
       "adverb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1f2f1a1a-8769-44d2-a7c9-a73ee16eaafe",
+    "id": "430aae08-d4e3-4cbd-8c11-ca65045a0d78",
     "term": "恋人",
     "definition": "boyfriend / girlfriend / lover",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "66a7eab5-8523-4b9b-a906-d14e29b98f99",
+    "id": "0b1e5c59-56df-444b-bc8c-5ab6d2a1babc",
     "term": "男女",
     "definition": "man and woman",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4ef20656-855d-49fd-a23f-260f3218bef0",
-    "term": "NはNPの一つです<div><br></div><div>ラーメンは私が大好きな食べ物の一つです。</div>",
-    "definition": "N is one of (NP) (where N is not a person)<div>",
+    "id": "678c176f-15e6-405d-a299-1042154f4359",
+    "term": "NはNPの一つですラーメンは私が大好きな食べ物の一つです。",
+    "definition": "N is one of (NP) (where N is not a person)Ramen is one of my favorite foods.",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5dff1524-8c1d-49cc-851c-bf1c57237a86",
-    "term": "(Person)はNPの一人です<div><br></div><div>トムさんは選べたの一人です。</div>",
-    "definition": "(Person) is one of (NP)<div>",
+    "id": "4369c31c-b86e-4a9b-81fd-a6aa0e1cd976",
+    "term": "(Person)はNPの一人ですトムさんは選べたの一人です。",
+    "definition": "(Person) is one of (NP)\nTom is one of the chosen people.",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "2eb964c4-462c-454f-901e-bba9369851ab",
-    "term": "<div>verb / i-adj: negative form of base<br></div><div>noun / na-adj: で</div><div>then なければ or なくては<br></div><div>then いけません or なりません</div><div></div>",
-    "definition": "grammar point for {have to / must / should} in FORMAL<div>-do not use for suggestion</div>",
+    "id": "9c3d946f-c4a7-45f5-aa81-96a6af3ba9fb",
+    "term": "verb / i-adj: negative form of basenoun / na-adj: でthen なければ or なくてはthen いけません or なりません",
+    "definition": "grammar point for {have to / must / should} in FORMAL-do not use for suggestion",
     "tags": [
       "grammar",
       "sentence"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d2cc3626-f7b8-42fb-94b3-7fc32d203f1d",
-    "term": "<div>negative form of base, then</div>\n<div>なきゃなんない</div><div>or なくちゃなんない</div>\n<div></div><div>\n</div>",
-    "definition": "grammar point for {have to / must / should} in CASUAL<div>-do not use for suggestion</div>",
+    "id": "91ab56fd-0cf1-4e76-b306-8d8dbd0bd98a",
+    "term": "negative form of base, then\nなきゃなんないor なくちゃなんない",
+    "definition": "grammar point for {have to / must / should} in CASUAL-do not use for suggestion",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0597a682-7ef7-409b-aff8-9e12fefc8117",
-    "term": "NPではなくて、NP.<div><br></div><div>先生には、「じゃあ、また」ではなくて、「失礼します」と言わなくてはいけませんよ。</div>",
-    "definition": "not A, but B (grammar) (formal)<div>",
+    "id": "c3b8d478-e35f-4153-abaa-b57ef9f0cf11",
+    "term": "NPではなくて、NP.先生には、「じゃあ、また」ではなくて、「失礼します」と言わなくてはいけませんよ。",
+    "definition": "not A, but B (grammar) (formal)to your teacher, you shouldn’t say ‘see ya,’ but rather ‘I must go now.’",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "db7dc6e8-9f1a-4fba-bbbe-8952454c9f06",
-    "term": "NPじゃなくて、NP<div><br></div><div>いえ、日本語の授業はここじゃなくて、となりの教室だよ。</div>",
-    "definition": "Not A, but B (grammar) (casual)<div>",
+    "id": "9c4619e6-08b7-4203-aed1-f7c29e64df84",
+    "term": "NPじゃなくて、NPいえ、日本語の授業はここじゃなくて、となりの教室だよ。",
+    "definition": "Not A, but B (grammar) (casual)No, Japanese class isn’t here, but in the next classroom.",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "ad751ad5-7ffe-434c-b905-ba464c854c03",
-    "term": "Vplain ~必要がある<div><br></div><div>この問題について考える必要があります。</div>",
-    "definition": "there is a need to (V)<div>it is necessary to (V)</div><div>",
+    "id": "60fae6d3-418f-4a76-a9c0-b9031981d174",
+    "term": "Vplain ~必要があるこの問題について考える必要があります。",
+    "definition": "there is a need to (V)it is necessary to (V)We need to think about this problem.",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a485630b-2247-4222-bee0-8c9a29ffe990",
+    "id": "144c2455-ce38-4efc-80b8-342e3349c85a",
     "term": "V(plain) ~必要はない　-必要はありません",
-    "definition": "there is no need to (V)<div>it is not necessary to (V)</div>\n<div>",
+    "definition": "there is no need to (V)it is not necessary to (V)\n\nYou don’t need to worry.",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4e5f7e60-ee8b-49ae-bafa-a73340481ee6",
-    "term": "Xにとって<div><br></div><div>空気と水は人や動物にとってぜったいに必要なものです。</div>",
-    "definition": "something/someone is important, necessary, good, difficult etc. from the standpoint of X<div>",
+    "id": "389b9e57-d745-49fc-b137-2c9a92174860",
+    "term": "Xにとって空気と水は人や動物にとってぜったいに必要なものです。",
+    "definition": "something/someone is important, necessary, good, difficult etc. from the standpoint of XAir and water are absolutely essential for humans, animals, and more.",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "88598bde-2d0b-41c4-9334-ffeda8029157",
-    "term": "Nのために<div><br></div><div>父は家族にためにいっしょけんめい働いている。</div>",
-    "definition": "for the sake of N,<div>",
+    "id": "30cd70f2-8534-4712-bcde-ed7d133e33d9",
+    "term": "Nのために父は家族にためにいっしょけんめい働いている。",
+    "definition": "for the sake of N,For the sake of the family, the father works with all his might. (casual)",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a50e60e9-c9bd-4897-96c2-6d73ed6d8ba1",
+    "id": "724811b7-390b-449f-a9fd-7d0cfc44e5ac",
     "term": "野良猫",
     "definition": "stray cat",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "27313928-d954-4093-a349-4b878c6358a4",
+    "id": "b29b4758-26b6-4161-a0c5-e301f3cc4476",
     "term": "遅れ",
     "definition": "lag; falling-behind",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "efdca516-b7f1-4617-b7c4-5aafbfa828a6",
+    "id": "2b7a6f8d-32ba-41e6-b8c7-f29e19bf896e",
     "term": "遅れそうです",
     "definition": "It looks like I might be running late.",
     "tags": [
       "sentence"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "eb5e4c28-0100-4e59-8bbd-599b5270b5c8",
+    "id": "3c85c26b-a571-46cb-b8a6-5732af199b61",
     "term": "ケータイ",
     "definition": "portable phone (umbrella term that includes smartphones)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "89630230-d526-4872-8506-a0b78c434391",
+    "id": "43ef8f2e-7ef5-45aa-b2a8-574dbaea4a22",
     "term": "面白い",
     "definition": "interesting; funny",
     "tags": [
       "adjective"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "a52b4470-2a3f-4566-9aa5-5b0f98d0bfda",
+    "id": "3cd009c9-9977-4138-8f0d-5306ccbbac76",
     "term": "(person に) (message を) 連絡する",
     "definition": "to get in contact (with)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "95668367-1c37-4bd9-b600-44e80757c46a",
+    "id": "4d9c106d-45cb-48d2-bcad-bfd40b0cda81",
     "term": "お願い (noun)",
     "definition": "request; favor",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f750ce19-3618-4a46-aec7-67523ba01b03",
+    "id": "0c00be63-37c0-4108-81c2-27ed515a54a4",
     "term": "課長",
     "definition": "section chief",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "4c46944b-0a78-4c01-bb6f-e231c4188a15",
+    "id": "c639977f-0cfc-4dba-86bb-7abd1e6b1b1e",
     "term": "~過ぎ",
     "definition": "past; after (N)",
     "tags": [
       "noun",
       "suffix"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "26a3cf3c-715e-4662-9501-e7ceac4e3673",
-    "term": "(noun が) (intransitive V) ~てある<div><br></div><div>窓が開けてある。</div>",
-    "definition": "verb ending for result of an intentional action&nbsp;<div>",
+    "id": "f42de6aa-bb56-404a-b49b-504c6a91fc3a",
+    "term": "(noun が) (intransitive V) ~てある窓が開けてある。",
+    "definition": "verb ending for result of an intentional actionthe window is left open.",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "96cbf824-27e3-41ed-8e80-c7c84b46b771",
+    "id": "73c5cf47-a8d3-44ef-879b-7c8058549735",
     "term": "そりゃ",
     "definition": "casual contraction for それは",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6bcdae5c-22e9-4b81-bd6d-ed5b31f5ff15",
+    "id": "a29fed08-5df7-407b-9b19-138f07b343dc",
     "term": "よくできる",
     "definition": "to be well made",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "5f6b9932-93ef-4236-aca8-abdbbee5426f",
-    "term": "(adj) ~方<div><br></div><div>あ！きれいな方のお姉ちゃんだ！</div>",
-    "definition": "the (adj) one<div>",
+    "id": "27339f00-e948-460f-984b-b9035141ea38",
+    "term": "(adj) ~方あ！きれいな方のお姉ちゃんだ！",
+    "definition": "the (adj) oneAh! The pretty sister!",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "7e5c64cb-9c06-4c55-8c79-8dc3830ae93b",
+    "id": "922a48a2-48b7-4504-a7eb-1b7172a01161",
     "term": "一言",
     "definition": "a few words; something (to say)",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6d13760e-ed00-4fc0-97cc-f9a0ecbc5c55",
+    "id": "a57f54a6-fc6e-45a0-9a49-70c60144cac7",
     "term": "~てはいけない",
     "definition": "must not (V); may not (V)",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "747366f1-2efd-4513-b984-cdef9ce01f17",
+    "id": "d4da689e-a1c0-4590-9ba3-f7a98f4b71de",
     "term": "デタラメ (な)",
-    "definition": "-nonsense; bullshit<div>-random; unsystematic</div>",
+    "definition": "-nonsense; bullshit-random; unsystematic",
     "tags": [
       "adjective",
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "44e797a9-1902-4b97-a41d-8eb66dc7d384",
-    "term": "生物学",
-    "definition": "biology",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "d47a9645-e221-4ccb-8a45-3653a53550c3",
-    "term": "また、~<div><br></div><div>この本は面白く、また、生物学の勉強にもなります。</div>",
-    "definition": "also; additionally (sentence) (formal)<div>",
+    "id": "fab30626-e60a-49ca-9d8c-6bad5e163470",
+    "term": "また、~この本は面白く、また、生物学の勉強にもなります。",
+    "definition": "also; additionally (sentence) (formal)This book is interesting, and it's also a good way to learn biology.",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "096738c1-865c-469e-9feb-f84a9c3ad15a",
-    "term": "<div>(plain V or A-i)し、</div><div>(plain N or A-Na) だし、</div><div><br></div>日本語は難しいし、漢字も多いし、大変です。",
-    "definition": "Suffix for listing multiple reasons, or one reason with implication of more<div>",
+    "id": "a1764994-ce88-4b26-a5c1-30880b3abdeb",
+    "term": "(plain V or A-i)し、(plain N or A-Na) だし、日本語は難しいし、漢字も多いし、大変です。",
+    "definition": "Suffix for listing multiple reasons, or one reason with implication of moreJapanese is difficult, and there are a lot of kanji, so it’s tough.",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "aeccb127-5ed5-46fd-a9c1-1db2734a78e5",
+    "id": "a990e591-c83c-4b7b-b511-54d0175a6153",
     "term": "現金",
     "definition": "cash",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "0daddc67-53ef-4014-b158-1ddeb05b5d7a",
-    "term": "Xの代わりに<div><br></div><div>何かを買った時、現金やカードの代わりにスマホで払う人がふえている。</div>",
-    "definition": "instead of (X), (where X is used under normal circumstances)<div>",
+    "id": "af1595f2-1da0-4723-a942-41dd23cda7e8",
+    "term": "Xの代わりに何かを買った時、現金やカードの代わりにスマホで払う人がふえている。",
+    "definition": "instead of (X), (where X is used under normal circumstances)When buying something, the number of people who pay with their smartphones instead of cash or cards is increasing.",
     "tags": [
       "grammar"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "c4e65057-3681-4194-b1d3-2eef0b2e1d3b",
-    "term": "<div>AかBか</div><div><br></div>私はびじゅつは分からないので、この絵が上手か上手じゃないかよく分からない。",
-    "definition": "<div>whether A or B; either A or B</div><div>",
+    "id": "2470cb79-22ba-43fc-be26-21334c686207",
+    "term": "AかBか私はびじゅつは分からないので、この絵が上手か上手じゃないかよく分からない。",
+    "definition": "whether A or B; either A or BSince I don't understand art, I can't really tell whether this painting is good or not.",
     "tags": [
       "grammar",
       "sentence"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b769dc96-4bb4-4ffe-ab06-6e0fdae61066",
+    "id": "65d6dc1b-9d1c-4526-81f2-9f6e7f91fd3a",
     "term": "教室",
     "definition": "classroom",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d4988bde-6e6f-42e8-95b4-fc84881f405d",
+    "id": "ed9e7de5-9e97-4a27-a71c-aae3c0e52c02",
     "term": "クーラー",
-    "definition": "cooling unit&nbsp;",
+    "definition": "cooling unit",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d48f69b8-9df3-4760-a8b0-4d987b5ce919",
+    "id": "143ca493-e210-4bfc-b308-4ed09977f975",
     "term": "効く",
     "definition": "to work (something が); to act (on に)",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "02d18d19-9a9f-41cc-9fa2-a27ed9bef74e",
+    "id": "90735b65-37e6-418a-ba3e-013e49465250",
     "term": "冷え性",
     "definition": "sensitivity to cold",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "b97da5fa-30fc-49e8-82db-17a737edeead",
+    "id": "a997b3b4-a5d6-4ac0-912c-1ae8fa910435",
     "term": "天井",
     "definition": "ceiling",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "3c035486-e735-459e-8470-5ac9a7bb8b6d",
+    "id": "7ae0d07b-3763-48b5-ba28-f38b0eacd093",
     "term": "のどが渇いた　のどがかわいた",
     "definition": "I’m thirsty",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "d18e793e-4cdc-4eee-9409-e7a1e0debada",
+    "id": "cb85e0cb-88c9-40e7-a867-8a02bd5b1a50",
     "term": "なんでやねん",
     "definition": "what the hell?",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "1e01235a-1de9-4272-b2da-947c989405d7",
+    "id": "e48800c8-f7db-48fa-b302-9f8205812a0e",
     "term": "未来",
     "definition": "future",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "9216e0b4-434d-410d-b249-7367ab27cd1a",
+    "id": "a5b2fee7-1903-42ab-8cef-06b11d2eb043",
     "term": "どんぶらこ",
     "definition": "peach floating on river (onomatopoeia)",
     "tags": [
       "onomatopoeia"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "6c0b79c9-fda5-4000-a1a6-dc2bff2d434f",
+    "id": "273d2c9b-4125-4cd1-a89f-b7bbb607da58",
     "term": "負け犬",
     "definition": "loser",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "03a02231-a8c1-43ac-8111-2a23b1a98eb9",
+    "id": "b2f405c4-eb96-4941-8ad1-61d8fb557c09",
     "term": "国際",
     "definition": "international",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "f8cd7443-e6b3-46b0-bfdc-e6e0b0a6354d",
+    "id": "f2e98ab6-4c2f-46ed-a3af-22021a7533c9",
     "term": "姉妹都市",
     "definition": "sister city",
     "tags": [
       "noun"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "c291b3b4-9d08-4e6c-925a-4e4a18cd998b",
+    "id": "c06f38c0-4ada-4645-a08e-1745815e8e93",
     "term": "何よりも、",
     "definition": "most importantly,",
     "tags": [
       "expression"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
   },
   {
-    "id": "19e7cd6e-aa7c-4633-be03-30c52b63da22",
+    "id": "f8bcf384-93ab-4530-8cea-f36e872338ad",
+    "term": "生物学",
+    "definition": "biology",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "f8e6f2a0-387c-40e5-be92-121688ccb373"
+  },
+  {
+    "id": "037e9b91-1be2-4b4c-9fb7-d64a8d8a0799",
+    "term": "Test",
+    "definition": "Hello",
+    "tags": [
+      "noun"
+    ]
+  },
+  {
+    "id": "2682f181-dc9a-48ec-a251-c8d16cdaabc8",
+    "term": "世界観",
+    "definition": "-setting (of a fictional work)-worldview",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "d1486b88-7462-4ed6-93d5-5026d08e0cce"
+  },
+  {
+    "id": "8fdb0024-f4e9-4c0e-859c-bba4580f4598",
+    "term": "(V)~ておく",
+    "definition": "to (V) ahead of time",
+    "tags": [
+      "grammar"
+    ],
+    "ankiPackage": "d1486b88-7462-4ed6-93d5-5026d08e0cce"
+  },
+  {
+    "id": "7ec3fafe-5b5b-4350-99ba-14928e9f64c8",
     "term": "(X) を (Y) に似せる",
     "definition": "to make X resemble Y",
     "tags": [
       "verb"
     ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "ankiPackage": "d1486b88-7462-4ed6-93d5-5026d08e0cce"
   },
   {
-    "id": "4c71fc75-1b0e-4628-b31f-104c83c0ae1c",
-    "term": "(V)~ておく",
-    "definition": "to (V) ahead of time&nbsp;",
-    "tags": [
-      "grammar"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "c553b473-7333-4e98-878e-ae9d6a1d73f4",
-    "term": "世界観",
-    "definition": "-setting (of a fictional work)<div>-worldview</div>",
+    "id": "6d997e19-2e65-4691-a774-dd36f8893f1e",
+    "term": "Test",
+    "definition": "TryAgain",
     "tags": [
       "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "2fe3dff6-2190-4b60-b904-c310bd23be06",
-    "term": "rojo",
-    "definition": "red",
-    "tags": []
-  },
-  {
-    "id": "218e4db9-617d-4afc-8665-05f6b984cadb",
-    "term": "telephone pole",
-    "definition": "電柱",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "29311013-7f16-4689-9aec-f77b187ea055",
-    "term": "daughter",
-    "definition": "娘",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "12676305-4ea2-4498-9880-4db078b21146",
-    "term": "something/someone like that",
-    "definition": "それらしい",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "d21994fa-2671-4201-93a4-93a373f2ce6f",
-    "term": "Guy, person",
-    "definition": "奴",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "c8461d5c-062e-4f76-a6cd-f3b3a92b8a75",
-    "term": "Area, vicinity",
-    "definition": "辺",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "346f3d61-2f95-4d97-b657-1a5d67434cde",
-    "term": "(spoken) line",
-    "definition": "台詞",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "43e7fc55-8138-467a-b8fd-a4ed2dc36f17",
-    "term": "素直(な) すなお(な)",
-    "definition": "obedient, honest, upfront",
-    "tags": [
-      "adjective"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "91b8a543-d414-41e3-935d-885fb2f27517",
-    "term": "気持ち",
-    "definition": "feeling, mood, state of mind",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "e820a303-e8a1-40ec-9bb9-b292067d7a54",
-    "term": "答える",
-    "definition": "to answer",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "6b08b830-adcd-436d-8e99-49254ca167a9",
-    "term": "用意",
-    "definition": "preparation, arrangements",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "887ff0c2-7bdd-4a09-986a-011d1727766e",
-    "term": "真っ暗",
-    "definition": "pitch black",
-    "tags": [
-      "adjective"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "a9ba601e-ea67-42f9-a6f7-1e7206557b31",
-    "term": "閉じ込める",
-    "definition": "to lock up, imprison",
-    "tags": [
-      "verb"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "2603a19e-e996-4397-a086-543a7030d456",
-    "term": "うれしい",
-    "definition": "happy from something sudden",
-    "tags": [
-      "adjective"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "e7f5f319-8f83-4a1a-b363-227c3d2285fb",
-    "term": "どうやら",
-    "definition": "possibly, apparently, seemingly",
-    "tags": [
-      "adverb"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "aa882f49-1fef-4b17-8fab-85b8abb01e38",
-    "term": "おだやか (な)",
-    "definition": "calm, quiet, peaceful",
-    "tags": [
-      "adjective"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "68391c14-97ff-41b5-83b4-bd45d349503f",
-    "term": "気持ちいい",
-    "definition": "feeling good",
-    "tags": [
-      "adjective"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "76a0bd0c-b305-4e42-ac3c-e3e1825a4d3e",
-    "term": "たしかに",
-    "definition": "certainly, that’s true (agreement)",
-    "tags": [
-      "expression"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "133f0a6a-cd88-439d-beb9-c4a5751d9a90",
-    "term": "このまま",
-    "definition": "at this rate",
-    "tags": [
-      "expression"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
-  },
-  {
-    "id": "52e06799-8f40-45a8-8d89-bca8ebbee7c6",
-    "term": "持ち物",
-    "definition": "one’s belongings (bag menu)",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+    ]
   }
 ]

@@ -24,6 +24,8 @@ export interface CardRecord {
   ankiPackage?: string;
 }
 
+const HTML_TERMS_TO_REMOVE: string[] = ["<br>", "<div>", "</div>", "&nbsp;"];
+
 // A normalized card used by custom cards and imported Anki notes alike.
 export class Card {
   //Stable identifier for editing, deleting, and storing this card
@@ -53,14 +55,26 @@ export class Card {
       throw new Error("A card definition cannot be empty.");
     }
 
+    let tempTerm: string = term;
+    let tempDef: string = definition;
+    const tempTags: string[] = [...tags];
+
+    for (const html_term of HTML_TERMS_TO_REMOVE) {
+      tempTerm = tempTerm.replaceAll(html_term, "");
+      tempDef = tempDef.replaceAll(html_term, "");
+      for (let i = 0; i < tempTags.length; ++i) {
+        tempTags[i] = tempTags[i].replaceAll(html_term, "");
+      }
+    }
+
     // Trim display fields so stored cards do not retain accidental outer spaces.
     this._id = crypto.randomUUID();
-    this.term = term.trim();
-    this.definition = (definition.split("<br>")[0] ?? "").trim();
+    this.term = tempTerm.trim();
+    this.definition = tempDef.trim();
     this.ankiPackage = ankiPackage;
 
     // Keep tags unique and non-empty, and store a new array owned by this card.
-    this.tags = [...new Set(tags.map((tag) => tag.trim()).filter(Boolean))];
+    this.tags = [...new Set(tempTags.map((tag) => tag.trim()).filter(Boolean))];
   }
 
   /**
@@ -112,6 +126,10 @@ export class Card {
 
   public toString(): string {
     return `Card(id: ${this.id}, term: ${this.term}, definition: ${this.definition}, tags: ${this.tags.join(", ")})`;
+  }
+
+  public addTag(tag: string) {
+    this.tags.concat(tag);
   }
 }
 

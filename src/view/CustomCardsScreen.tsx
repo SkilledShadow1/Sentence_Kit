@@ -12,7 +12,6 @@ export interface CustomCardData {
 interface CustomCardsScreenProps {
   cards: CustomCardData[];
   tagOptions: string[];
-  filterTagOptions?: string[];
   onBack: () => void;
   onAddCard: (card: NewCustomCardData) => void;
   onDeleteCard: (id: string) => void;
@@ -22,7 +21,6 @@ interface CustomCardsScreenProps {
 export default function CustomCardsScreen({
   cards,
   tagOptions,
-  filterTagOptions,
   onBack,
   onAddCard,
   onDeleteCard,
@@ -58,7 +56,7 @@ export default function CustomCardsScreen({
           >
             ⬅︎
           </button>
-          <h1>Custom Cards</h1>
+          <h1>Cards</h1>
         </div>
         <button
           className="custom-cards-add-button"
@@ -89,7 +87,7 @@ export default function CustomCardsScreen({
           onChange={(event) => setSelectedTags(event.target.value)}
         >
           <option value="all">All Tags</option>
-          {(filterTagOptions ?? tagOptions).map((tag) => (
+          {tagOptions.map((tag) => (
             <option key={tag} value={tag}>
               {tag}
             </option>

@@ -1,7 +1,15 @@
 // Represents a category of flashcards.
 
-import { TypedCard, type Card } from "./Card";
-import type { SKCollection } from "./SKCollection";
+import { TypedCard, type Card } from "./Card.ts";
+import type { SKCollection } from "./SKCollection.ts";
+
+// Serializable component data used when saving and restoring components.
+export interface ComponentRecord {
+  id: string;
+  name: string;
+  tags: string[];
+  type: "word" | "grammar";
+}
 
 // Has a name and a list of tags, can get a random flashcard that fits that amount of flags.
 export class Component {
@@ -35,6 +43,21 @@ export class Component {
   // Removes a tag.
   public removeTag(a: string) {
     this.tags.delete(a);
+  }
+
+  /** Restore a component while preserving the ID stored with it. */
+  public static fromRecord(record: ComponentRecord): Component {
+    return new Component(record.name, record.tags, record.type, record.id);
+  }
+
+  /** Create a plain serializable copy of this component for persistence. */
+  public toRecord(): ComponentRecord {
+    return {
+      id: this.id,
+      name: this.name,
+      tags: [...this.tags.keys()],
+      type: this.type,
+    };
   }
 
   // Generate a flashcard from SKCollection that corresponds to the tags on this component.

@@ -22,7 +22,7 @@ import { createContext, useContext, useEffect, useState } from "react";
 import { Card, TypedCard } from "../model/Card";
 import { Component } from "../model/Component";
 import { SKCollection } from "../model/SKCollection";
-import { AnkiApiClient } from "../repository/AnkiApiClient";
+import { AnkiApiClient, ComponentApiClient } from "../repository/AnkiApiClient";
 import { AnkiFileReader } from "../repository/AnkiPackConnector.ts";
 
 export const SCREEN_STATES = ["Login", "Components", "Practice"] as const;
@@ -218,9 +218,7 @@ export function useSentenceKitContext(): SentenceKitController {
  */
 async function syncRepositoryCards(collection: Card[], knownRemote?: Card[]): Promise<number> {
   const remote = knownRemote ?? (await AnkiApiClient.getCards());
-  const missing = collection.filter(
-    (card) => !remote.some((existing) => existing.Equals(card)),
-  );
+  const missing = collection.filter((card) => !remote.some((existing) => existing.Equals(card)));
 
   if (missing.length > 0) {
     await AnkiApiClient.addCards(missing);
@@ -231,7 +229,30 @@ async function syncRepositoryCards(collection: Card[], knownRemote?: Card[]): Pr
 }
 
 /**
-  
+ * Make sure every component in `components` also exists in the server
+ * repository. Never deletes anything.
+ * @param knownRemote Already-fetched repository components, to avoid a second GET.
+ * @returns How many components had to be restored.
+ */
+async function syncRepositoryComponents(
+  components: Component[],
+  knownRemote?: Component[],
+): Promise<number> {
+  const remote = knownRemote ?? (await ComponentApiClient.getComponents());
+  const missing = components.filter(
+    (component) => !remote.some((existing) => existing.id === component.id),
+  );
+
+  if (missing.length > 0) {
+    await ComponentApiClient.addComponents(missing);
+    console.log(`Restored ${missing.length} component(s) missing from the repository.`);
+  }
+
+  return missing.length;
+}
+
+/**
+
  */
 export function useDesign(): SentenceKitController {
   const actions: ModelActions = {
@@ -307,6 +328,41 @@ export function useDesign(): SentenceKitController {
     window.addEventListener("focus", handleFocus);
     return () => window.removeEventListener("focus", handleFocus);
   }, [CurrentAnkiFile]);
+
+  // Load the persisted components from the server on startup.
+  useEffect(() => {
+    ComponentApiClient.getComponents().then(
+      (components) => {
+        setCurrentComponents((previous) => {
+          const next = new Map(previous);
+          for (const component of components) {
+            if (!next.has(component.id)) next.set(component.id, [1, component]);
+          }
+          const localComponents = [...next.values()].map(([, component]) => component);
+          // Re-save any local components the repository is missing (e.g. deleted file).
+          void syncRepositoryComponents(localComponents, components).catch((error) =>
+            console.error("Failed to sync component repository:", error),
+          );
+          return next;
+        });
+      },
+      (error) => console.error("Failed to load components from server:", error),
+    );
+  }, []);
+
+  // If the repository file is deleted while the app is open, re-save the
+  // in-memory components when the user returns to the page.
+  useEffect(() => {
+    const handleFocus = () => {
+      const localComponents = [...CurrentComponents.values()].map(([, component]) => component);
+      void syncRepositoryComponents(localComponents).catch((error) =>
+        console.error("Failed to sync component repository:", error),
+      );
+    };
+
+    window.addEventListener("focus", handleFocus);
+    return () => window.removeEventListener("focus", handleFocus);
+  }, [CurrentComponents]);
 
   /**
    * Apply a change to a copy of CurrentComponents and save the copy as the new state.
@@ -386,6 +442,10 @@ export function useDesign(): SentenceKitController {
     const newCards = CurrentAnkiFile.getCards().filter(
       (card) => !previousCards.some((previous) => previous.Equals(card)),
     );
+
+    for (const card of newCards) {
+      card.addTag(APIFile.name);
+    }
     console.log(`Imported ${newCards.length} cards.`);
 
     //Saving to the server is separate; if it fails, the import itself still worked
@@ -401,6 +461,10 @@ export function useDesign(): SentenceKitController {
     updateComponents((components) => {
       components.set(component.id, [1, component]);
     });
+
+    ComponentApiClient.addComponent(component).catch((error) =>
+      console.error("Failed to save component:", error),
+    );
   }
 
   function handleEditComponent(
@@ -414,6 +478,10 @@ export function useDesign(): SentenceKitController {
       const count = components.get(compUID)?.[0] ?? 1;
       components.set(compUID, [count, newComponent]);
     });
+
+    ComponentApiClient.updateComponent(newComponent).catch((error) =>
+      console.error("Failed to update component:", error),
+    );
   }
 
   function handleSetComponentCount(id: string, quantity: number): boolean {
@@ -435,6 +503,10 @@ export function useDesign(): SentenceKitController {
     updateComponents((components) => {
       components.delete(compUID);
     });
+
+    ComponentApiClient.deleteComponent(compUID).catch((error) =>
+      console.error("Failed to delete component:", error),
+    );
   }
 
   async function handleCreateCustomCard(

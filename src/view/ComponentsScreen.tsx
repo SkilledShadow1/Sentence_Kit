@@ -63,6 +63,14 @@ export default function ComponentsScreen({
     setEditingComponentId(null);
   };
 
+  const handleDeleteComponent = () => {
+    if (editComponentId !== null) {
+      actions.deleteComponent(editComponentId);
+    }
+    setIsPopupOpen(false);
+    setEditingComponentId(null);
+  };
+
   const componentList = [...CurrentComponents.entries()].map(([id, [count, component]]) => ({
     id,
     count,
@@ -72,19 +80,18 @@ export default function ComponentsScreen({
     color: actions.colorFor(component.id),
   }));
 
-  const tagOptions = [...new Set(componentList.flatMap((component) => component.tags))];
-
-  const filterTagOptions = [
-    ...new Set([...tagOptions, ...customCards.flatMap((card) => card.tags)]),
-  ];
+  // The tags offered as suggestions (when adding/editing a card or building a
+  // component) are the tags actually used on card data, not component data:
+  // components are built by picking from tags that exist on cards, not the
+  // other way around.
+  const cardTagOptions = [...new Set(customCards.flatMap((card) => card.tags))];
 
   return (
     <>
       {showCustomCards ? (
         <CustomCardsScreen
           cards={customCards}
-          tagOptions={tagOptions}
-          filterTagOptions={filterTagOptions}
+          tagOptions={cardTagOptions}
           onBack={() => setShowCustomCards(false)}
           onAddCard={(newCard) =>
             actions.createCustomCard(newCard.term, newCard.definition, newCard.tags)
@@ -100,7 +107,7 @@ export default function ComponentsScreen({
             <h1>Components</h1>
             <div className="components-screen-header-buttons">
               <button data-tour="custom-cards" onClick={() => setShowCustomCards(true)}>
-                Custom Cards...
+                Cards
               </button>
               <button data-tour="import-file" onClick={() => fileInputRef.current?.click()}>
                 Import File
@@ -110,7 +117,13 @@ export default function ComponentsScreen({
                   </span>
                 )}
               </button>
-                <button onClick={onLogout} disabled={true} style={{ opacity: 0.5, cursor: 'not-allowed' }}>Logout ⏻</button>
+              <button
+                onClick={onLogout}
+                disabled={true}
+                style={{ opacity: 0.5, cursor: "not-allowed" }}
+              >
+                Logout ⏻
+              </button>
               <input
                 type="file"
                 accept=".apkg,.json"
@@ -175,6 +188,7 @@ export default function ComponentsScreen({
 
           {isPopupOpen && (
             <EditComponentsScreen
+              tagOptions={cardTagOptions}
               onClose={() => {
                 setIsPopupOpen(false);
                 setEditingComponentId(null);
@@ -184,6 +198,7 @@ export default function ComponentsScreen({
                 }
               }}
               onDone={editComponentId !== null ? handleEditComponent : handleAddComponent}
+              onDelete={handleDeleteComponent}
               initialData={
                 editComponentId !== null
                   ? (() => {

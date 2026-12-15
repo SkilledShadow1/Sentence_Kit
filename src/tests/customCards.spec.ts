@@ -31,7 +31,11 @@ test.describe("Unit: custom card model", () => {
   test("F10: a filled-out card is added to the user's custom cards", () => {
     const collection = SKCollection.getInstance();
     const id = uniqueId();
-    const card = new Card({ term: `term-${id}`, definition: `definition-${id}`, tags: [`tag-${id}`] });
+    const card = new Card({
+      term: `term-${id}`,
+      definition: `definition-${id}`,
+      tags: [`tag-${id}`],
+    });
 
     expect(collection.addCard(card).status).toBe("added");
 
@@ -104,10 +108,12 @@ test.describe("Custom Card screen", () => {
     await expect(shown.locator(".custom-card-component-tags span")).toHaveText(card.tags);
 
     // It is in the database...
-    await expect.poll(() => repository.find(card.term)).toMatchObject({
-      definition: card.definition,
-      tags: card.tags,
-    });
+    await expect
+      .poll(() => repository.find(card.term))
+      .toMatchObject({
+        definition: card.definition,
+        tags: card.tags,
+      });
     // ...and still shown after a fresh load.
     await page.reload();
     await openCustomCards(page);
@@ -247,7 +253,9 @@ test.describe("Persistence after signing back in", () => {
 });
 
 test.describe("Tutorial for new accounts", () => {
-  test("F16: a new account sees the tutorial on the Components screen without asking", async ({ page }) => {
+  test("F16: a new account sees the tutorial on the Components screen without asking", async ({
+    page,
+  }) => {
     await openApp(page);
 
     await expect(tutorialPanel(page)).toBeVisible();

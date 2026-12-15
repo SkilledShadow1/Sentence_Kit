@@ -1,10 +1,11 @@
-// Node-only HTTP entry point. It just delegates to the repository request handler.
+// Node-only HTTP entry point. It just delegates to the repository request handlers.
 import { createServer } from "node:http";
-import { handleRepositoryRequest } from "./repository/RepositoryApi.ts";
+import { handleComponentRequest, handleRepositoryRequest } from "./repository/RepositoryApi.ts";
 
 const server = createServer(async (req, res) => {
   try {
-    const handled = await handleRepositoryRequest(req, res);
+    const handled =
+      (await handleRepositoryRequest(req, res)) || (await handleComponentRequest(req, res));
     if (!handled) {
       res.writeHead(404, { "Content-Type": "application/json" });
       res.end(JSON.stringify({ error: "Not found" }));

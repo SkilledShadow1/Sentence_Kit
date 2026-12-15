@@ -406,14 +406,40 @@
 /* text input inside tag area */
 .edit-component-tags-input input {
   width: 100%;
-  border: 1px solid #333;
-  border-radius: 3px;
-  padding: 10px;
+  border: none;
+  outline: none;
+  padding: 5px 2px;
   font-family: inherit;
-  font-size: 15px;
-  background-color: white;
+  font-size: 14px;
+  background: transparent;
   color: black;
   box-sizing: border-box;
+}
+
+/* existing tags not yet picked, shown below the input */
+.edit-component-suggested-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-height: 110px;
+  overflow-y: auto;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #ddd;
+}
+
+.edit-component-suggested-tag {
+  padding: 5px 9px;
+  background-color: #e5e5e5;
+  border: 1px solid #e5e0e0;
+  border-radius: 4px;
+  font-size: 13px;
+  color: black;
+  cursor: pointer;
+}
+
+.edit-component-suggested-tag:hover {
+  background-color: #d5d5d5;
 }
 
 /* word/grammar switch */
@@ -478,10 +504,11 @@
   border: 2px solid #333;
 }
 
-/* done button */
+/* delete / done buttons */
 .edit-component-footer {
   display: flex;
   justify-content: flex-end;
+  gap: 12px;
   margin-top: 25px;
 }
 
@@ -498,4 +525,11 @@
 .edit-component-footer button:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+}
+
+.edit-component-footer .edit-component-delete {
+  margin-right: auto;
+  background-color: #d32f2f;
+  border-color: #b71c1c;
+  color: white;
 }

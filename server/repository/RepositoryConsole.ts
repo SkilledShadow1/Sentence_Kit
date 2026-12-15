@@ -4,7 +4,7 @@ import { Collection } from "ankipack";
 import { readFileSync } from "node:fs";
 import initSqlJs from "sql.js";
 import { AnkiFileReader } from "../../src/repository/AnkiPackConnector.ts";
-import { Repository } from "./Repository.ts";
+import { CardRepository } from "./Repository.ts";
 
 export class RepositoryConsole extends AnkiFileReader {
   public static async readAnkiDataConsole(path: string): Promise<void> {
@@ -12,7 +12,7 @@ export class RepositoryConsole extends AnkiFileReader {
     const file = readFileSync(path);
     const collection = Collection.open(file, SQL);
 
-    await Repository.addCardsToRepository(this.collectionToCards(collection));
+    await CardRepository.addMutlipleToRepository(this.collectionToCards(collection));
   }
 }
 

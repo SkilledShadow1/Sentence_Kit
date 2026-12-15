@@ -1,13 +1,15 @@
 // Shared helpers for the Sentence Kit test suite (see testspec.pdf, Part 4).
 //
-// Every UI test intercepts `/api/cards` with an in-memory MockRepository, so the
-// suite never touches server/repository/repository.json and does not need the
-// API server running. The mock keeps its data across page reloads, which is how
-// the "sign back in" / persistence requirements are simulated.
+// Every UI test intercepts `/api/cards` and `/api/components` with in-memory
+// mock repositories, so the suite never touches server/repository/*.json and
+// does not need the API server running. The mocks keep their data across page
+// reloads, which is how the "sign back in" / persistence requirements are
+// simulated.
 
 import { expect, type Locator, type Page, type Route } from "@playwright/test";
 import { fileURLToPath } from "node:url";
 import type { CardRecord } from "../model/Card.ts";
+import type { ComponentRecord } from "../model/Component.ts";
 
 /** Absolute path of the example Anki deck used for import tests. */
 export const EXAMPLE_APKG_PATH = fileURLToPath(
@@ -142,6 +144,60 @@ export class MockRepository {
   }
 }
 
+/**
+ * In-memory stand-in for the `/api/components` routes
+ * (server/repository/RepositoryApi.ts). Mirrors its routes and duplicate
+ * handling (dedup by id, like ComponentRepository on the server).
+ */
+export class MockComponentRepository {
+  public readonly records: ComponentRecord[];
+
+  constructor(initial: ComponentRecord[] = []) {
+    this.records = initial.map((record) => ({ ...record, tags: [...record.tags] }));
+  }
+
+  /** Start answering `/api/components` requests made by `page`. */
+  public async install(page: Page): Promise<void> {
+    await page.route("**/api/components**", (route) => this.handle(route));
+  }
+
+  private async handle(route: Route): Promise<void> {
+    const request = route.request();
+    const method = request.method();
+    const path = new URL(request.url()).pathname;
+    const parts = path.split("/").filter(Boolean);
+    const raw = request.postData();
+    const body: unknown = raw ? JSON.parse(raw) : undefined;
+
+    if (method === "GET" && parts.length === 2) {
+      return route.fulfill({ json: this.records });
+    }
+
+    if (method === "POST" && parts.length === 2) {
+      for (const record of body as ComponentRecord[]) {
+        if (!this.records.some((existing) => existing.id === record.id)) {
+          this.records.push(record);
+        }
+      }
+      return route.fulfill({ status: 201, json: { ok: true } });
+    }
+
+    if (method === "PUT" && parts.length === 3) {
+      const index = this.records.findIndex((record) => record.id === decodeURIComponent(parts[2]));
+      if (index !== -1) this.records[index] = body as ComponentRecord;
+      return route.fulfill({ status: index === -1 ? 404 : 200, json: { ok: index !== -1 } });
+    }
+
+    if (method === "DELETE" && parts.length === 3) {
+      const index = this.records.findIndex((record) => record.id === decodeURIComponent(parts[2]));
+      if (index !== -1) this.records.splice(index, 1);
+      return route.fulfill({ status: index === -1 ? 404 : 200, json: { ok: index !== -1 } });
+    }
+
+    return route.fulfill({ status: 405, json: { error: "Method not allowed" } });
+  }
+}
+
 // ---------------------------------------------------------------------------
 // App navigation
 // ---------------------------------------------------------------------------
@@ -172,8 +228,13 @@ export async function appCardCount(page: Page): Promise<number> {
  * Note: the app currently starts on the Components screen. Once login is wired
  * up, sign in here so every non-auth test keeps starting from Components.
  */
-export async function openApp(page: Page, repository = new MockRepository()): Promise<MockRepository> {
+export async function openApp(
+  page: Page,
+  repository = new MockRepository(),
+  components = new MockComponentRepository(),
+): Promise<MockRepository> {
   await repository.install(page);
+  await components.install(page);
   await page.goto("/");
   await expect(componentsHeading(page)).toBeVisible();
   const expected = repository.records.length;

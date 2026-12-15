@@ -25,7 +25,7 @@ export class SKCollection {
 
     if (duplicate) return { status: "duplicate", card };
 
-    this.cards.push(card);
+    this.cards.unshift(card);
     return { status: "added", card };
   }
 
