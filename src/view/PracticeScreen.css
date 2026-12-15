@@ -1,11 +1,15 @@
-/* individual term */
+.term {
+  display: flex;
+  border-radius: 4px;
+}
+
 .term button {
+  flex: 1;
   position: relative;
   border: 2px solid #000000;
   border-radius: 4px;
   padding: 16px;
   min-height: 90px;
-  min-width: 100%;
   display: flex;
   flex-direction: column;
   color: black;
@@ -115,6 +119,8 @@
     padding: 3%;
     width: 75%;
     min-height: 227px;
+    max-height: 227px;
+    overflow-y: auto;
     margin-top: 1%;
     border-radius: 4px;
 }

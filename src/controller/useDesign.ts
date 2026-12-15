@@ -370,32 +370,30 @@ export function useDesign(): SentenceKitController {
   }
 
   async function handleAddAnkiAPIFilepath(APIFile: File): Promise<void> {
+    const previousCards = [...CurrentAnkiFile.getCards()];
+
     try {
-      const previousCards = [...CurrentAnkiFile.getCards()];
-
       await AnkiFileReader.readAnkiData(APIFile);
-
-      const currentCards = SKCollection.getInstance().getCards();
-
-      const newCards = currentCards.filter(
-        (card) => !previousCards.some((previous) => previous.Equals(card)),
-      );
-
-      // Set package information BEFORE saving.
-      newCards.forEach((card) => {
-        card.tags.concat(APIFile.name);
-      });
-
-      // Persist imported cards, and restore any collection cards the repository is missing.
-      await syncRepositoryCards(CurrentAnkiFile.getCards());
-
-      refreshCards();
-      setImportedFileName(APIFile.name);
-
-      console.log(CurrentAnkiFile.getCards());
-      console.log(`Imported ${newCards.length} cards.`);
     } catch (error) {
-      console.error("Failed to import Anki file:", error);
+      console.error("Failed to read Anki file:", error);
+      return; //the file really didn't load, so no checkmark
+    }
+
+    //The cards are in the collection now: show them and the checkmark
+    refreshCards();
+    setImportedFileName(APIFile.name);
+
+    const newCards = CurrentAnkiFile.getCards().filter(
+      (card) => !previousCards.some((previous) => previous.Equals(card)),
+    );
+    console.log(`Imported ${newCards.length} cards.`);
+
+    //Saving to the server is separate; if it fails, the import itself still worked
+    try {
+      //Persist imported cards, and restore any collection cards the repository is missing
+      await syncRepositoryCards(CurrentAnkiFile.getCards());
+    } catch (error) {
+      console.error("Imported, but failed to save to the repository:", error);
     }
   }
   function handleCreateComponent(tags: string[], name: string, type: "grammar" | "word"): void {
@@ -450,7 +448,7 @@ export function useDesign(): SentenceKitController {
 
     refreshCards();
 
-    // Persist the new card (and restore any others the repository is missing).
+    //Persist the new card (and restore any others the repository is missing)
     await syncRepositoryCards(CurrentAnkiFile.getCards());
   }
 
