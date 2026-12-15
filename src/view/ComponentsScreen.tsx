@@ -80,18 +80,39 @@ export default function ComponentsScreen({
     color: actions.colorFor(component.id),
   }));
 
-  // The tags offered as suggestions (when adding/editing a card or building a
-  // component) are the tags actually used on card data, not component data:
-  // components are built by picking from tags that exist on cards, not the
-  // other way around.
+  // Every tag that exists on card data (imported Anki cards and custom cards).
+  // Used for the "Filter by tag" dropdown and to reuse an existing tag's
+  // spelling when the user types one.
   const cardTagOptions = [...new Set(customCards.flatMap((card) => card.tags))];
+
+  // Count how often each tag is used across cards and components
+  // (case-insensitive, keeping the first spelling seen).
+  const tagUsage = new Map<string, { name: string; count: number }>();
+  const countTag = (tag: string) => {
+    const key = tag.toLowerCase();
+    const entry = tagUsage.get(key);
+    if (entry) {
+      entry.count += 1;
+    } else {
+      tagUsage.set(key, { name: tag, count: 1 });
+    }
+  };
+  customCards.forEach((card) => card.tags.forEach(countTag));
+  componentList.forEach((component) => component.tags.forEach(countTag));
+
+  // the 5 most used tags, ties broken alphabetically
+  const popularTags = [...tagUsage.values()]
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+    .slice(0, 5)
+    .map((entry) => entry.name);
 
   return (
     <>
       {showCustomCards ? (
         <CustomCardsScreen
           cards={customCards}
-          tagOptions={cardTagOptions}
+          tagOptions={popularTags}
+          filterTagOptions={cardTagOptions}
           onBack={() => setShowCustomCards(false)}
           onAddCard={(newCard) =>
             actions.createCustomCard(newCard.term, newCard.definition, newCard.tags)
@@ -188,7 +209,8 @@ export default function ComponentsScreen({
 
           {isPopupOpen && (
             <EditComponentsScreen
-              tagOptions={cardTagOptions}
+              tagOptions={popularTags}
+              knownTags={cardTagOptions}
               onClose={() => {
                 setIsPopupOpen(false);
                 setEditingComponentId(null);

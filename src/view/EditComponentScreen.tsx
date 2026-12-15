@@ -7,9 +7,9 @@ export interface NewComponentData {
 }
 
 interface EditComponentsScreenProps {
-  // The tags offered as suggestions: the tags actually used on card data,
-  // same list (and same picking experience) as the Cards' Add Card popup.
+  // The tags offered as suggestions: the most used tags across card data and components.
   tagOptions: string[];
+  knownTags?: string[];
   onClose: () => void;
   onDone: (component: NewComponentData) => void;
   // No component id here: NewComponentData doesn't carry one, and the parent
@@ -20,6 +20,7 @@ interface EditComponentsScreenProps {
 
 export default function EditComponentsScreen({
   tagOptions,
+  knownTags,
   onClose,
   onDone,
   onDelete,
@@ -44,8 +45,9 @@ export default function EditComponentsScreen({
       newTag !== "" &&
       !tagsText.some((tag) => tag.toLowerCase() === newTag.toLocaleLowerCase())
     ) {
-      // reuse the existing spelling if this tag already exists
-      const existing = tagOptions.find((tag) => tag.toLowerCase() === newTag.toLowerCase());
+      const existing = (knownTags ?? tagOptions).find(
+        (tag) => tag.toLowerCase() === newTag.toLowerCase(),
+      );
       setTagsText((previous) => [...previous, existing ?? newTag]);
     }
     setTagInput("");
@@ -58,7 +60,6 @@ export default function EditComponentsScreen({
     }
   };
 
-  // existing tags that haven't been picked yet
   const availableTags = tagOptions.filter((tag) => !tagsText.includes(tag));
 
   const handleDelete = () => {

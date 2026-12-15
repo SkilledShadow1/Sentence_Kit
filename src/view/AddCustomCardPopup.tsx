@@ -10,6 +10,7 @@ export interface NewCustomCardData {
 
 interface AddCustomCardPopupProps {
     tagOptions: string[];
+    knownTags?: string[];
     onClose: () => void;
     onDone: (card: NewCustomCardData) => void;
     initialData?: NewCustomCardData;
@@ -17,6 +18,7 @@ interface AddCustomCardPopupProps {
 
 export default function AddCustomCardPopup({
     tagOptions,
+    knownTags,
     onClose,
     onDone,
     initialData,
@@ -45,8 +47,7 @@ export default function AddCustomCardPopup({
                 (tag) => tag.toLowerCase() === newTag.toLowerCase()
             )
         ) {
-            // reuse the existing spelling if this tag already exists
-            const existing = tagOptions.find(
+            const existing = (knownTags ?? tagOptions).find(
                 (tag) => tag.toLowerCase() === newTag.toLowerCase()
             );
             setSelectedTags((previous) => [...previous, existing ?? newTag]);
@@ -61,7 +62,6 @@ export default function AddCustomCardPopup({
         }
     };
 
-    // existing tags that haven't been picked yet
     const availableTags = tagOptions.filter(
         (tag) => !selectedTags.includes(tag)
     );
@@ -124,7 +124,6 @@ export default function AddCustomCardPopup({
                 <div className="add-card-field">
                     <label htmlFor="card-tags-input">Associated Tags</label>
 
-                    {/* one field: selected tags, typing, and existing tags to click */}
                     <div className="add-card-tags-input">
                         {selectedTags.length > 0 && (
                             <div className="add-card-selected-tags">

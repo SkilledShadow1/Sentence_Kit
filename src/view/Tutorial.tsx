@@ -29,6 +29,7 @@ interface TutorialStep {
   target: string | null;
   mascot: "welcome" | "point";
   waitForAction?: boolean;
+  spotlight?: boolean;
 }
 
 const componentSteps: TutorialStep[] = [
@@ -42,6 +43,7 @@ const componentSteps: TutorialStep[] = [
   },
   {
     id: "import",
+    spotlight: true,
     title: "Import Your File",
     description:
       "Already have an Anki deck? You can import your .apkg file here to bring your existing flashcards into Sentence Kit.",
@@ -50,6 +52,7 @@ const componentSteps: TutorialStep[] = [
   },
   {
     id: "add-component",
+    spotlight: true,
     title: "Add A Component",
     description:
       "Components represent a collection of flashcards, to help you organize your learning materials. Click the + button to create a component for a topic, such as verbs, nouns, or grammar rules.",
@@ -76,6 +79,7 @@ const componentSteps: TutorialStep[] = [
   },
   {
     id: "custom-cards",
+    spotlight: true,
     title: "Custom Cards",
     description:
       "You can also create your own custom cards! You can add a term, its translation, and the tags that you want to associate with it. You can simply click on previously created tags, or add your new ones by typing them in the field and hitting Enter.",
@@ -84,6 +88,7 @@ const componentSteps: TutorialStep[] = [
   },
   {
     id: "generate",
+    spotlight: true,
     title: "Ready to Practice?",
     description:
       "That's it! Once your components and quantities are set, click Generate to create a practice session.",
@@ -109,6 +114,7 @@ const componentSteps: TutorialStep[] = [
   },
   {
     id: "practice-actions",
+    spotlight: true,
     title: "Translate and Reroll",
     description:
       "The Translate Terms button flips all of your terms to their translations, and the Reroll button generates a fresh set of random terms to practice with.",
@@ -137,6 +143,7 @@ export function Tutorial({
   const current = componentSteps[stepIndex] ?? componentSteps[0];
 
   const [measuredRect, setTargetRect] = useState<DOMRect | null>(null);
+  const [targetRadius, setTargetRadius] = useState("8px");
 
   const targetRect = current.target ? measuredRect : null;
 
@@ -150,6 +157,7 @@ export function Tutorial({
 
       if (element) {
         setTargetRect(element.getBoundingClientRect());
+        setTargetRadius(getComputedStyle(element).borderRadius || "8px");
       } else {
         setTargetRect(null);
       }
@@ -224,8 +232,25 @@ export function Tutorial({
       }
     : undefined;
 
+  const showSpotlight = Boolean(current.spotlight && targetRect);
+
   return (
-    <div className="tutorial-overlay">
+    <div
+      className={`tutorial-overlay ${showSpotlight ? "tutorial-overlay-spotlight" : ""}`}
+    >
+      {showSpotlight && targetRect && (
+        <div
+          className="tutorial-spotlight"
+          style={{
+            top: targetRect.top - 6,
+            left: targetRect.left - 6,
+            width: targetRect.width + 12,
+            height: targetRect.height + 12,
+            borderRadius: targetRadius,
+          }}
+        />
+      )}
+
       {current.target && targetRect && (
         <div className="tutorial-pointing-mascot" style={birdStyle}>
           <img

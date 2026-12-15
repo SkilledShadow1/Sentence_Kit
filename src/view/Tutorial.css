@@ -3,7 +3,6 @@
   position: fixed;
   inset: 0;
   background-color: transparent;
-  /* must sit above popups */
   z-index: 1000;
   pointer-events: none;
 }
@@ -15,6 +14,21 @@
   background-color: rgba(0, 0, 0, 0.3);
   z-index: 150;
   pointer-events: none;
+}
+
+/* when a button is spotlighted, the spotlight draws the dim instead */
+.tutorial-overlay-spotlight::before {
+  display: none;
+}
+
+/* highlighted button */
+.tutorial-spotlight {
+  position: fixed;
+  z-index: 150;
+  box-sizing: border-box;
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+  transition: top 0.2s ease, left 0.2s ease, width 0.2s ease, height 0.2s ease;
 }
 
 /* skip extra dim for popups */

@@ -134,6 +134,7 @@ export default function CustomCardsScreen({
       {(isAddPopupOpen || editingCardId !== null) && (
         <AddCustomCardPopup
           tagOptions={tagOptions}
+          knownTags={filterTagOptions}
           initialData={
             editingCardId !== null ? cards.find((card) => card.id === editingCardId) : undefined
           }

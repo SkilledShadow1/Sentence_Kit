@@ -416,7 +416,7 @@
   box-sizing: border-box;
 }
 
-/* existing tags not yet picked, shown below the input */
+/* most used tags, clickable below the input */
 .edit-component-suggested-tags {
   display: flex;
   flex-wrap: wrap;
