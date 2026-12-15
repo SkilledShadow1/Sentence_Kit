@@ -3,7 +3,7 @@
 import { Collection } from "ankipack";
 import { readFileSync } from "node:fs";
 import initSqlJs from "sql.js";
-import { AnkiFileReader } from "./AnkiPackConnector.ts";
+import { AnkiFileReader } from "../../src/repository/AnkiPackConnector.ts";
 import { Repository } from "./Repository.ts";
 
 export class RepositoryConsole extends AnkiFileReader {

@@ -18,11 +18,12 @@
  * Feel free to edit any of these signatures/respective methods if you need some more functionality from them.
  */
 
-import { createContext, useContext, useState } from "react";
+import { createContext, useContext, useEffect, useState } from "react";
 import { Card, TypedCard } from "../model/Card";
 import { Component } from "../model/Component";
 import { SKCollection } from "../model/SKCollection";
-import { AnkiFileReader } from "../repository/AnkiPackConnector";
+import { AnkiApiClient } from "../repository/AnkiApiClient";
+import { AnkiFileReader } from "../repository/AnkiPackConnector.ts";
 
 export const SCREEN_STATES = ["Login", "Components", "Practice"] as const;
 export type ScreenState = (typeof SCREEN_STATES)[number];
@@ -144,7 +145,6 @@ export interface ModelActions {
   getComponentCount(ID: string): number | false;
 
   colorFor(ID: string): string;
-
 }
 
 /**
@@ -211,6 +211,26 @@ export function useSentenceKitContext(): SentenceKitController {
 }
 
 /**
+ * Make sure every card in the collection also exists in the server repository.
+ * Repairs the file if it was deleted or is missing cards. Never deletes anything.
+ * @param knownRemote Already-fetched repository cards, to avoid a second GET.
+ * @returns How many cards had to be restored.
+ */
+async function syncRepositoryCards(collection: Card[], knownRemote?: Card[]): Promise<number> {
+  const remote = knownRemote ?? (await AnkiApiClient.getCards());
+  const missing = collection.filter(
+    (card) => !remote.some((existing) => existing.Equals(card)),
+  );
+
+  if (missing.length > 0) {
+    await AnkiApiClient.addCards(missing);
+    console.log(`Restored ${missing.length} card(s) missing from the repository.`);
+  }
+
+  return missing.length;
+}
+
+/**
   
  */
 export function useDesign(): SentenceKitController {
@@ -242,8 +262,8 @@ export function useDesign(): SentenceKitController {
   };
 
   //let TutorialActive: boolean = false;
-  let CurrentAnkiFile = SKCollection.getInstance();
-  let CurrentAnkiFileExists = true;
+  const CurrentAnkiFile = SKCollection.getInstance();
+  const CurrentAnkiFileExists = true;
   //const CurrentComponents: Map<string, [number, Component]> = new Map();
 
   const [CurrentComponents, setCurrentComponents] = useState<Map<string, [number, Component]>>(
@@ -254,7 +274,39 @@ export function useDesign(): SentenceKitController {
 
   const [ImportedFileName, setImportedFileName] = useState<string | null>(null);
 
-  const [CustomCards, setCustomCards] = useState<Card[]>([]);
+  // Cards live in SKCollection (single source of truth, includes imported and
+  // custom cards). Bumping this counter re-renders so CustomCards stays in sync.
+  const [, forceCardsUpdate] = useState(0);
+  const refreshCards = () => forceCardsUpdate((version) => version + 1);
+  const CustomCards = CurrentAnkiFile.getCards();
+
+  // Load the persisted repository from the server on startup.
+  useEffect(() => {
+    AnkiApiClient.getCards().then(
+      (cards) => {
+        CurrentAnkiFile.addCards(cards);
+        // Re-save any collection cards the repository is missing (e.g. deleted file).
+        void syncRepositoryCards(CurrentAnkiFile.getCards(), cards).catch((error) =>
+          console.error("Failed to sync repository:", error),
+        );
+        forceCardsUpdate((version) => version + 1);
+      },
+      (error) => console.error("Failed to load repository from server:", error),
+    );
+  }, [CurrentAnkiFile]);
+
+  // If the repository file is deleted while the app is open, re-save the
+  // in-memory cards when the user returns to the page.
+  useEffect(() => {
+    const handleFocus = () => {
+      void syncRepositoryCards(CurrentAnkiFile.getCards()).catch((error) =>
+        console.error("Failed to sync repository:", error),
+      );
+    };
+
+    window.addEventListener("focus", handleFocus);
+    return () => window.removeEventListener("focus", handleFocus);
+  }, [CurrentAnkiFile]);
 
   /**
    * Apply a change to a copy of CurrentComponents and save the copy as the new state.
@@ -291,9 +343,8 @@ export function useDesign(): SentenceKitController {
     for (const ch of id) {
       hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
     }
-    return `hsl(${(hash * 137.508) % 360}, 65%, 85%)`
+    return `hsl(${(hash * 137.508) % 360}, 65%, 85%)`;
   }
-
 
   function getComponentData(id: string, datapoint: number): number | Component | false {
     if (CurrentComponents.has(id)) {
@@ -318,21 +369,35 @@ export function useDesign(): SentenceKitController {
     throw new Error("Function not implemented.");
   }
 
-  function handleAddAnkiAPIFilepath(APIFile: File): void {
-    // Try to load the selected Anki file.
-    AnkiFileReader.readAnkiData(APIFile).then(
-      (value) => {
-        CurrentAnkiFile = value;
-        CurrentAnkiFileExists = true;
-        setImportedFileName(APIFile.name);
-      },
-      () => {
-        // The anki file could not be read for some reason, panic.
-        CurrentAnkiFileExists = false;
-      },
-    );
-  }
+  async function handleAddAnkiAPIFilepath(APIFile: File): Promise<void> {
+    try {
+      const previousCards = [...CurrentAnkiFile.getCards()];
 
+      await AnkiFileReader.readAnkiData(APIFile);
+
+      const currentCards = SKCollection.getInstance().getCards();
+
+      const newCards = currentCards.filter(
+        (card) => !previousCards.some((previous) => previous.Equals(card)),
+      );
+
+      // Set package information BEFORE saving.
+      newCards.forEach((card) => {
+        card.tags.concat(APIFile.name);
+      });
+
+      // Persist imported cards, and restore any collection cards the repository is missing.
+      await syncRepositoryCards(CurrentAnkiFile.getCards());
+
+      refreshCards();
+      setImportedFileName(APIFile.name);
+
+      console.log(CurrentAnkiFile.getCards());
+      console.log(`Imported ${newCards.length} cards.`);
+    } catch (error) {
+      console.error("Failed to import Anki file:", error);
+    }
+  }
   function handleCreateComponent(tags: string[], name: string, type: "grammar" | "word"): void {
     const component = new Component(name, tags, type);
     updateComponents((components) => {
@@ -374,9 +439,19 @@ export function useDesign(): SentenceKitController {
     });
   }
 
-  function handleCreateCustomCard(term: string, definition: string, tags: string[]): void {
+  async function handleCreateCustomCard(
+    term: string,
+    definition: string,
+    tags: string[],
+  ): Promise<void> {
     const newCard = new Card({ term, definition, tags });
+
     CurrentAnkiFile.addCard(newCard);
+
+    refreshCards();
+
+    // Persist the new card (and restore any others the repository is missing).
+    await syncRepositoryCards(CurrentAnkiFile.getCards());
   }
 
   function handleEditCustomCard(
@@ -389,12 +464,20 @@ export function useDesign(): SentenceKitController {
     const updated = Card.fromRecord({ id: cardUID, term, definition, tags });
     CurrentAnkiFile.removeCard(cardUID);
     CurrentAnkiFile.addCard(updated);
-    setCustomCards((previous) => previous.map((card) => (card.id === cardUID ? updated : card)));
+    refreshCards();
+    AnkiApiClient.updateCard(updated)
+      .catch((error) => console.error("Failed to update custom card:", error))
+      .then(() => syncRepositoryCards(CurrentAnkiFile.getCards()))
+      .catch((error) => console.error("Failed to sync repository:", error));
   }
 
   function handleDeleteCustomCard(cardUID: string): void {
     CurrentAnkiFile.removeCard(cardUID);
-    setCustomCards((previous) => previous.filter((card) => card.id !== cardUID));
+    refreshCards();
+    AnkiApiClient.deleteCard(cardUID)
+      .catch((error) => console.error("Failed to delete custom card:", error))
+      .then(() => syncRepositoryCards(CurrentAnkiFile.getCards()))
+      .catch((error) => console.error("Failed to sync repository:", error));
   }
 
   function handleCreateCustomTag(a: any): void {

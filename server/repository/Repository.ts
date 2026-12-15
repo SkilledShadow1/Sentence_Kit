@@ -1,12 +1,12 @@
 // Node-only persistence for repository.json. Never import this from browser code.
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import { Card, type CardRecord } from "../model/Card.ts";
-import { SKCollection } from "../model/SKCollection.ts";
+import { Card, type CardRecord } from "../../src/model/Card.ts";
+import { SKCollection } from "../../src/model/SKCollection.ts";
 
 type StoredCardRecord = CardRecord & { _id?: string };
 
 export const REPOSITORY_NAME: string = "repository.json";
-export const REPOSITORY_PATH: string = `./src/repository/${REPOSITORY_NAME}`;
+export const REPOSITORY_PATH: string = `./server/repository/${REPOSITORY_NAME}`;
 
 export class Repository {
   private static toCards(records: StoredCardRecord[]): Card[] {

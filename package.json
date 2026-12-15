@@ -6,6 +6,7 @@
   "scripts": {
     "test": "npx playwright test",
     "dev": "vite",
+    "server": "node --no-warnings server/server.ts",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
@@ -22,7 +23,7 @@
     "@playwright/test": "^1.65.1",
     "@rolldown/plugin-babel": "^0.3.0",
     "@types/babel__core": "^7.20.5",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@types/sql.js": "^1.16.1",

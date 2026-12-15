@@ -1,273 +1,17 @@
 [
   {
-    "id": "dbe4df9b-c253-484d-9cac-323e14c9af1c",
-    "term": "To enter",
-    "definition": "入る",
-    "tags": [
-      "verb"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "1ca22a39-f19c-4675-a24d-faa173609b4c",
-    "term": "to memorize by picking something up",
-    "definition": "覚える",
-    "tags": [
-      "verb"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "09528f44-8e7e-4f6a-9505-035d95628bc9",
-    "term": "casual form of あげる",
-    "definition": "-やる",
-    "tags": [
-      "grammar"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "273cb07c-7685-4466-9357-1762754687bc",
-    "term": "to get started on",
-    "definition": "手をつける",
-    "tags": [
-      "verb"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "efadb014-7fe9-45f2-bc33-8216e432ad7a",
-    "term": "likewise",
-    "definition": "こちらこそ",
-    "tags": [
-      "expression"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "46defc8a-8eed-4321-9c4d-d8b7715cabec",
-    "term": "cardboard",
-    "definition": "ダンボール",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "e7b82d44-c3ea-4415-a61c-a2518bb195c4",
-    "term": "telephone pole",
-    "definition": "電柱",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "1a56fa93-daa9-4391-b626-dc3f24476627",
-    "term": "daughter",
-    "definition": "娘",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "b26ef037-01d6-4706-a9bf-c30e42c39979",
-    "term": "something/someone like that",
-    "definition": "それらしい",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "19fbe311-153d-4615-bf89-157aa3980043",
-    "term": "Guy, person",
-    "definition": "奴",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "faab83de-707e-4a5c-b824-474e1dbefe65",
-    "term": "Area, vicinity",
-    "definition": "辺",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "f8f67ca0-82bd-476a-944f-bafa507112c8",
-    "term": "(spoken) line",
-    "definition": "台詞",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "038b2a83-7275-45c6-b589-c9ec12b5de5b",
-    "term": "素直(な) すなお(な)",
-    "definition": "obedient, honest, upfront",
-    "tags": [
-      "adjective"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "f45f43f5-8d15-4e60-b756-906b40db9f0f",
-    "term": "気持ち",
-    "definition": "feeling, mood, state of mind",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "199c62ce-b1e9-47d7-a6c5-defb5fd70540",
-    "term": "答える",
-    "definition": "to answer",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "a16120c6-70be-4542-a209-05176d3826d9",
-    "term": "用意",
-    "definition": "preparation, arrangements",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "683a3a12-018f-4c8a-900f-1609afd67171",
-    "term": "真っ暗",
-    "definition": "pitch black",
-    "tags": [
-      "adjective"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "d5884c87-4136-4160-88aa-76f343458e43",
-    "term": "閉じ込める",
-    "definition": "to lock up, imprison",
-    "tags": [
-      "verb"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "9466f26b-b1db-4a35-a17d-ef75fbd78776",
-    "term": "うれしい",
-    "definition": "happy from something sudden",
-    "tags": [
-      "adjective"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "6a13f8ed-7039-4e35-be80-b8758a4e4924",
-    "term": "どうやら",
-    "definition": "possibly, apparently, seemingly",
-    "tags": [
-      "adverb"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "b9cc19e4-35e8-4a39-8c02-b8b627a9f2d4",
-    "term": "おだやか (な)",
-    "definition": "calm, quiet, peaceful",
-    "tags": [
-      "adjective"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "fac3c070-ea6c-46f0-bc31-227814d0bbe3",
-    "term": "気持ちいい",
-    "definition": "feeling good",
-    "tags": [
-      "adjective"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "cf99b176-1a28-4a24-b3eb-e380140e44a0",
-    "term": "たしかに",
-    "definition": "certainly, that’s true (agreement)",
-    "tags": [
-      "expression"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "322d1c34-bf6d-4e93-8c29-b9c3e3431af6",
-    "term": "このまま",
-    "definition": "at this rate",
-    "tags": [
-      "expression"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "88ea9168-8d32-499b-96b8-86ac21b2fa6f",
-    "term": "持ち物",
-    "definition": "one’s belongings (bag menu)",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "c7c0f705-2230-40eb-90e0-9b459c95c91f",
-    "term": "道具",
-    "definition": "item, tool",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "be50855f-b910-478f-99e9-55bfb43e4e49",
-    "term": "わざ",
-    "definition": "move (an attack, skill)",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "9c284994-533c-4fc7-9b86-e1b6d00c800e",
-    "term": "冒険",
-    "definition": "adventure",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
     "id": "0da88568-61c6-426d-80e9-0aa030d7025c",
-    "term": "再開する",
+    "term": "RESUME",
     "definition": "to resume",
     "tags": [
       "verb"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    ]
   },
   {
     "id": "dd1d4121-0c33-45a4-b27e-71c8b7eab737",
     "term": "足元",
     "definition": "underfoot, at one’s feet",
-    "tags": [
-      "noun"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
+    "tags": []
   },
   {
     "id": "4d256941-9655-4cb9-b635-46626e2d703c",
@@ -2082,15 +1826,6 @@
     "definition": "to aim for (x)",
     "tags": [
       "verb"
-    ],
-    "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
-  },
-  {
-    "id": "c6e875f5-f1fe-4c4b-9628-a235be24bbf4",
-    "term": "交通",
-    "definition": "traffic",
-    "tags": [
-      "noun"
     ],
     "ankiPackage": "de416e0a-e3a2-4ac4-8f4e-e0f898476140"
   },
@@ -5147,5 +4882,176 @@
     "term": "rojo",
     "definition": "red",
     "tags": []
+  },
+  {
+    "id": "218e4db9-617d-4afc-8665-05f6b984cadb",
+    "term": "telephone pole",
+    "definition": "電柱",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "29311013-7f16-4689-9aec-f77b187ea055",
+    "term": "daughter",
+    "definition": "娘",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "12676305-4ea2-4498-9880-4db078b21146",
+    "term": "something/someone like that",
+    "definition": "それらしい",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "d21994fa-2671-4201-93a4-93a373f2ce6f",
+    "term": "Guy, person",
+    "definition": "奴",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "c8461d5c-062e-4f76-a6cd-f3b3a92b8a75",
+    "term": "Area, vicinity",
+    "definition": "辺",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "346f3d61-2f95-4d97-b657-1a5d67434cde",
+    "term": "(spoken) line",
+    "definition": "台詞",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "43e7fc55-8138-467a-b8fd-a4ed2dc36f17",
+    "term": "素直(な) すなお(な)",
+    "definition": "obedient, honest, upfront",
+    "tags": [
+      "adjective"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "91b8a543-d414-41e3-935d-885fb2f27517",
+    "term": "気持ち",
+    "definition": "feeling, mood, state of mind",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "e820a303-e8a1-40ec-9bb9-b292067d7a54",
+    "term": "答える",
+    "definition": "to answer",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "6b08b830-adcd-436d-8e99-49254ca167a9",
+    "term": "用意",
+    "definition": "preparation, arrangements",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "887ff0c2-7bdd-4a09-986a-011d1727766e",
+    "term": "真っ暗",
+    "definition": "pitch black",
+    "tags": [
+      "adjective"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "a9ba601e-ea67-42f9-a6f7-1e7206557b31",
+    "term": "閉じ込める",
+    "definition": "to lock up, imprison",
+    "tags": [
+      "verb"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "2603a19e-e996-4397-a086-543a7030d456",
+    "term": "うれしい",
+    "definition": "happy from something sudden",
+    "tags": [
+      "adjective"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "e7f5f319-8f83-4a1a-b363-227c3d2285fb",
+    "term": "どうやら",
+    "definition": "possibly, apparently, seemingly",
+    "tags": [
+      "adverb"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "aa882f49-1fef-4b17-8fab-85b8abb01e38",
+    "term": "おだやか (な)",
+    "definition": "calm, quiet, peaceful",
+    "tags": [
+      "adjective"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "68391c14-97ff-41b5-83b4-bd45d349503f",
+    "term": "気持ちいい",
+    "definition": "feeling good",
+    "tags": [
+      "adjective"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "76a0bd0c-b305-4e42-ac3c-e3e1825a4d3e",
+    "term": "たしかに",
+    "definition": "certainly, that’s true (agreement)",
+    "tags": [
+      "expression"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "133f0a6a-cd88-439d-beb9-c4a5751d9a90",
+    "term": "このまま",
+    "definition": "at this rate",
+    "tags": [
+      "expression"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
+  },
+  {
+    "id": "52e06799-8f40-45a8-8d89-bca8ebbee7c6",
+    "term": "持ち物",
+    "definition": "one’s belongings (bag menu)",
+    "tags": [
+      "noun"
+    ],
+    "ankiPackage": "d163cc9c-ba03-452a-975b-4dc57d182b81"
   }
 ]

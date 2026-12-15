@@ -8,19 +8,24 @@ import { SKCollection } from "../model/SKCollection.ts";
 // `node:fs`, because it is imported by client code (see controller/useDesign).
 export class AnkiFileReader {
   /**
-   * @param sqlConfig Passed to sql.js. In the browser this must include locateFile,
-   * so sql.js can find its .wasm file.
+   * @param sqlConfig Passed to sql.js. Defaults to loading the wasm from /public,
+   * which is required in the browser (see public/sql-wasm-browser.wasm).
    */
-  public static async readAnkiData(file: File, sqlConfig?: SqlJsConfig): Promise<void> {
+  public static async readAnkiData(
+    file: File,
+    sqlConfig: SqlJsConfig = { locateFile: () => "/sql-wasm-browser.wasm" },
+  ): Promise<Card[]> {
     const SQL = await initSqlJs(sqlConfig);
     const bytes = new Uint8Array(await file.arrayBuffer());
     const collection = Collection.open(bytes, SQL);
 
-    AnkiFileReader.createDeck(collection);
+    return AnkiFileReader.createDeck(collection);
   }
 
-  public static createDeck(collection: Collection): void {
-    SKCollection.getInstance().addCards(AnkiFileReader.collectionToCards(collection));
+  public static createDeck(collection: Collection): Card[] {
+    const cards = AnkiFileReader.collectionToCards(collection);
+    SKCollection.getInstance().addCards(cards);
+    return cards;
   }
 
   protected static collectionToCards(collection: Collection): Card[] {

@@ -1,11 +1,9 @@
-import { useState, useRef } from "react";
+import { useRef, useState } from "react";
+import { useSentenceKitContext } from "../controller/useDesign";
 import { Component } from "./Component";
 import "./ComponentsScreen.css";
-import EditComponentsScreen, {
-  type NewComponentData,
-} from "./EditComponentScreen";
 import CustomCardsScreen, { type CustomCardData } from "./CustomCardsScreen";
-import { useSentenceKitContext } from "../controller/useDesign";
+import EditComponentsScreen, { type NewComponentData } from "./EditComponentScreen";
 import type { TutorialStepId } from "./Tutorial";
 
 interface ComponentsScreenProps {
@@ -23,16 +21,13 @@ export default function ComponentsScreen({
   tutorialStep,
   onTutorialStepChange,
 }: ComponentsScreenProps) {
-  const { CurrentComponents, actions, ImportedFileName, CustomCards } =
-    useSentenceKitContext();
+  const { CurrentComponents, actions, ImportedFileName, CustomCards } = useSentenceKitContext();
 
   const toTagNames = (tags: unknown): string[] => {
     if (tags instanceof Map) return [...tags.keys()].map(String);
     if (tags instanceof Set) return [...tags].map(String);
     if (Array.isArray(tags)) {
-      return tags.map((tag) =>
-        typeof tag === "string" ? tag : String(tag?.name ?? tag),
-      );
+      return tags.map((tag) => (typeof tag === "string" ? tag : String(tag?.name ?? tag)));
     }
     return [];
   };
@@ -48,18 +43,12 @@ export default function ComponentsScreen({
 
   const [isPopupOpen, setIsPopupOpen] = useState(false);
 
-  const [editComponentId, setEditingComponentId] = useState<string | null>(
-    null,
-  );
+  const [editComponentId, setEditingComponentId] = useState<string | null>(null);
 
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const handleAddComponent = (newComponent: NewComponentData) => {
-    actions.createComponent(
-      newComponent.tags,
-      newComponent.name,
-      newComponent.type,
-    );
+    actions.createComponent(newComponent.tags, newComponent.name, newComponent.type);
     setIsPopupOpen(false);
     if (tutorialStep === "component-popup") {
       onTutorialStepChange("component-cards");
@@ -68,36 +57,26 @@ export default function ComponentsScreen({
 
   const handleEditComponent = (updated: NewComponentData) => {
     if (editComponentId !== null) {
-      actions.editComponent(
-        editComponentId,
-        updated.tags,
-        updated.name,
-        updated.type,
-      );
+      actions.editComponent(editComponentId, updated.tags, updated.name, updated.type);
     }
     setIsPopupOpen(false);
     setEditingComponentId(null);
   };
 
-  const componentList = [...CurrentComponents.entries()].map(
-    ([id, [count, component]]) => ({
-      id,
-      count,
-      name: component.name,
-      type: component.type,
-      tags: [...component.tags.keys()],
-      color: actions.colorFor(component.id),
-    }),
-  );
+  const componentList = [...CurrentComponents.entries()].map(([id, [count, component]]) => ({
+    id,
+    count,
+    name: component.name,
+    type: component.type,
+    tags: [...component.tags.keys()],
+    color: actions.colorFor(component.id),
+  }));
 
-  const tagOptions = [
-    ...new Set(componentList.flatMap((component) => component.tags)),
-  ];
+  const tagOptions = [...new Set(componentList.flatMap((component) => component.tags))];
 
   const filterTagOptions = [
     ...new Set([...tagOptions, ...customCards.flatMap((card) => card.tags)]),
   ];
-
 
   return (
     <>
@@ -108,20 +87,11 @@ export default function ComponentsScreen({
           filterTagOptions={filterTagOptions}
           onBack={() => setShowCustomCards(false)}
           onAddCard={(newCard) =>
-            actions.createCustomCard(
-              newCard.term,
-              newCard.definition,
-              newCard.tags,
-            )
+            actions.createCustomCard(newCard.term, newCard.definition, newCard.tags)
           }
           onDeleteCard={(id) => actions.deleteCustomCard(id)}
           onUpdateCard={(id, updatedCard) =>
-            actions.editCustomCard(
-              id,
-              updatedCard.term,
-              updatedCard.definition,
-              updatedCard.tags,
-            )
+            actions.editCustomCard(id, updatedCard.term, updatedCard.definition, updatedCard.tags)
           }
         />
       ) : (
@@ -129,16 +99,10 @@ export default function ComponentsScreen({
           <header className="components-screen-header">
             <h1>Components</h1>
             <div className="components-screen-header-buttons">
-              <button
-                data-tour="custom-cards"
-                onClick={() => setShowCustomCards(true)}
-              >
+              <button data-tour="custom-cards" onClick={() => setShowCustomCards(true)}>
                 Custom Cards...
               </button>
-              <button
-                data-tour="import-file"
-                onClick={() => fileInputRef.current?.click()}
-              >
+              <button data-tour="import-file" onClick={() => fileInputRef.current?.click()}>
                 Import File
                 {ImportedFileName && (
                   <span className="file-selected-icon" title={ImportedFileName}>
@@ -149,7 +113,7 @@ export default function ComponentsScreen({
               <button onClick={onLogout}>Logout ⏻</button>
               <input
                 type="file"
-                accept=".apkg"
+                accept=".apkg,.json"
                 ref={fileInputRef}
                 style={{ display: "none" }}
                 onChange={(event) => {
@@ -164,11 +128,7 @@ export default function ComponentsScreen({
 
           <main className="components-screen-grid">
             {componentList.map((component) => (
-              <div
-                key={component.id}
-                data-tour="component-card"
-                className="component-tour-target"
-              >
+              <div key={component.id} data-tour="component-card" className="component-tour-target">
                 <Component
                   name={component.name}
                   tags={component.tags}
@@ -209,11 +169,7 @@ export default function ComponentsScreen({
             </button>
           </footer>
 
-          <button
-            className="tutorial-button"
-            onClick={onTutorial}
-            aria-label="Open tutorial"
-          >
+          <button className="tutorial-button" onClick={onTutorial} aria-label="Open tutorial">
             ?
           </button>
 
@@ -227,11 +183,7 @@ export default function ComponentsScreen({
                   onTutorialStepChange("add-component");
                 }
               }}
-              onDone={
-                editComponentId !== null
-                  ? handleEditComponent
-                  : handleAddComponent
-              }
+              onDone={editComponentId !== null ? handleEditComponent : handleAddComponent}
               initialData={
                 editComponentId !== null
                   ? (() => {

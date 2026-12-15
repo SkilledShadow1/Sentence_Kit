@@ -122,6 +122,6 @@ export class Card {
  *  TypedCard when interfacing with the view.
  */
 export class TypedCard extends Card {
-  public type: "word" | "grammar" = "word"
-  public componentId: string = ""
+  public type: "word" | "grammar" = "word";
+  public componentId: string = "";
 }
