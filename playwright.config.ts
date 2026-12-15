@@ -1,8 +1,9 @@
 import { defineConfig } from '@playwright/test';
 
 export default defineConfig({
-  testDir: './tests/',
-  testMatch: '**/*.spec.ts',
+  testDir: './',
+  // Specs live in tests/ and in src/tests/ (one file per testspec.pdf category).
+  testMatch: ['tests/**/*.spec.ts', 'src/tests/**/*.spec.ts'],
   webServer: {
     command: 'npm run dev',
     url: 'http://localhost:5173',
