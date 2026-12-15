@@ -198,7 +198,11 @@ export default function ComponentsScreen({
           </main>
 
           <footer className="components-screen-footer">
-            <button data-tour="generate" onClick={onGenerate}>
+            <button
+              data-tour="generate"
+              onClick={onGenerate}
+              disabled={componentList.length === 0}
+            >
               Generate
             </button>
           </footer>

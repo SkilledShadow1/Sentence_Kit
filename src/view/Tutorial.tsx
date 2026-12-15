@@ -157,6 +157,7 @@ export function Tutorial({
 
       if (element) {
         setTargetRect(element.getBoundingClientRect());
+        // match the button's own corner shape (round buttons stay round)
         setTargetRadius(getComputedStyle(element).borderRadius || "8px");
       } else {
         setTargetRect(null);
@@ -165,11 +166,21 @@ export function Tutorial({
 
     const frame = requestAnimationFrame(updateTarget);
 
+    const element = document.querySelector(current.target);
+    const resizeObserver =
+      element && typeof ResizeObserver !== "undefined"
+        ? new ResizeObserver(updateTarget)
+        : null;
+    if (element) {
+      resizeObserver?.observe(element);
+    }
+
     window.addEventListener("resize", updateTarget);
     window.addEventListener("scroll", updateTarget, true);
 
     return () => {
       cancelAnimationFrame(frame);
+      resizeObserver?.disconnect();
       window.removeEventListener("resize", updateTarget);
       window.removeEventListener("scroll", updateTarget, true);
     };
