@@ -11,7 +11,10 @@ export interface CustomCardData {
 
 interface CustomCardsScreenProps {
   cards: CustomCardData[];
+  /** the most used tags, offered as clickable suggestions in the Add Card popup */
   tagOptions: string[];
+  /** every existing tag: fills the "Filter by tag" dropdown and matches typed tags */
+  filterTagOptions?: string[];
   onBack: () => void;
   onAddCard: (card: NewCustomCardData) => void;
   onDeleteCard: (id: string) => void;
@@ -21,6 +24,7 @@ interface CustomCardsScreenProps {
 export default function CustomCardsScreen({
   cards,
   tagOptions,
+  filterTagOptions,
   onBack,
   onAddCard,
   onDeleteCard,
@@ -87,7 +91,7 @@ export default function CustomCardsScreen({
           onChange={(event) => setSelectedTags(event.target.value)}
         >
           <option value="all">All Tags</option>
-          {tagOptions.map((tag) => (
+          {(filterTagOptions ?? tagOptions).map((tag) => (
             <option key={tag} value={tag}>
               {tag}
             </option>
