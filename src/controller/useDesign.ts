@@ -63,14 +63,20 @@ export interface ModelActions {
   /**
    * Create component.
    */
-  createComponent(tags: string[], name: string, type: "grammar" | "word"): void;
+  createComponent(tags: string[], name: string, type: "grammar" | "word", color?: string): void;
 
   /**
    * Edit a component. Tags and name are completely replaced by the ones given by this method.
    * @param tagUID - UID of the component to edit.
    * @note
    */
-  editComponent(compUID: string, tags: string[], name: string, type: "grammar" | "word"): void;
+  editComponent(
+    compUID: string,
+    tags: string[],
+    name: string,
+    type: "grammar" | "word",
+    color?: string,
+  ): void;
 
   /**
    * Delete a component.
@@ -375,11 +381,14 @@ export function useDesign(): SentenceKitController {
   }
 
   function handleColorFor(id: string): string {
-    let hash = 0;
-    for (const ch of id) {
-      hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
-    }
-    return `hsl(${(hash * 137.508) % 360}, 65%, 85%)`;
+    // a color the user picked for this component wins
+    const picked = CurrentComponents.get(id)?.[1].color;
+    if (picked) return picked;
+
+    // otherwise generate one
+    const index = [...CurrentComponents.keys()].indexOf(id);
+    const position = index >= 0 ? index : 0;
+    return `hsl(${(position * 137.508) % 360}, 65%, 85%)`;
   }
 
   function getComponentData(id: string, datapoint: number): number | Component | false {
@@ -436,8 +445,13 @@ export function useDesign(): SentenceKitController {
       console.error("Imported, but failed to save to the repository:", error);
     }
   }
-  function handleCreateComponent(tags: string[], name: string, type: "grammar" | "word"): void {
-    const component = new Component(name, tags, type);
+  function handleCreateComponent(
+    tags: string[],
+    name: string,
+    type: "grammar" | "word",
+    color?: string,
+  ): void {
+    const component = new Component(name, tags, type, undefined, color);
     updateComponents((components) => {
       components.set(component.id, [1, component]);
     });
@@ -452,8 +466,9 @@ export function useDesign(): SentenceKitController {
     tags: string[],
     name: string,
     type: "grammar" | "word",
+    color?: string,
   ): void {
-    const newComponent = new Component(name, tags, type, compUID);
+    const newComponent = new Component(name, tags, type, compUID, color);
     updateComponents((components) => {
       const count = components.get(compUID)?.[0] ?? 1;
       components.set(compUID, [count, newComponent]);

@@ -4,16 +4,28 @@ export interface NewComponentData {
   name: string;
   tags: string[];
   type: "word" | "grammar";
+  color?: string;
 }
 
+// Optional colors the user can pick instead of the automatic one
+const COLOR_PRESETS = [
+  "#F4A6A6", // red
+  "#FBD08A", // orange
+  "#E9ED8F", // yellow
+  "#9EE6A6", // green
+  "#8FE0E0", // teal
+  "#9DB7F5", // blue
+  "#D2A8F0", // purple
+  "#F6B0DA", // pink
+  "#E3C9A8", // tan
+  "#CFCFCF", // gray
+];
+
 interface EditComponentsScreenProps {
-  // The tags offered as suggestions: the most used tags across card data and components.
   tagOptions: string[];
   knownTags?: string[];
   onClose: () => void;
   onDone: (component: NewComponentData) => void;
-  // No component id here: NewComponentData doesn't carry one, and the parent
-  // already knows which component is being edited (if any).
   onDelete: () => void;
   initialData?: NewComponentData;
 }
@@ -30,6 +42,7 @@ export default function EditComponentsScreen({
   const [type, setType] = useState<"word" | "grammar">(initialData?.type ?? "word");
   const [tagsText, setTagsText] = useState<string[]>(initialData?.tags ?? []);
   const [tagInput, setTagInput] = useState("");
+  const [color, setColor] = useState<string | undefined>(initialData?.color);
 
   const handleTagToggle = (tagName: string) => {
     setTagsText((previous) =>
@@ -71,6 +84,7 @@ export default function EditComponentsScreen({
       name: name.trim(),
       type,
       tags: tagsText,
+      color,
     };
 
     onDone(newComponent);
@@ -168,6 +182,27 @@ export default function EditComponentsScreen({
               </div>
             )}
           </div>
+        </div>
+
+        {/* optional color */}
+        <div className="edit-component-field edit-component-color-field">
+          <label id="component-color-label">Color (optional)</label>
+          <div className="edit-component-colors" role="group" aria-labelledby="component-color-label">
+            {COLOR_PRESETS.map((preset) => (
+              <button
+                type="button"
+                key={preset}
+                className={`edit-component-color ${color === preset ? "selected" : ""}`}
+                style={{ backgroundColor: preset }}
+                onClick={() => setColor(color === preset ? undefined : preset)}
+                aria-label={`Use color ${preset}`}
+                aria-pressed={color === preset}
+              />
+            ))}
+          </div>
+          <small className="edit-component-color-hint">
+            {color ? "Click the selected color again to go back to automatic." : "Leave blank for an automatic color."}
+          </small>
         </div>
 
         {/* delete / done buttons */}
