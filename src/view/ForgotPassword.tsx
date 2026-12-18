@@ -1,3 +1,3 @@
 
-
-// don't worry about this for now
+// Left out due to time
+// Not required for a functioning interface
