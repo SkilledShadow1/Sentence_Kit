@@ -245,6 +245,12 @@
   font-weight: bold;
 }
 
+/* generate is unavailable until at least one component exists */
+.components-screen-footer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
 /* tutorial (?) button */
 .tutorial-button {
   position: fixed;
