@@ -127,7 +127,7 @@ export default function ComponentsScreen({
           <header className="components-screen-header">
             <h1>Components</h1>
             <div className="components-screen-header-buttons">
-              <button data-tour="custom-cards" onClick={() => setShowCustomCards(true)}>
+              <button data-tour="custom-cards" onClick={() => setShowCustomCards(true)} aria-label="Go to Custom Cards Screen">
                 Cards
               </button>
               <button data-tour="import-file" onClick={() => fileInputRef.current?.click()}>
@@ -155,7 +155,8 @@ export default function ComponentsScreen({
                   if (file) {
                     actions.addAnkiAPIFilepath(file);
                   }
-                }}
+                }} 
+                aria-label="accepts file types .apkg and .json"
               />
             </div>
           </header>

@@ -39,7 +39,7 @@ export interface ModelActions {
    * @out true - login success
    * @out string - login failure message
    */
-  login(username: string, password: string): true | string;
+  // login(username: string, password: string): true | string;
 
   /**
    * Logout.
@@ -53,7 +53,7 @@ export interface ModelActions {
    * @out true - Account creation succeeded.
    * @out string - Account creation failed, with message as to why.
    */
-  createAccount(email: string, password: string, confirmpassword: string): true | string;
+  // createAccount(email: string, password: string, confirmpassword: string): true | string;
 
   /**
    * Add Anki API path.
@@ -102,31 +102,14 @@ export interface ModelActions {
   deleteCustomCard(cardUID: string): void;
 
   /**
-   * Create a custom tag.
-   * I don't know how we want to do this yet.
-   */
-  createCustomTag(a: any): void;
-
-  /**
-   * Delete a user-defined tag.
-   * This assumes that our custom tags have a UID we can reference.
-   */
-  deleteCustomTag(customtagUID: any): void;
-
-  /**
-   * Assign a tag to a card.
-   */
-  assignTagToCard(cardUID: string, a: any): void;
-
-  /**
    * Send an emial request to the user's email inbox to reset their password.
    */
-  forgotPasswordRequest(email: string): void;
+  // forgotPasswordRequest(email: string): void;
 
   /**
    * Reset the user's password. Called once the user has recieved an email reset token from their email.
    */
-  resetPassword(email: string, username: string, forgotpasstoken: any): void;
+  // resetPassword(email: string, username: string, forgotpasstoken: any): void;
 
   /**
    * Roll all cards, drawing random terms from the selected components.
@@ -256,9 +239,9 @@ async function syncRepositoryComponents(
  */
 export function useDesign(): SentenceKitController {
   const actions: ModelActions = {
-    login: handleLogin,
+    // login: handleLogin,
     logout: handleLogout,
-    createAccount: handleCreateAccount,
+    // createAccount: handleCreateAccount,
     addAnkiAPIFilepath: handleAddAnkiAPIFilepath,
     createComponent: handleCreateComponent,
     editComponent: handleEditComponent,
@@ -267,11 +250,8 @@ export function useDesign(): SentenceKitController {
     createCustomCard: handleCreateCustomCard,
     editCustomCard: handleEditCustomCard,
     deleteCustomCard: handleDeleteCustomCard,
-    createCustomTag: handleCreateCustomTag,
-    deleteCustomTag: handleDeleteCustomTag,
-    assignTagToCard: handleAssignTagToCard,
-    forgotPasswordRequest: handleForgotPasswordRequest,
-    resetPassword: handleResetPassword,
+    // forgotPasswordRequest: handleForgotPasswordRequest,
+    // resetPassword: handleResetPassword,
     getComponent: (id) => {
       return getComponentData(id, 1) as Component | false;
     },
@@ -412,7 +392,7 @@ export function useDesign(): SentenceKitController {
   function handleLogout(): boolean {
     return false;
   }
-
+  /**
   function handleLogin(username: string, password: string): string | true {
     throw new Error("Function not implemented.");
   }
@@ -424,7 +404,7 @@ export function useDesign(): SentenceKitController {
   ): string | true {
     throw new Error("Function not implemented.");
   }
-
+  */
   async function handleAddAnkiAPIFilepath(APIFile: File): Promise<void> {
     const previousCards = [...CurrentAnkiFile.getCards()];
 
@@ -549,19 +529,7 @@ export function useDesign(): SentenceKitController {
       .then(() => syncRepositoryCards(CurrentAnkiFile.getCards()))
       .catch((error) => console.error("Failed to sync repository:", error));
   }
-
-  function handleCreateCustomTag(a: any): void {
-    throw new Error("Function not implemented.");
-  }
-
-  function handleDeleteCustomTag(customtagUID: any): void {
-    throw new Error("Function not implemented.");
-  }
-
-  function handleAssignTagToCard(cardUID: string, a: any): void {
-    throw new Error("Function not implemented.");
-  }
-
+  /** 
   function handleForgotPasswordRequest(email: string): void {
     throw new Error("Function not implemented.");
   }
@@ -569,7 +537,7 @@ export function useDesign(): SentenceKitController {
   function handleResetPassword(email: string, username: string, forgotpasstoken: any): void {
     throw new Error("Function not implemented.");
   }
-
+  */
   // Final return statement, creating the controller. Add all other state info relevant to the model here.
   return {
     actions,

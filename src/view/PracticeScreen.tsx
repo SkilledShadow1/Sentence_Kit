@@ -84,15 +84,15 @@ const handleReroll = () => {
         </section>
         <aside className="practice-actions" data-tour="practice-actions">
           <button onClick={handleTranslateAll}>Translate Terms</button>
-          <button onClick={handleReroll}>Reroll</button>
+          <button onClick={handleReroll} aria-label="Reroll terms">Reroll</button>
         </aside>
       </div>
       <section className="practice-text-box" data-tour="practice-input">
-        <input type="text" placeholder="Practice writing your sentence here" />
+        <input type="text" placeholder="Practice writing your sentence here" aria-label="Practice writing your sentence in this text box"/>
       </section>
       <footer className="practice-footer">
-        <button className="back-arrow" onClick={onBackArrow}>⬅︎</button>
-        <button className="tutorial" onClick={onTutorial}>?</button>
+        <button className="back-arrow" onClick={onBackArrow} aria-label="Go back to Component Screen">⬅︎</button>
+        <button className="tutorial" onClick={onTutorial} aria-label="Open tutorial">?</button>
       </footer>
     </div>
   );
