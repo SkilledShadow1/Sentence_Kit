@@ -9,6 +9,7 @@ export interface ComponentRecord {
   name: string;
   tags: string[];
   type: "word" | "grammar";
+  color?: string;
 }
 
 // Has a name and a list of tags, can get a random flashcard that fits that amount of flags.
@@ -16,6 +17,9 @@ export class Component {
   public name: string;
   public readonly tags: Map<string, boolean> = new Map();
   public type: "word" | "grammar";
+
+  // Optional color picked by the user. When undefined, colorFor generates one.
+  public color: string | undefined;
 
   // Used for editing. Should be generated when this component is created!
   public readonly id: string;
@@ -26,6 +30,7 @@ export class Component {
     tags: string[],
     type: "word" | "grammar",
     id: string = crypto.randomUUID(),
+    color?: string,
   ) {
     this.name = name;
     this.id = id;
@@ -33,6 +38,7 @@ export class Component {
       this.tags.set(i, true);
     }
     this.type = type;
+    this.color = color;
   }
 
   // Adds a tag to the list of tags.
@@ -47,7 +53,7 @@ export class Component {
 
   /** Restore a component while preserving the ID stored with it. */
   public static fromRecord(record: ComponentRecord): Component {
-    return new Component(record.name, record.tags, record.type, record.id);
+    return new Component(record.name, record.tags, record.type, record.id, record.color);
   }
 
   /** Create a plain serializable copy of this component for persistence. */
@@ -57,6 +63,7 @@ export class Component {
       name: this.name,
       tags: [...this.tags.keys()],
       type: this.type,
+      color: this.color,
     };
   }
 

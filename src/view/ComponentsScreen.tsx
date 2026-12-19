@@ -37,6 +37,7 @@ export default function ComponentsScreen({
     term: card.term,
     definition: card.definition,
     tags: toTagNames(card.tags),
+    fromAnki: card.ankiPackage !== undefined,
   }));
 
   const [showCustomCards, setShowCustomCards] = useState(false);
@@ -48,7 +49,12 @@ export default function ComponentsScreen({
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const handleAddComponent = (newComponent: NewComponentData) => {
-    actions.createComponent(newComponent.tags, newComponent.name, newComponent.type);
+    actions.createComponent(
+      newComponent.tags,
+      newComponent.name,
+      newComponent.type,
+      newComponent.color,
+    );
     setIsPopupOpen(false);
     if (tutorialStep === "component-popup") {
       onTutorialStepChange("component-cards");
@@ -57,16 +63,28 @@ export default function ComponentsScreen({
 
   const handleEditComponent = (updated: NewComponentData) => {
     if (editComponentId !== null) {
-      actions.editComponent(editComponentId, updated.tags, updated.name, updated.type);
+      actions.editComponent(
+        editComponentId,
+        updated.tags,
+        updated.name,
+        updated.type,
+        updated.color,
+      );
     }
     setIsPopupOpen(false);
     setEditingComponentId(null);
   };
 
   const handleDeleteComponent = () => {
-    if (editComponentId !== null) {
-      actions.deleteComponent(editComponentId);
-    }
+    if (editComponentId === null) return;
+
+    const component = CurrentComponents.get(editComponentId)?.[1];
+    const confirmed = window.confirm(
+      `Are you sure you want to delete ${component ? `"${component.name}"` : "this component"}? This can't be undone.`,
+    );
+    if (!confirmed) return;
+
+    actions.deleteComponent(editComponentId);
     setIsPopupOpen(false);
     setEditingComponentId(null);
   };
@@ -78,6 +96,7 @@ export default function ComponentsScreen({
     type: component.type,
     tags: [...component.tags.keys()],
     color: actions.colorFor(component.id),
+    customColor: component.color,
   }));
 
   // Every tag that exists on card data (imported Anki cards and custom cards).
@@ -238,6 +257,7 @@ export default function ComponentsScreen({
                         name: component.name,
                         type: component.type,
                         tags: component.tags,
+                        color: component.customColor,
                       };
                     })()
                   : undefined

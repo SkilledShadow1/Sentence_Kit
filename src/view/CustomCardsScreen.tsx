@@ -2,11 +2,18 @@ import { useState } from "react";
 import AddCustomCardPopup, { type NewCustomCardData } from "./AddCustomCardPopup";
 import "./CustomCardsScreen.css";
 
+const SOURCE_BADGE = {
+  anki: { src: "/images/ankiLogo.png", alt: "Imported from Anki" },
+  // Not added yet, it should just be blank visually
+  custom: { src: "/images/customCardLogo.png", alt: "Custom card" },
+} as const;
+
 export interface CustomCardData {
   id: string;
   term: string;
   definition: string;
   tags: string[];
+  fromAnki: boolean;
 }
 
 interface CustomCardsScreenProps {
@@ -122,13 +129,32 @@ export default function CustomCardsScreen({
                 </div>
               </div>
 
-              <div className="custom-card-actions">
-                <button aria-label={`Edit ${card.term}`} onClick={() => setEditingCardId(card.id)}>
-                  ✏️
-                </button>
-                <button aria-label={`Delete ${card.term}`} onClick={() => onDeleteCard(card.id)}>
-                  🗑️
-                </button>
+              <div className="custom-card-side">
+                <div className="custom-card-actions">
+                  <button
+                    aria-label={`Edit ${card.term}`}
+                    onClick={() => setEditingCardId(card.id)}
+                  >
+                    ✏️
+                  </button>
+                  <button aria-label={`Delete ${card.term}`} onClick={() => onDeleteCard(card.id)}>
+                    🗑️
+                  </button>
+                </div>
+                <img
+                  className="custom-card-source"
+                  src={card.fromAnki ? SOURCE_BADGE.anki.src : SOURCE_BADGE.custom.src}
+                  alt={card.fromAnki ? SOURCE_BADGE.anki.alt : SOURCE_BADGE.custom.alt}
+                  title={card.fromAnki ? SOURCE_BADGE.anki.alt : SOURCE_BADGE.custom.alt}
+                  width={56}
+                  height={56}
+                  loading="lazy"
+                  decoding="async"
+                  //failsafe: if the png is missing, leave the spot blank
+                  onError={(event) => {
+                    event.currentTarget.style.visibility = "hidden";
+                  }}
+                />
               </div>
             </div>
           ))

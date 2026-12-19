@@ -245,6 +245,12 @@
   font-weight: bold;
 }
 
+/* generate is unavailable until at least one component exists */
+.components-screen-footer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
 /* tutorial (?) button */
 .tutorial-button {
   position: fixed;
@@ -440,6 +446,39 @@
 
 .edit-component-suggested-tag:hover {
   background-color: #d5d5d5;
+}
+
+/* optional color presets */
+.edit-component-color-field {
+  gap: 8px;
+}
+
+.edit-component-colors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.edit-component-color {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 2px solid #bbb;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.edit-component-color:hover {
+  border-color: #666;
+}
+
+.edit-component-color.selected {
+  border: 3px solid #333;
+}
+
+.edit-component-color-hint {
+  color: #777;
+  font-size: 12px;
 }
 
 /* word/grammar switch */

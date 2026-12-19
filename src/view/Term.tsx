@@ -15,7 +15,7 @@ export function Term({card, onTermClicked, termShown, translated, color}: TermPr
         onClick={
           () => {onTermClicked(termShown === card.term ? card.definition : card.term)}
         }
-        aria-label="Flipped term"
+        aria-label={`${card.type} term: ${termShown}${translated ? " (translated)" : ""}. Click to translate.`}
       >
         <span className="term-type">{card.type === "word" ? "W" : "G"}</span>
         <div className="term-shown">{termShown}</div>

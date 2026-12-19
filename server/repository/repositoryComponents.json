@@ -1,11 +1,26 @@
 [
   {
-    "id": "c3eb8fac-e303-41fe-b8a1-5e94dd0bbdf6",
-    "name": "Noun",
+    "id": "594441d6-9c80-4749-ae79-37e0c072170b",
+    "name": "Nouns",
     "tags": [
-      "noun",
-      "grammar",
-      "onomatopoeia"
+      "noun"
+    ],
+    "type": "word"
+  },
+  {
+    "id": "b90e26df-3471-4182-a8d2-1b08515b942d",
+    "name": "Tense",
+    "tags": [
+      "tense"
+    ],
+    "type": "grammar"
+  },
+  {
+    "id": "ea3676c8-0c54-4860-9e83-277f2179ee05",
+    "name": "Misc",
+    "tags": [
+      "onomatopoeia",
+      "expression"
     ],
     "type": "word"
   }

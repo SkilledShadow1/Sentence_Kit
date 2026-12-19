@@ -39,7 +39,7 @@ export interface ModelActions {
    * @out true - login success
    * @out string - login failure message
    */
-  login(username: string, password: string): true | string;
+  // login(username: string, password: string): true | string;
 
   /**
    * Logout.
@@ -53,7 +53,7 @@ export interface ModelActions {
    * @out true - Account creation succeeded.
    * @out string - Account creation failed, with message as to why.
    */
-  createAccount(email: string, password: string, confirmpassword: string): true | string;
+  // createAccount(email: string, password: string, confirmpassword: string): true | string;
 
   /**
    * Add Anki API path.
@@ -63,14 +63,20 @@ export interface ModelActions {
   /**
    * Create component.
    */
-  createComponent(tags: string[], name: string, type: "grammar" | "word"): void;
+  createComponent(tags: string[], name: string, type: "grammar" | "word", color?: string): void;
 
   /**
    * Edit a component. Tags and name are completely replaced by the ones given by this method.
    * @param tagUID - UID of the component to edit.
    * @note
    */
-  editComponent(compUID: string, tags: string[], name: string, type: "grammar" | "word"): void;
+  editComponent(
+    compUID: string,
+    tags: string[],
+    name: string,
+    type: "grammar" | "word",
+    color?: string,
+  ): void;
 
   /**
    * Delete a component.
@@ -102,31 +108,14 @@ export interface ModelActions {
   deleteCustomCard(cardUID: string): void;
 
   /**
-   * Create a custom tag.
-   * I don't know how we want to do this yet.
-   */
-  createCustomTag(a: any): void;
-
-  /**
-   * Delete a user-defined tag.
-   * This assumes that our custom tags have a UID we can reference.
-   */
-  deleteCustomTag(customtagUID: any): void;
-
-  /**
-   * Assign a tag to a card.
-   */
-  assignTagToCard(cardUID: string, a: any): void;
-
-  /**
    * Send an emial request to the user's email inbox to reset their password.
    */
-  forgotPasswordRequest(email: string): void;
+  // forgotPasswordRequest(email: string): void;
 
   /**
    * Reset the user's password. Called once the user has recieved an email reset token from their email.
    */
-  resetPassword(email: string, username: string, forgotpasstoken: any): void;
+  // resetPassword(email: string, username: string, forgotpasstoken: any): void;
 
   /**
    * Roll all cards, drawing random terms from the selected components.
@@ -256,9 +245,9 @@ async function syncRepositoryComponents(
  */
 export function useDesign(): SentenceKitController {
   const actions: ModelActions = {
-    login: handleLogin,
+    // login: handleLogin,
     logout: handleLogout,
-    createAccount: handleCreateAccount,
+    // createAccount: handleCreateAccount,
     addAnkiAPIFilepath: handleAddAnkiAPIFilepath,
     createComponent: handleCreateComponent,
     editComponent: handleEditComponent,
@@ -267,11 +256,8 @@ export function useDesign(): SentenceKitController {
     createCustomCard: handleCreateCustomCard,
     editCustomCard: handleEditCustomCard,
     deleteCustomCard: handleDeleteCustomCard,
-    createCustomTag: handleCreateCustomTag,
-    deleteCustomTag: handleDeleteCustomTag,
-    assignTagToCard: handleAssignTagToCard,
-    forgotPasswordRequest: handleForgotPasswordRequest,
-    resetPassword: handleResetPassword,
+    // forgotPasswordRequest: handleForgotPasswordRequest,
+    // resetPassword: handleResetPassword,
     getComponent: (id) => {
       return getComponentData(id, 1) as Component | false;
     },
@@ -395,11 +381,14 @@ export function useDesign(): SentenceKitController {
   }
 
   function handleColorFor(id: string): string {
-    let hash = 0;
-    for (const ch of id) {
-      hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
-    }
-    return `hsl(${(hash * 137.508) % 360}, 65%, 85%)`;
+    // a color the user picked for this component wins
+    const picked = CurrentComponents.get(id)?.[1].color;
+    if (picked) return picked;
+
+    // otherwise generate one
+    const index = [...CurrentComponents.keys()].indexOf(id);
+    const position = index >= 0 ? index : 0;
+    return `hsl(${(position * 137.508) % 360}, 65%, 85%)`;
   }
 
   function getComponentData(id: string, datapoint: number): number | Component | false {
@@ -412,7 +401,7 @@ export function useDesign(): SentenceKitController {
   function handleLogout(): boolean {
     return false;
   }
-
+  /**
   function handleLogin(username: string, password: string): string | true {
     throw new Error("Function not implemented.");
   }
@@ -424,7 +413,7 @@ export function useDesign(): SentenceKitController {
   ): string | true {
     throw new Error("Function not implemented.");
   }
-
+  */
   async function handleAddAnkiAPIFilepath(APIFile: File): Promise<void> {
     const previousCards = [...CurrentAnkiFile.getCards()];
 
@@ -456,8 +445,13 @@ export function useDesign(): SentenceKitController {
       console.error("Imported, but failed to save to the repository:", error);
     }
   }
-  function handleCreateComponent(tags: string[], name: string, type: "grammar" | "word"): void {
-    const component = new Component(name, tags, type);
+  function handleCreateComponent(
+    tags: string[],
+    name: string,
+    type: "grammar" | "word",
+    color?: string,
+  ): void {
+    const component = new Component(name, tags, type, undefined, color);
     updateComponents((components) => {
       components.set(component.id, [1, component]);
     });
@@ -472,8 +466,9 @@ export function useDesign(): SentenceKitController {
     tags: string[],
     name: string,
     type: "grammar" | "word",
+    color?: string,
   ): void {
-    const newComponent = new Component(name, tags, type, compUID);
+    const newComponent = new Component(name, tags, type, compUID, color);
     updateComponents((components) => {
       const count = components.get(compUID)?.[0] ?? 1;
       components.set(compUID, [count, newComponent]);
@@ -549,19 +544,7 @@ export function useDesign(): SentenceKitController {
       .then(() => syncRepositoryCards(CurrentAnkiFile.getCards()))
       .catch((error) => console.error("Failed to sync repository:", error));
   }
-
-  function handleCreateCustomTag(a: any): void {
-    throw new Error("Function not implemented.");
-  }
-
-  function handleDeleteCustomTag(customtagUID: any): void {
-    throw new Error("Function not implemented.");
-  }
-
-  function handleAssignTagToCard(cardUID: string, a: any): void {
-    throw new Error("Function not implemented.");
-  }
-
+  /** 
   function handleForgotPasswordRequest(email: string): void {
     throw new Error("Function not implemented.");
   }
@@ -569,7 +552,7 @@ export function useDesign(): SentenceKitController {
   function handleResetPassword(email: string, username: string, forgotpasstoken: any): void {
     throw new Error("Function not implemented.");
   }
-
+  */
   // Final return statement, creating the controller. Add all other state info relevant to the model here.
   return {
     actions,
