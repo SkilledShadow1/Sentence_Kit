@@ -195,4 +195,70 @@ test.describe("Edit Component pop-up", () => {
     await expect(componentsHeading(page)).toBeVisible();
     await expect(componentCard(page, name)).toBeVisible();
   });
+
+  test("Done stays disabled until the component has a name", async ({ page }) => {
+    await openApp(page);
+    await page.getByRole("button", { name: "Add component" }).click();
+    const dialog = componentDialog(page);
+    const done = dialog.getByRole("button", { name: "Done" });
+
+    await expect(done).toBeDisabled();
+    await dialog.getByLabel("Component Name").fill("   ");
+    await expect(done).toBeDisabled();
+
+    const name = `  Named ${uniqueId()}  `;
+    await dialog.getByLabel("Component Name").fill(name);
+    await done.click();
+    await expect(componentCard(page, name.trim())).toBeVisible();
+  });
+
+  test("typing a known tag in different capitals reuses the existing spelling", async ({ page }) => {
+    const tag = `Animal${uniqueId()}`;
+    await openApp(page, new MockRepository([makeCard({ term: `perro-${tag}`, definition: "dog", tags: [tag] })]));
+    await page.getByRole("button", { name: "Add component" }).click();
+
+    await addTags(componentDialog(page).getByLabel("Associated Tags"), [tag.toLowerCase()]);
+
+    await expect(componentDialog(page).getByRole("button", { name: `Remove ${tag} tag` })).toBeVisible();
+  });
+
+  test("cancelling the delete confirmation keeps the component", async ({ page }) => {
+    await openApp(page);
+    const name = `Keep ${uniqueId()}`;
+    await createComponent(page, { name });
+
+    let message = "";
+    page.once("dialog", (dialog) => {
+      message = dialog.message();
+      void dialog.dismiss();
+    });
+    await page.getByRole("heading", { name, level: 3 }).click();
+    await componentDialog(page).getByRole("button", { name: /delete( component)?/i }).click();
+
+    expect(message).toContain(name);
+    await expect(componentDialog(page)).toBeVisible();
+    await componentDialog(page).getByRole("button", { name: "Close popup" }).click();
+    await expect(componentCard(page, name)).toBeVisible();
+    await expect(page.getByRole("button", { name: "Generate", exact: true })).toBeEnabled();
+  });
+
+  test("the popup suggests the five most-used tags, most used first", async ({ page }) => {
+    const id = uniqueId();
+    const usage = { a: 6, b: 5, c: 4, d: 3, e: 2, f: 1 };
+    const cards = Object.entries(usage).flatMap(([tag, count]) =>
+      Array.from({ length: count }, (_, index) =>
+        makeCard({ term: `${tag}-${index}-${id}`, definition: "x", tags: [`${tag}-${id}`] }),
+      ),
+    );
+    await openApp(page, new MockRepository(cards));
+
+    await page.getByRole("button", { name: "Add component" }).click();
+    const suggestions = componentDialog(page).locator(".edit-component-suggested-tag");
+    await expect(suggestions).toHaveText(["a", "b", "c", "d", "e"].map((tag) => `${tag}-${id}`));
+
+    // A suggestion already on the component is not offered again.
+    await suggestions.first().click();
+    await expect(componentDialog(page).getByRole("button", { name: `Remove a-${id} tag` })).toBeVisible();
+    await expect(suggestions).toHaveText(["b", "c", "d", "e"].map((tag) => `${tag}-${id}`));
+  });
 });

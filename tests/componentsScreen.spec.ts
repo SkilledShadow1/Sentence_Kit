@@ -8,7 +8,9 @@ import { AnkiFileReader } from "../src/repository/AnkiPackConnector.ts";
 import {
   EXAMPLE_APKG,
   EXAMPLE_APKG_PATH,
+  MockComponentRepository,
   MockRepository,
+  setComponentQuantity,
   distinctFlashcards,
   componentCard,
   componentDialog,
@@ -186,5 +188,89 @@ test.describe("Components screen", () => {
     await expect.poll(() => distinctFlashcards(repository.ankiRecords())).toBe(EXAMPLE_APKG.distinctFlashcards);
     expect(new Set(repository.ankiRecords().map((record) => record.ankiPackage)).size).toBe(1);
     expect(repository.find(custom.term)).toBeDefined();
+  });
+
+  test("F29: a file that is not a valid Anki package is rejected without breaking the app", async ({ page }) => {
+    const errors: Error[] = [];
+    page.on("pageerror", (error) => errors.push(error));
+    const custom = makeCard({ term: `custom-${uniqueId()}`, definition: "mine" });
+    const repository = await openApp(page, new MockRepository([custom]));
+
+    const failure = page.waitForEvent("console", (message) => message.text().includes("Failed to read Anki file"));
+    await page.locator('input[type="file"]').setInputFiles({
+      name: "broken.apkg",
+      mimeType: "application/octet-stream",
+      buffer: Buffer.from("this is not an Anki package"),
+    });
+
+    await failure;
+    await expect(page.getByTitle("broken.apkg")).toHaveCount(0);
+    expect(repository.ankiRecords()).toEqual([]);
+    expect(repository.find(custom.term)).toBeDefined();
+    await createComponent(page, { name: `After bad import ${uniqueId()}` });
+    expect(errors).toEqual([]);
+  });
+
+  test("F22: the Logout button is shown but disabled, since there are no accounts", async ({ page }) => {
+    await openApp(page);
+
+    const logout = page.getByRole("button", { name: /logout/i });
+    await expect(logout).toBeVisible();
+    await expect(logout).toBeDisabled();
+  });
+
+  test("a component's term quantity stays between 0 and 50", async ({ page }) => {
+    await openApp(page);
+    const name = `Quantity ${uniqueId()}`;
+    await createComponent(page, { name });
+    const card = componentCard(page, name);
+    const quantity = card.locator(".component-quantity-controls span");
+
+    await setComponentQuantity(page, name, 0);
+    await card.getByRole("button", { name: `Decrease ${name} quantity` }).click();
+    await expect(quantity).toHaveText("0");
+
+    await setComponentQuantity(page, name, 50);
+    await card.getByRole("button", { name: `Increase ${name} quantity` }).click();
+    await expect(quantity).toHaveText("50");
+  });
+});
+
+test.describe("Component colors", () => {
+  const background = (page: Page, name: string) =>
+    componentCard(page, name).evaluate((element) => getComputedStyle(element).backgroundColor);
+
+  test("components without a picked color each get a different automatic color", async ({ page }) => {
+    await openApp(page);
+    const names = [1, 2, 3, 4].map((index) => `Auto ${index} ${uniqueId()}`);
+    for (const name of names) await createComponent(page, { name });
+
+    const colors = await Promise.all(names.map((name) => background(page, name)));
+    expect(new Set(colors).size).toBe(names.length);
+  });
+
+  test("a picked preset color is used and saved, and clicking it again goes back to automatic", async ({
+    page,
+  }) => {
+    const components = new MockComponentRepository();
+    await openApp(page, new MockRepository(), components);
+    const name = `Colored ${uniqueId()}`;
+    await createComponent(page, { name });
+    const automatic = await background(page, name);
+
+    await page.getByRole("heading", { name, level: 3 }).click();
+    const preset = componentDialog(page).getByRole("button", { name: "Use color #9DB7F5" });
+    await preset.click();
+    await expect(preset).toHaveAttribute("aria-pressed", "true");
+    await componentDialog(page).getByRole("button", { name: "Done" }).click();
+
+    expect(await background(page, name)).toBe("rgb(157, 183, 245)");
+    await expect.poll(() => components.records.find((record) => record.name === name)?.color).toBe("#9DB7F5");
+
+    await page.getByRole("heading", { name, level: 3 }).click();
+    await componentDialog(page).getByRole("button", { name: "Use color #9DB7F5" }).click();
+    await componentDialog(page).getByRole("button", { name: "Done" }).click();
+
+    expect(await background(page, name)).toBe(automatic);
   });
 });

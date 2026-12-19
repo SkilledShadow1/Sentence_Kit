@@ -51,6 +51,47 @@ test.describe("Unit: drawing practice terms", () => {
     expect(card.term).toBe(`perro-${tag}`);
     expect(card.definition).toBe("dog");
   });
+
+  test("a component whose tags match no cards draws nothing", () => {
+    const component = new Component("Empty", [`missing-${uniqueId()}`], "word");
+
+    expect(component.getListOfFlashcards(SKCollection.getInstance())).toEqual([]);
+  });
+
+  test("drawn cards are labelled with the component's type and ID", () => {
+    const collection = SKCollection.getInstance();
+    const tag = `typed-${uniqueId()}`;
+    collection.addCard(new Card({ term: `term-${tag}`, definition: "x", tags: [tag] }));
+    const component = new Component("Typed", [tag], "grammar");
+
+    const [card] = component.getListOfFlashcards(collection);
+
+    expect(card.type).toBe("grammar");
+    expect(card.componentId).toBe(component.id);
+  });
+});
+
+test.describe("Practice screen edge cases", () => {
+  test("asking for more terms than a component has cards shows each card once", async ({ page }) => {
+    const { cards } = await openPracticeScreen(page, { count: 2, quantity: 5 });
+
+    const shown = await shownTerms(page);
+    expect(shown.sort()).toEqual(cards.map((card) => card.term).sort());
+  });
+
+  test("a component whose tags match no cards generates an empty practice screen", async ({ page }) => {
+    const errors: Error[] = [];
+    page.on("pageerror", (error) => errors.push(error));
+    await openApp(page);
+    await createComponent(page, { name: `Empty ${uniqueId()}`, tags: [`missing-${uniqueId()}`] });
+
+    await generate(page);
+
+    await expect(practiceTerms(page)).toHaveCount(0);
+    await page.getByRole("button", { name: "Reroll" }).click();
+    await expect(practiceTerms(page)).toHaveCount(0);
+    expect(errors).toEqual([]);
+  });
 });
 
 test.describe("Practice screen", () => {

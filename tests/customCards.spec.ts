@@ -139,6 +139,23 @@ test.describe("Custom Card screen", () => {
     await expect(customCard(page, original.term)).toHaveCount(0);
   });
 
+  test("F28: the Cards button opens the Cards screen, and + Add Card opens the Add Custom Card popup", async ({
+    page,
+  }) => {
+    const custom = makeCard({ term: `custom-${uniqueId()}`, definition: "mine" });
+    const anki = makeCard({ term: `anki-${uniqueId()}`, definition: "imported", tags: ["verb"], ankiPackage: "deck" });
+    await openApp(page, new MockRepository([custom, anki]));
+
+    await page.getByRole("button", { name: "Cards", exact: true }).click();
+    await expect(customCardsHeading(page)).toBeVisible();
+    // The Cards screen lists imported Anki cards alongside custom ones.
+    await expect(customCard(page, custom.term)).toBeVisible();
+    await expect(customCard(page, anki.term)).toBeVisible();
+
+    await page.getByRole("button", { name: "+ Add Card" }).click();
+    await expect(page.getByRole("dialog").getByRole("heading", { name: "Add Custom Card" })).toBeVisible();
+  });
+
   test("F13: the back button returns to the Components screen", async ({ page }) => {
     await openApp(page);
     await openCustomCards(page);
@@ -162,6 +179,114 @@ test.describe("Custom Card screen", () => {
 
     const selected = await dialog.getByRole("button", { name: /^Remove .* tag$/ }).count();
     expect(selected).toBeLessThanOrEqual(REASONABLE_TAG_LIMIT);
+  });
+});
+
+test.describe("Custom Card screen: delete, search and filter", () => {
+  const animalCards = () => {
+    const id = uniqueId();
+    return {
+      perro: makeCard({ term: `perro-${id}`, definition: "dog", tags: [`animal-${id}`] }),
+      gato: makeCard({ term: `gato-${id}`, definition: "Cat", tags: [`animal-${id}`, `pet-${id}`] }),
+      mesa: makeCard({ term: `mesa-${id}`, definition: "table", tags: [`object-${id}`] }),
+      tag: (name: string) => `${name}-${id}`,
+    };
+  };
+
+  test("F12: the delete button removes a custom card from the screen and the server", async ({ page }) => {
+    const { perro, gato } = animalCards();
+    const repository = await openApp(page, new MockRepository([perro, gato]));
+    await openCustomCards(page);
+
+    await page.getByRole("button", { name: `Delete ${perro.term}` }).click();
+
+    await expect(customCard(page, perro.term)).toHaveCount(0);
+    await expect(customCard(page, gato.term)).toBeVisible();
+    await expect.poll(() => repository.find(perro.term)).toBeUndefined();
+
+    await page.reload();
+    await openCustomCards(page);
+    await expect(customCard(page, perro.term)).toHaveCount(0);
+  });
+
+  test("searching matches the term or the definition, ignoring case", async ({ page }) => {
+    const { perro, gato, mesa } = animalCards();
+    await openApp(page, new MockRepository([perro, gato, mesa]));
+    await openCustomCards(page);
+    const search = page.getByLabel("Search cards");
+
+    await search.fill(perro.term.toUpperCase());
+    await expect(page.locator(".custom-card")).toHaveCount(1);
+    await expect(customCard(page, perro.term)).toBeVisible();
+
+    await search.fill("  cat ");
+    await expect(page.locator(".custom-card")).toHaveCount(1);
+    await expect(customCard(page, gato.term)).toBeVisible();
+
+    await search.fill("");
+    await expect(page.locator(".custom-card")).toHaveCount(3);
+  });
+
+  test("filtering by tag shows only cards with that tag, combined with the search", async ({ page }) => {
+    const { perro, gato, mesa, tag } = animalCards();
+    await openApp(page, new MockRepository([perro, gato, mesa]));
+    await openCustomCards(page);
+    const filter = page.getByLabel("Filter by tag");
+
+    await filter.selectOption(tag("animal"));
+    await expect(page.locator(".custom-card")).toHaveCount(2);
+    await expect(customCard(page, mesa.term)).toHaveCount(0);
+
+    await page.getByLabel("Search cards").fill("dog");
+    await expect(page.locator(".custom-card")).toHaveCount(1);
+    await expect(customCard(page, perro.term)).toBeVisible();
+
+    await filter.selectOption("all");
+    await page.getByLabel("Search cards").fill("");
+    await expect(page.locator(".custom-card")).toHaveCount(3);
+  });
+
+  test("the Add Card popup can't be submitted until term and definition are filled in", async ({ page }) => {
+    await openApp(page);
+    await openCustomCards(page);
+    await page.getByRole("button", { name: "+ Add Card" }).click();
+    const dialog = page.getByRole("dialog");
+    const done = dialog.getByRole("button", { name: "Done" });
+
+    await expect(done).toBeDisabled();
+    await dialog.getByLabel("Target Language Term").fill("perro");
+    await expect(done).toBeDisabled();
+    await dialog.getByLabel("English Translation").fill("   ");
+    await expect(done).toBeDisabled();
+    await dialog.getByLabel("English Translation").fill("dog");
+    await expect(done).toBeEnabled();
+  });
+
+  test("closing the Add Card popup discards the card", async ({ page }) => {
+    const repository = await openApp(page);
+    await openCustomCards(page);
+    await page.getByRole("button", { name: "+ Add Card" }).click();
+    const dialog = page.getByRole("dialog");
+    const term = `discarded-${uniqueId()}`;
+    await dialog.getByLabel("Target Language Term").fill(term);
+    await dialog.getByLabel("English Translation").fill("gone");
+
+    await dialog.getByRole("button", { name: "Close popup" }).click();
+
+    await expect(dialog).toBeHidden();
+    await expect(customCard(page, term)).toHaveCount(0);
+    expect(repository.find(term)).toBeUndefined();
+  });
+
+  test("a search that matches nothing shows the empty message", async ({ page }) => {
+    const { perro } = animalCards();
+    await openApp(page, new MockRepository([perro]));
+    await openCustomCards(page);
+
+    await page.getByLabel("Search cards").fill(`no-match-${uniqueId()}`);
+
+    await expect(page.locator(".custom-card")).toHaveCount(0);
+    await expect(page.locator(".custom-cards-empty")).toBeVisible();
   });
 });
 
@@ -282,6 +407,31 @@ test.describe("Tutorial", () => {
     await expect(tutorialTitle(page)).toHaveText("Build Your Component");
     await expect(page.getByAltText("Sentence Kit parrot pointing to the feature")).toBeVisible();
     await expectTutorialImagesLoaded(page);
+  });
+
+  test("F27: the tutorial stays open until its close button is pressed", async ({ page }) => {
+    await openApp(page);
+    await openTutorial(page);
+    await tutorialPanel(page).getByRole("button", { name: "Next" }).click();
+    await expect(tutorialPanel(page)).toBeVisible();
+
+    await tutorialPanel(page).getByRole("button", { name: "Close tutorial" }).click();
+    await expect(tutorialPanel(page)).toBeHidden();
+    await expect(componentsHeading(page)).toBeVisible();
+  });
+
+  test("F16: the tutorial's Back button is disabled on the first step and returns to the previous one", async ({
+    page,
+  }) => {
+    await openApp(page);
+    await openTutorial(page);
+    const back = tutorialPanel(page).getByRole("button", { name: "Back" });
+
+    await expect(back).toBeDisabled();
+    await tutorialPanel(page).getByRole("button", { name: "Next" }).click();
+    await expect(tutorialTitle(page)).toHaveText("Import Your File");
+    await back.click();
+    await expect(tutorialTitle(page)).toHaveText("Hey! Welcome to Sentence Kit!");
   });
 
   test("F16: adding a custom card does not open the tutorial", async ({ page }) => {
