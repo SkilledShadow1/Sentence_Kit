@@ -2,14 +2,13 @@
 
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { Card } from "../model/Card.ts";
-import { SKCollection } from "../model/SKCollection.ts";
-import { AnkiFileReader } from "../repository/AnkiPackConnector.ts";
+import { Card } from "../src/model/Card.ts";
+import { SKCollection } from "../src/model/SKCollection.ts";
+import { AnkiFileReader } from "../src/repository/AnkiPackConnector.ts";
 import {
   EXAMPLE_APKG,
   EXAMPLE_APKG_PATH,
   MockRepository,
-  auth,
   distinctFlashcards,
   componentCard,
   componentDialog,
@@ -90,22 +89,6 @@ test.describe("Unit: Anki import", () => {
 });
 
 test.describe("Components screen", () => {
-  test("F22: logging out returns to the Login page and revokes the login", async ({ page }) => {
-    await openApp(page);
-
-    const logout = auth.logout(page);
-    await expect(logout).toBeEnabled();
-    await logout.click();
-
-    await expect(auth.loginHeading(page)).toBeVisible();
-    await expect(componentsHeading(page)).toBeHidden();
-
-    // The token is revoked: a reload does not sign the user back in.
-    await page.reload();
-    await expect(auth.loginHeading(page)).toBeVisible();
-    await expect(componentsHeading(page)).toBeHidden();
-  });
-
   test("F23: Generate with at least one component goes to the Practice page", async ({ page }) => {
     const tag = `generate-${uniqueId()}`;
     const card = makeCard({ term: `term-${tag}`, definition: "generated", tags: [tag] });

@@ -3,17 +3,16 @@
 // Every UI test intercepts `/api/cards` and `/api/components` with in-memory
 // mock repositories, so the suite never touches server/repository/*.json and
 // does not need the API server running. The mocks keep their data across page
-// reloads, which is how the "sign back in" / persistence requirements are
-// simulated.
+// reloads, which is how the persistence requirements are simulated.
 
 import { expect, type Locator, type Page, type Route } from "@playwright/test";
 import { fileURLToPath } from "node:url";
-import type { CardRecord } from "../model/Card.ts";
-import type { ComponentRecord } from "../model/Component.ts";
+import type { CardRecord } from "../src/model/Card.ts";
+import type { ComponentRecord } from "../src/model/Component.ts";
 
 /** Absolute path of the example Anki deck used for import tests. */
 export const EXAMPLE_APKG_PATH = fileURLToPath(
-  new URL("../../server/repository/Japanese.apkg", import.meta.url),
+  new URL("../server/repository/Japanese.apkg", import.meta.url),
 );
 
 /** Facts about EXAMPLE_APKG_PATH used to check that an import was complete. */
@@ -224,9 +223,6 @@ export async function appCardCount(page: Page): Promise<number> {
 /**
  * Open the app on the Components screen, backed by `repository`, and wait for
  * the repository's cards to be loaded.
- *
- * Note: the app currently starts on the Components screen. Once login is wired
- * up, sign in here so every non-auth test keeps starting from Components.
  */
 export async function openApp(
   page: Page,
@@ -449,83 +445,4 @@ export async function completeTutorial(page: Page): Promise<string[]> {
   await tutorialNext(page);
   await expect(tutorialPanel(page)).toBeHidden();
   return seen;
-}
-
-// ---------------------------------------------------------------------------
-// Login / signup / recovery
-//
-// These screens are not built yet (src/view/Login.tsx, ForgotPassword.tsx and
-// AccountRecovery.tsx are stubs), so the locators below are written against
-// the labels and button text the spec describes. Update them here, in one
-// place, once the real screens exist.
-// ---------------------------------------------------------------------------
-
-export interface TestAccount {
-  username: string;
-  email: string;
-  password: string;
-}
-
-export function newAccount(): TestAccount {
-  const id = uniqueId();
-  return { username: `user_${id}`, email: `user_${id}@example.com`, password: `Pass-${id}-word!` };
-}
-
-export const auth = {
-  loginHeading: (page: Page) => page.getByRole("heading", { name: /log ?in|sign ?in/i }),
-  signupHeading: (page: Page) => page.getByRole("heading", { name: /sign ?up|create (an )?account/i }),
-  forgotPasswordHeading: (page: Page) => page.getByRole("heading", { name: /forgot password/i }),
-  recoveryHeading: (page: Page) =>
-    page.getByRole("heading", { name: /reset password|account recovery|new password/i }),
-
-  username: (page: Page) => page.getByLabel(/username/i),
-  email: (page: Page) => page.getByLabel(/e-?mail/i),
-  password: (page: Page) => page.getByLabel(/^password$/i),
-  confirmPassword: (page: Page) => page.getByLabel(/confirm password/i),
-  newPassword: (page: Page) => page.getByLabel(/^new password$/i),
-  confirmNewPassword: (page: Page) => page.getByLabel(/confirm (new )?password/i),
-
-  goToSignup: (page: Page) =>
-    page.getByRole("link", { name: /sign ?up|create (an )?account/i })
-      .or(page.getByRole("button", { name: /^(sign ?up|create (an )?account)$/i }))
-      .first(),
-  submitSignup: (page: Page) => page.getByRole("button", { name: /sign ?up|create (an )?account/i }),
-  submitLogin: (page: Page) => page.getByRole("button", { name: /^(log ?in|sign ?in)$/i }),
-  forgotPassword: (page: Page) =>
-    page.getByRole("link", { name: /forgot password/i })
-      .or(page.getByRole("button", { name: /forgot password/i }))
-      .first(),
-  submitRecovery: (page: Page) => page.getByRole("button", { name: /send|reset|submit|recover/i }),
-  logout: (page: Page) => page.getByRole("button", { name: /log ?out/i }),
-};
-
-/** From a fresh visit, go to the signup form and create `account`. */
-export async function signUp(page: Page, account: TestAccount, confirmPassword = account.password) {
-  await page.goto("/");
-  await expect(auth.loginHeading(page)).toBeVisible();
-  await auth.goToSignup(page).click();
-  await expect(auth.signupHeading(page)).toBeVisible();
-  await auth.username(page).fill(account.username);
-  if ((await auth.email(page).count()) > 0) await auth.email(page).fill(account.email);
-  await auth.password(page).fill(account.password);
-  await auth.confirmPassword(page).fill(confirmPassword);
-  await auth.submitSignup(page).click();
-}
-
-/** From the login page, sign in with the given credentials. */
-export async function logIn(page: Page, username: string, password: string) {
-  await expect(auth.loginHeading(page)).toBeVisible();
-  await auth.username(page).fill(username);
-  await auth.password(page).fill(password);
-  await auth.submitLogin(page).click();
-}
-
-/** Assert `message` is visible and sits above `field` on the page. */
-export async function expectMessageAbove(message: Locator, field: Locator): Promise<void> {
-  await expect(message).toBeVisible();
-  const messageBox = await message.boundingBox();
-  const fieldBox = await field.boundingBox();
-  expect(messageBox, "message is rendered").not.toBeNull();
-  expect(fieldBox, "field is rendered").not.toBeNull();
-  expect(messageBox!.y + messageBox!.height).toBeLessThanOrEqual(fieldBox!.y + 1);
 }

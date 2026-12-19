@@ -1,78 +1,49 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Controller
 
-Currently, two official plugins are available:
+### useDesign.ts
+Controller file. Holds current state of program (selected components, loaded API file, generated cards, etc), and methods the view can call to change that state (randomize cards, add/remove/edit components/cards).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# Model
+Holds these datatype classes:
 
-## React Compiler
+### Card.ts
+Holds information for a flashcard (term, definition, language, tags, etc). Can be created from scratch or converted from Anki data.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+### Component.ts
+Holds information for a component, an object that has a set of tags and a name. Can get a list of cards that fit all tags in the component, or pick a random card that fits the tags.
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+### SKCollection.ts
+A list of cards with functions to iterate over them or search through them. Can either be created from scratch or converted from an Anki Collection object.
 
-## Expanding the ESLint configuration
+# Repository
+Holds methods and data that affect the persistent state of the program and read from API files.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### AnkiApiClient.ts
+Communicates with the bundled server program to store and read API data. When importing a file, the program automatically uploads that data to the server, if connected. If data already exists serverside when the program is started, it is read and restored.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### AnkiPackConnector.ts
+Reads from and iterates over .akpg files. The model uses this to construct SKCollection objects.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+# View
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### AccountRecovery.tsx / Login.tsx / Signup.tsx
+Dummy files - account signup is not supported. May be used in a later version of this program.
 
-```
+### ComponentsScreen.tsx / ComponentsScreen.css
+Represents the components screen, which allows you to manage your created components and transition to the practice screen.
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+### EditComponentsScreen.tsx 
+Popup over the components screen allowing you to create and edit one component at a time.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### CustomCardsScreen.css / CustomCardsScreen.tsx
+A popup that allows you to create a custom card.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### PracticeScreen.tsx / PracticeScreen.css
+Allows you to practice with randomly generated terms, as well as translate and reroll them. Also allows you to transition to the components screen.
 
-```
+### Term.tsx
+Represents a single flashcard (model equivalent being the Card object) on the practice screen.
+
+### Tutorial.tsx / Tutorial.css
+Represents the tutorial popup. Can appear over either the Practice or ComponentsScreen.

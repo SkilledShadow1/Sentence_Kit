@@ -1,8 +1,8 @@
 // testspec.pdf — Custom Card Screen (F10–F16)
 
 import { expect, test } from "@playwright/test";
-import { Card } from "../model/Card.ts";
-import { SKCollection } from "../model/SKCollection.ts";
+import { Card } from "../src/model/Card.ts";
+import { SKCollection } from "../src/model/SKCollection.ts";
 import {
   MockRepository,
   REASONABLE_TAG_LIMIT,
@@ -206,8 +206,8 @@ test.describe("Custom Card screen", () => {
   });
 });
 
-test.describe("Persistence after signing back in", () => {
-  test("F15: custom cards from the server repopulate on a fresh login", async ({ page }) => {
+test.describe("Persistence after reload", () => {
+  test("F15: custom cards from the server repopulate after a reload", async ({ page }) => {
     const repository = await openApp(page);
     await openCustomCards(page);
     const card = { term: `libro-${uniqueId()}`, definition: "book", tags: ["object"] };
@@ -221,7 +221,7 @@ test.describe("Persistence after signing back in", () => {
     await expect(customCard(page, card.term)).toContainText(card.definition);
   });
 
-  test("F15: Anki cards from the server repopulate on a fresh login", async ({ page }) => {
+  test("F15: Anki cards from the server repopulate after a reload", async ({ page }) => {
     const tag = `anki-${uniqueId()}`;
     const ankiCard = makeCard({
       term: `anki-term-${tag}`,
@@ -237,7 +237,7 @@ test.describe("Persistence after signing back in", () => {
     await expect(practiceTerms(page)).toHaveText([ankiCard.term]);
   });
 
-  test("F15: components repopulate on a fresh login", async ({ page }) => {
+  test("F15: components repopulate after a reload", async ({ page }) => {
     await openApp(page);
     const name = `Saved ${uniqueId()}`;
     await createComponent(page, { name, tags: ["persist"], type: "grammar" });

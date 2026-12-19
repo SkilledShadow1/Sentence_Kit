@@ -1,9 +1,9 @@
 // testspec.pdf — Practice Screen (F30–F34)
 
 import { expect, test, type Page } from "@playwright/test";
-import { Card } from "../model/Card.ts";
-import { Component } from "../model/Component.ts";
-import { SKCollection } from "../model/SKCollection.ts";
+import { Card } from "../src/model/Card.ts";
+import { Component } from "../src/model/Component.ts";
+import { SKCollection } from "../src/model/SKCollection.ts";
 import {
   completeTutorial,
   componentCard,
