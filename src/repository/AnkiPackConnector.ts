@@ -22,9 +22,13 @@ export class AnkiFileReader {
     return AnkiFileReader.createDeck(collection);
   }
 
+  /**
+   * Put the package's cards in the SKCollection in place of any previously
+   * imported Anki cards. Custom cards are kept.
+   */
   public static createDeck(collection: Collection): Card[] {
     const cards = AnkiFileReader.collectionToCards(collection);
-    SKCollection.getInstance().addCards(cards);
+    SKCollection.getInstance().replaceAnkiCards(cards);
     return cards;
   }
 

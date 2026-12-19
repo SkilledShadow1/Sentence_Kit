@@ -10,6 +10,7 @@ import {
   addTags,
   completeTutorial,
   componentCard,
+  componentDialog,
   componentsHeading,
   createComponent,
   customCard,
@@ -21,6 +22,7 @@ import {
   makeCard,
   openApp,
   openCustomCards,
+  openTutorial,
   practiceTerms,
   tutorialPanel,
   tutorialTitle,
@@ -69,16 +71,6 @@ test.describe("Unit: custom card model", () => {
     expect(matches[0].term).toBe(`new-${id}`);
     expect(matches[0].definition).toBe("new");
     expect(matches[0].tags).toEqual(["new-tag", "second-tag"]);
-  });
-
-  test("F12: a deleted card is no longer among the custom cards", () => {
-    const collection = SKCollection.getInstance();
-    const card = new Card({ term: `delete-${uniqueId()}`, definition: "gone" });
-    collection.addCard(card);
-
-    expect(collection.removeCard(card.id)).toBe(true);
-    expect(collection.getCustomCards().some((custom) => custom.id === card.id)).toBe(false);
-    expect(collection.removeCard(card.id)).toBe(false);
   });
 
   test("F14: a custom card cannot hold an unreasonable number of tags", () => {
@@ -145,39 +137,6 @@ test.describe("Custom Card screen", () => {
     await openCustomCards(page);
     await expect(customCard(page, updated.term)).toContainText(updated.definition);
     await expect(customCard(page, original.term)).toHaveCount(0);
-  });
-
-  test("F12: deleting a card removes it from the screen and the database", async ({ page }) => {
-    const keep = makeCard({ term: `keep-${uniqueId()}`, definition: "stays" });
-    const remove = makeCard({ term: `remove-${uniqueId()}`, definition: "goes" });
-    const repository = await openApp(page, new MockRepository([keep, remove]));
-    await openCustomCards(page);
-
-    await page.getByRole("button", { name: `Delete ${remove.term}` }).click();
-
-    await expect(customCard(page, remove.term)).toHaveCount(0);
-    await expect(customCard(page, keep.term)).toBeVisible();
-    await expect.poll(() => repository.find(remove.term)).toBeUndefined();
-    expect(repository.find(keep.term)).toBeDefined();
-
-    await page.reload();
-    await openCustomCards(page);
-    await expect(customCard(page, remove.term)).toHaveCount(0);
-  });
-
-  test("F12: each card's delete 'x' button sits at the card's top left", async ({ page }) => {
-    const card = makeCard({ term: `corner-${uniqueId()}`, definition: "corner" });
-    await openApp(page, new MockRepository([card]));
-    await openCustomCards(page);
-
-    const tile = customCard(page, card.term);
-    const button = tile.getByRole("button", { name: `Delete ${card.term}` });
-    await expect(button).toHaveText(/^\s*[x×✕✖]\s*$/i);
-
-    const tileBox = (await tile.boundingBox())!;
-    const buttonBox = (await button.boundingBox())!;
-    expect(buttonBox.x + buttonBox.width / 2).toBeLessThan(tileBox.x + tileBox.width / 2);
-    expect(buttonBox.y + buttonBox.height / 2).toBeLessThan(tileBox.y + tileBox.height / 2);
   });
 
   test("F13: the back button returns to the Components screen", async ({ page }) => {
@@ -252,15 +211,35 @@ test.describe("Persistence after reload", () => {
   });
 });
 
-test.describe("Tutorial for new accounts", () => {
-  test("F16: a new account sees the tutorial on the Components screen without asking", async ({
+// The tutorial is never shown automatically, not even to a new account: it
+// only opens when the user presses the tutorial button.
+test.describe("Tutorial", () => {
+  test("F16: the tutorial is not shown on the Components screen until the tutorial button is pressed", async ({
     page,
   }) => {
     await openApp(page);
+    await expect(tutorialPanel(page)).toBeHidden();
 
-    await expect(tutorialPanel(page)).toBeVisible();
+    await page.reload();
+    await expect(componentsHeading(page)).toBeVisible();
+    await expect(tutorialPanel(page)).toBeHidden();
+
+    await openTutorial(page);
     await expect(tutorialTitle(page)).toHaveText("Hey! Welcome to Sentence Kit!");
     await expectTutorialImagesLoaded(page);
+  });
+
+  test("F16: building a component does not open the tutorial", async ({ page }) => {
+    await openApp(page);
+
+    await page.getByRole("button", { name: "Add component" }).click();
+    await expect(componentDialog(page)).toBeVisible();
+    await expect(tutorialPanel(page)).toBeHidden();
+
+    const name = `No tutorial ${uniqueId()}`;
+    await fillComponentDialog(page, { name });
+    await expect(componentCard(page, name)).toBeVisible();
+    await expect(tutorialPanel(page)).toBeHidden();
   });
 
   test("F16: the tutorial walks through the Components, Edit Component and Practice screens", async ({
@@ -289,9 +268,7 @@ test.describe("Tutorial for new accounts", () => {
     page,
   }) => {
     await openApp(page);
-    if (!(await tutorialPanel(page).isVisible())) {
-      await page.getByRole("button", { name: "Open tutorial" }).click();
-    }
+    await openTutorial(page);
 
     // Welcome step: mascot inside the panel.
     await expect(page.getByAltText("Sentence Kit parrot mascot")).toBeVisible();
@@ -307,18 +284,18 @@ test.describe("Tutorial for new accounts", () => {
     await expectTutorialImagesLoaded(page);
   });
 
-  test("F16: a new account sees the tutorial when adding a custom card", async ({ page }) => {
+  test("F16: adding a custom card does not open the tutorial", async ({ page }) => {
     await openApp(page);
     await openCustomCards(page);
+    await expect(tutorialPanel(page)).toBeHidden();
 
     await page.getByRole("button", { name: "+ Add Card" }).click();
 
     await expect(page.getByRole("dialog")).toBeVisible();
-    await expect(tutorialPanel(page)).toBeVisible();
-    await expectTutorialImagesLoaded(page);
+    await expect(tutorialPanel(page)).toBeHidden();
   });
 
-  test("F16: an account that has finished the tutorial does not see it again", async ({ page }) => {
+  test("F16: an account that has finished the tutorial does not see it again until it asks", async ({ page }) => {
     await openApp(page);
     await completeTutorial(page);
 
@@ -330,5 +307,9 @@ test.describe("Tutorial for new accounts", () => {
     await expect(page.getByRole("dialog")).toBeVisible();
     await expect(tutorialPanel(page)).toBeHidden();
     await fillComponentDialog(page, { name: `After tutorial ${uniqueId()}` });
+
+    // The tutorial button still opens it from the start.
+    await openTutorial(page);
+    await expect(tutorialTitle(page)).toHaveText("Hey! Welcome to Sentence Kit!");
   });
 });

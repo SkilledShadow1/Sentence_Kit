@@ -13,6 +13,7 @@ import {
   generate,
   openApp,
   openPracticeScreen,
+  openTutorial,
   practiceHeading,
   practiceTerms,
   tutorialNext,
@@ -53,14 +54,15 @@ test.describe("Unit: drawing practice terms", () => {
 });
 
 test.describe("Practice screen", () => {
-  test("F30: a new account is shown the practice tutorial automatically", async ({ page }) => {
+  test("F30: the practice tutorial is not shown until the tutorial button is pressed", async ({ page }) => {
     await openApp(page);
     const tag = `tutorial-${uniqueId()}`;
     await createComponent(page, { name: `Tutorial ${tag}`, tags: [tag] });
 
     await generate(page);
+    await expect(tutorialPanel(page)).toBeHidden();
 
-    await expect(tutorialPanel(page)).toBeVisible();
+    await openTutorial(page);
     await expect(tutorialTitle(page)).toHaveText("Your Terms");
   });
 
@@ -78,7 +80,7 @@ test.describe("Practice screen", () => {
   test("F30: the practice tutorial shows its images and text in order and can be completed", async ({ page }) => {
     await openPracticeScreen(page);
 
-    await page.getByRole("button", { name: "?" }).click();
+    await openTutorial(page);
 
     for (const [index, title] of PRACTICE_STEPS.entries()) {
       await expect(tutorialTitle(page)).toHaveText(title);

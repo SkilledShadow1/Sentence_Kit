@@ -1,6 +1,9 @@
 
 import { useState, type KeyboardEvent } from "react";
+import { MAX_CARD_TAGS } from "../model/Card";
 import "./CustomCardsScreen.css";
+
+const TOO_MANY_TAGS = "Too many tags! Delete tags before adding new ones.";
 
 export interface NewCustomCardData {
     term: string;
@@ -29,12 +32,19 @@ export default function AddCustomCardPopup({
         initialData?.tags ?? []
     );
 
+    /** Whether one more tag fits on the card; alerts the user when it doesn't. */
+    const hasRoomForTag = () => {
+        if (selectedTags.length < MAX_CARD_TAGS) return true;
+        alert(TOO_MANY_TAGS);
+        return false;
+    };
+
     const handleTagToggle = (tagName: string) => {
-        setSelectedTags((previous) =>
-            previous.includes(tagName)
-                ? previous.filter((tag) => tag !== tagName)
-                : [...previous, tagName]
-        );
+        if (selectedTags.includes(tagName)) {
+            setSelectedTags((previous) => previous.filter((tag) => tag !== tagName));
+        } else if (hasRoomForTag()) {
+            setSelectedTags((previous) => [...previous, tagName]);
+        }
     };
 
     const [tagInput, setTagInput] = useState("");
@@ -47,6 +57,8 @@ export default function AddCustomCardPopup({
                 (tag) => tag.toLowerCase() === newTag.toLowerCase()
             )
         ) {
+            // Keep what was typed, so it can be added once a tag is deleted.
+            if (!hasRoomForTag()) return;
             const existing = (knownTags ?? tagOptions).find(
                 (tag) => tag.toLowerCase() === newTag.toLowerCase()
             );
@@ -68,6 +80,11 @@ export default function AddCustomCardPopup({
 
     const handleDone = () => {
         if (term.trim() === "" || definition.trim() === "") {
+            return;
+        }
+        // A card being edited may already carry more tags than a custom card allows.
+        if (selectedTags.length > MAX_CARD_TAGS) {
+            alert(TOO_MANY_TAGS);
             return;
         }
 

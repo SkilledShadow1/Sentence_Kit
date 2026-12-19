@@ -26,6 +26,9 @@ export interface CardRecord {
 
 const HTML_TERMS_TO_REMOVE: string[] = ["<br>", "<div>", "</div>", "&nbsp;"];
 
+/** Most tags a custom card may hold. Cards imported from Anki are not limited. */
+export const MAX_CARD_TAGS = 20;
+
 // A normalized card used by custom cards and imported Anki notes alike.
 export class Card {
   //Stable identifier for editing, deleting, and storing this card
@@ -43,7 +46,8 @@ export class Card {
   /**
    * Create a card from the fields Sentence Kit needs.
    * @param input Card fields; a new card ID is generated automatically.
-   * @throws Error if the term or definition contains only whitespace.
+   * @throws Error if the term or definition contains only whitespace, or if a
+   * custom card has more than {@link MAX_CARD_TAGS} tags.
    */
   constructor({ term, definition, tags = [], ankiPackage = undefined }: CardInput) {
     // Reject empty prompts and answers, but allow surrounding whitespace in input.
@@ -67,14 +71,18 @@ export class Card {
       }
     }
 
+    // Keep tags unique and non-empty, and store a new array owned by this card.
+    const uniqueTags = [...new Set(tempTags.map((tag) => tag.trim()).filter(Boolean))];
+    if (ankiPackage === undefined && uniqueTags.length > MAX_CARD_TAGS) {
+      throw new Error(`A custom card cannot have more than ${MAX_CARD_TAGS} tags.`);
+    }
+
     // Trim display fields so stored cards do not retain accidental outer spaces.
     this._id = crypto.randomUUID();
     this.term = tempTerm.trim();
     this.definition = tempDef.trim();
     this.ankiPackage = ankiPackage;
-
-    // Keep tags unique and non-empty, and store a new array owned by this card.
-    this.tags = [...new Set(tempTags.map((tag) => tag.trim()).filter(Boolean))];
+    this.tags = uniqueTags;
   }
 
   /**

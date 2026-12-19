@@ -19,7 +19,7 @@
  */
 
 import { createContext, useContext, useEffect, useState } from "react";
-import { Card, TypedCard } from "../model/Card";
+import { Card, MAX_CARD_TAGS, TypedCard } from "../model/Card";
 import { Component } from "../model/Component";
 import { SKCollection } from "../model/SKCollection";
 import { AnkiApiClient, ComponentApiClient } from "../repository/AnkiApiClient";
@@ -215,6 +215,20 @@ async function syncRepositoryCards(collection: Card[], knownRemote?: Card[]): Pr
   }
 
   return missing.length;
+}
+
+/**
+ * Delete from the server repository every Anki card that is no longer in the
+ * collection, i.e. the ones a newer import replaced. Custom cards are kept.
+ * @returns How many cards were deleted.
+ */
+async function deleteReplacedAnkiCards(collection: Card[]): Promise<number> {
+  const current = new Set(collection.map((card) => card.id));
+  const remote = await AnkiApiClient.getCards();
+  const replaced = remote.filter((card) => card.ankiPackage !== undefined && !current.has(card.id));
+
+  await Promise.all(replaced.map((card) => AnkiApiClient.deleteCard(card.id)));
+  return replaced.length;
 }
 
 /**
@@ -439,6 +453,9 @@ export function useDesign(): SentenceKitController {
 
     //Saving to the server is separate; if it fails, the import itself still worked
     try {
+      //Delete the Anki cards this import replaced first, so the sync below can't
+      //mistake a stale copy of a card for the new one
+      await deleteReplacedAnkiCards(CurrentAnkiFile.getCards());
       //Persist imported cards, and restore any collection cards the repository is missing
       await syncRepositoryCards(CurrentAnkiFile.getCards());
     } catch (error) {
@@ -480,7 +497,7 @@ export function useDesign(): SentenceKitController {
   }
 
   function handleSetComponentCount(id: string, quantity: number): boolean {
-    if (!Number.isInteger(quantity) || quantity < 0 || !CurrentComponents.has(id)) {
+    if (!Number.isInteger(quantity) || quantity < 0 || !CurrentComponents.has(id) || quantity > 50) {
       return false;
     }
 
@@ -509,6 +526,8 @@ export function useDesign(): SentenceKitController {
     definition: string,
     tags: string[],
   ): Promise<void> {
+    //The popup stops the user at the limit; cap here too so Card never throws
+    tags = tags.slice(0, MAX_CARD_TAGS);
     const newCard = new Card({ term, definition, tags });
 
     CurrentAnkiFile.addCard(newCard);
@@ -525,6 +544,8 @@ export function useDesign(): SentenceKitController {
     definition: string,
     tags: string[],
   ): void {
+    //The popup stops the user at the limit; cap here too so Card never throws
+    tags = tags.slice(0, MAX_CARD_TAGS);
     //build a replacement card that keeps the same ID.
     const updated = Card.fromRecord({ id: cardUID, term, definition, tags });
     CurrentAnkiFile.removeCard(cardUID);

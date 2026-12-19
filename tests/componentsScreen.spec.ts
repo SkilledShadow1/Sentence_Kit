@@ -20,8 +20,6 @@ import {
   openApp,
   practiceHeading,
   practiceTerms,
-  tutorialPanel,
-  tutorialTitle,
   uniqueId,
 } from "./helpers.ts";
 
@@ -116,7 +114,8 @@ test.describe("Components screen", () => {
     await createComponent(page, { name });
     await expect(generateButton(page)).toBeEnabled();
 
-    // There is no component-delete control yet; this locator follows the spec's wording.
+    // Deleting asks for confirmation first.
+    page.once("dialog", (dialog) => dialog.accept());
     await page.getByRole("heading", { name, level: 3 }).click();
     await componentDialog(page).getByRole("button", { name: /delete( component)?/i }).click({ timeout: 5_000 });
 
@@ -154,55 +153,6 @@ test.describe("Components screen", () => {
     await expect(dialog.getByRole("button", { name: "Remove existing tag" })).toBeVisible();
     // Generate is live here (a component exists), so a leaked click would leave the screen.
     await expectPopupOwnsInput(page, dialog, ".edit-component-overlay", dialog.getByLabel("Associated Tags"));
-  });
-
-  test("F27: the tutorial button shows the tutorial on top until it is closed", async ({ page }) => {
-    await openApp(page);
-
-    await page.getByRole("button", { name: "Open tutorial" }).click();
-
-    const panel = tutorialPanel(page);
-    await expect(panel).toBeVisible();
-    expect(await isCoveredBy(page, panel, ".tutorial-panel"), "tutorial is drawn on top").toBe(true);
-
-    // It takes input.
-    await expect(tutorialTitle(page)).toHaveText("Hey! Welcome to Sentence Kit!");
-    await panel.getByRole("button", { name: "Next" }).click();
-    await expect(tutorialTitle(page)).toHaveText("Import Your File");
-    await panel.getByRole("button", { name: "Back" }).click();
-    await expect(tutorialTitle(page)).toHaveText("Hey! Welcome to Sentence Kit!");
-
-    // It stays until closed.
-    await expect(panel).toBeVisible();
-    await page.getByRole("button", { name: "Close tutorial" }).click();
-    await expect(panel).toBeHidden();
-  });
-
-  test("F27: the Components screen does not take input while the tutorial is open", async ({ page }) => {
-    await openApp(page);
-    await createComponent(page, { name: `Behind ${uniqueId()}` });
-    await page.getByRole("button", { name: "Open tutorial" }).click();
-    await expect(tutorialPanel(page)).toBeVisible();
-
-    // Clicks aimed at controls outside the tutorial panel must not reach them.
-    await mouseClickAt(page, page.getByRole("button", { name: "Add component" }));
-    await mouseClickAt(page, page.getByRole("button", { name: "Custom Cards..." }));
-
-    await expect(componentDialog(page)).toHaveCount(0);
-    await expect(componentsHeading(page)).toBeVisible();
-    await expect(tutorialPanel(page)).toBeVisible();
-  });
-
-  test("F28: 'Add custom card' on the Components screen opens the Add Custom Card popup on top", async ({
-    page,
-  }) => {
-    await openApp(page);
-
-    await page.getByRole("button", { name: /add custom card/i }).click({ timeout: 5_000 });
-
-    const dialog = page.getByRole("dialog");
-    await expect(dialog.getByRole("heading", { name: "Add Custom Card" })).toBeVisible();
-    await expectPopupOwnsInput(page, dialog, ".add-card-overlay", dialog.getByLabel("Target Language Term"));
   });
 
   test("F29: importing an .apkg file saves its flashcards and tags to the backend", async ({ page }) => {

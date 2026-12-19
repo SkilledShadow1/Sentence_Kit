@@ -208,7 +208,7 @@ export const practiceHeading = (page: Page): Locator =>
   page.getByRole("heading", { name: "Practice", level: 1 });
 
 export const customCardsHeading = (page: Page): Locator =>
-  page.getByRole("heading", { name: "Custom Cards", level: 1 });
+  page.getByRole("heading", { name: "Cards", level: 1 });
 
 /** Number of cards the running app holds in its SKCollection. */
 export async function appCardCount(page: Page): Promise<number> {
@@ -332,7 +332,7 @@ export interface CustomCardInput {
 }
 
 export async function openCustomCards(page: Page): Promise<void> {
-  await page.getByRole("button", { name: "Custom Cards..." }).click();
+  await page.getByRole("button", { name: "Cards", exact: true }).click();
   await expect(customCardsHeading(page)).toBeVisible();
 }
 
@@ -401,13 +401,24 @@ export async function expectTutorialImagesLoaded(page: Page): Promise<void> {
     .toBe(true);
 }
 
+/**
+ * Open the tutorial with the tutorial button. The tutorial never opens by
+ * itself, so it must still be hidden until the button is pressed.
+ */
+export async function openTutorial(page: Page): Promise<void> {
+  await expect(tutorialPanel(page), "tutorial waits for the tutorial button").toBeHidden();
+  await page.getByRole("button", { name: "Open tutorial" }).click();
+  await expect(tutorialPanel(page)).toBeVisible();
+}
+
 export async function tutorialNext(page: Page): Promise<void> {
   await tutorialPanel(page).getByRole("button", { name: /^(Next|Finish)$/ }).click();
 }
 
 /**
- * Walk the whole tutorial from the welcome step to the end, doing the actions
- * the tutorial waits on. Returns the step titles seen, in order.
+ * Open the tutorial with its button and walk it from the welcome step to the
+ * end, doing the actions the tutorial waits on. Returns the step titles seen,
+ * in order.
  */
 export async function completeTutorial(page: Page): Promise<string[]> {
   const seen: string[] = [];
@@ -416,9 +427,7 @@ export async function completeTutorial(page: Page): Promise<string[]> {
     seen.push(title);
   };
 
-  if (!(await tutorialPanel(page).isVisible())) {
-    await page.getByRole("button", { name: "Open tutorial" }).click();
-  }
+  await openTutorial(page);
 
   await expectStep("Hey! Welcome to Sentence Kit!");
   await tutorialNext(page);

@@ -42,6 +42,13 @@ export class SKCollection {
     return cards.map((card) => this.addCard(card));
   }
 
+  // Replaces every card that came from an Anki package with `cards`, keeping
+  // custom cards. Returns a result for each new card, like addCards.
+  public replaceAnkiCards(cards: Card[]): AddCardResult[] {
+    this.cards.splice(0, this.cards.length, ...this.getCustomCards());
+    return this.addCards(cards);
+  }
+
   public getCards(): Card[] {
     return this.cards;
   }

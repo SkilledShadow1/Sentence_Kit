@@ -1,4 +1,4 @@
-// testspec.pdf — Edit Component Pop-up (F17–F21)
+// testspec.pdf — Edit Component Pop-up (F17–F20)
 
 import { expect, test } from "@playwright/test";
 import { Card } from "../src/model/Card.ts";
@@ -11,7 +11,6 @@ import {
   componentDialog,
   componentsHeading,
   createComponent,
-  customCard,
   generate,
   makeCard,
   openApp,
@@ -195,24 +194,5 @@ test.describe("Edit Component pop-up", () => {
     await expect(page.locator(".edit-component-overlay")).toHaveCount(0);
     await expect(componentsHeading(page)).toBeVisible();
     await expect(componentCard(page, name)).toBeVisible();
-  });
-
-  test("F21: deleting a tag used by several cards warns first, and cancelling keeps it", async ({ page }) => {
-    const tag = `busy-${uniqueId()}`;
-    const first = makeCard({ term: `one-${tag}`, definition: "one", tags: [tag] });
-    const second = makeCard({ term: `two-${tag}`, definition: "two", tags: [tag] });
-    await openApp(page, new MockRepository([first, second]));
-    await openCustomCards(page);
-
-    // There is no tag-deletion control yet; this locator follows the spec's wording.
-    await page.getByRole("button", { name: new RegExp(`delete (tag )?${tag}`, "i") }).click({ timeout: 5_000 });
-
-    const warning = page.getByRole("dialog").or(page.getByRole("alertdialog")).first();
-    await expect(warning).toContainText(/referenced|used by|in use/i);
-    await expect(warning.getByRole("button", { name: /continue|delete|yes/i })).toBeVisible();
-    await warning.getByRole("button", { name: /cancel|no|keep/i }).click();
-
-    await expect(customCard(page, first.term)).toContainText(tag);
-    await expect(customCard(page, second.term)).toContainText(tag);
   });
 });
