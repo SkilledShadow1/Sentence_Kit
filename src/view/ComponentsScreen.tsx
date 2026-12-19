@@ -37,6 +37,7 @@ export default function ComponentsScreen({
     term: card.term,
     definition: card.definition,
     tags: toTagNames(card.tags),
+    fromAnki: card.ankiPackage !== undefined,
   }));
 
   const [showCustomCards, setShowCustomCards] = useState(false);

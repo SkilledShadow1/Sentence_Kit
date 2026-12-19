@@ -180,12 +180,27 @@
   color: black;
 }
 
+/* edit/delete buttons + source badge column */
+.custom-card-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  flex-shrink: 0;
+}
+
 /* edit and delete buttons */
 .custom-card-actions {
   display: flex;
   gap: 8px;
-  align-self: flex-start;
-  flex-shrink: 0;
+}
+
+/* anki / custom source badge */
+.custom-card-source {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
 }
 
 .custom-card-actions button {
